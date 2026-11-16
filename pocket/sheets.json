@@ -1,0 +1,30 @@
+{
+  "app": {
+    "latest_build": 4,
+    "latest_version": "0.1"
+  },
+  "issued": "2026-11-16T01:38:38Z",
+  "prints": [
+    {
+      "layout": {
+        "cols": 5,
+        "measured": "the median of five photographs of the print as the kernel reads them (IMG_2124, 2125, 2126, 2142, 2147), by the bulls' own rings: across 179.5 to 181.5, down 176.2 to 179.2. Rows count the sight-in row. In the rings' millimeters, not a rule's: it tells this print from another, and is not the print's true scale.",
+        "pitch_mm": [
+          180.6,
+          177.6
+        ],
+        "rows": 6,
+        "tolerance_mm": 3.0
+      },
+      "name": "northeast_airgun_classic",
+      "rule": "asa_100yd",
+      "sheet_in": {
+        "height": 48,
+        "width": 36
+      },
+      "standing": "certified",
+      "title": "NorthEast Airgun Classic"
+    }
+  ],
+  "schema": "stshot_pocket.sheet_list.v1"
+}
