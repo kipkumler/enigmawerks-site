@@ -1,0 +1,86 @@
+{
+ "schema": "stshot_pocket.rule_table.v1",
+ "name": "nra_pistol_25yd_b8",
+ "title": "NRA Precision Pistol, 25 yard rapid or timed fire: the B-8 target's rings (Rules 4.7 and 4.8)",
+ "units": "in",
+ "rings": [
+  {"label": "X", "points": 10, "outer_radius_in": 0.8475},
+  {"label": "10", "points": 10, "outer_radius_in": 1.68},
+  {"label": "9", "points": 9, "outer_radius_in": 2.77},
+  {"label": "8", "points": 8, "outer_radius_in": 4.0},
+  {"label": "7", "points": 7, "outer_radius_in": 5.5},
+  {"label": "6", "points": 6, "outer_radius_in": 7.4},
+  {"label": "5", "points": 5, "outer_radius_in": 9.84}
+ ],
+ "scoring": {
+  "method": "plug_touch",
+  "gauge": "rule_plug",
+  "words": "Rule 14.3 (printed page 37): \"A shot hole, the leaded edge of which comes in contact with the outside of the bull's-eye or scoring rings of a target, is given the higher value (Fig. F). A scoring gauge will be used to determine the value of close shots. The higher value will be allowed in those cases where the flange on the gauge touches the scoring ring. No scoring gauge will be used unless the diameter of the scoring flange is within these limits: .22 caliber .2225\" - .2240\" ...\" So a plug of the caliber's flange, centered on the hole, touching the outside of a ring earns that ring. The same rule as the B-3's table carries (targets/rules/nra_pistol_50ft_b3.json), of the same book.",
+  "not_carried": "Rule 14.3(a), keyhole or tipped shots, and 14.3(b), skid shots; Rule 14.3(c), a bullet entering from the back side is a miss; Rule 14.9, a close group given the benefit of the doubt: as the B-3's table says of each.",
+  "not_stated": "WHICH EDGE THE DIMENSIONS ARE TO: this book does not say (the B-3's table records the search). Taken here as the OUTSIDE edge, as targets/SCHEMA.md takes every table, and as diameters. THE PAPER FITS THE BOOK BEST AT ITS LINES' MIDDLES (provenance.paper_beside_the_rule): the 8 to 5 rings' lines lie within 0.12 mm of radius of the rule at their middles and 0.37 to 0.48 outside it at their outside edges, all within the 0.75 mm test. Also not stated: that an X scores 10 points; written so, its count kept for ties, as the B-3's table writes it (Rules 15.2 and 15.3)."
+ },
+ "touch_rule": "a plug 0.224 in across, centered on the hole, touching the outside edge of a ring earns that ring (Rule 14.3); outside the 5 ring is a miss (Rule 14.4)",
+ "touch_eps_in": 1e-09,
+ "flat_zone": {
+  "points": 0,
+  "words": "Rule 14.4: \"Hits outside the scoring rings are scored as misses. (Except as provided in rule 14.3(b)\"",
+  "square": "none: past the 5 ring is a miss"
+ },
+ "gauge_in": {
+  "default": 0.224,
+  "note": "The upper limit of the rule's .22 flange, .2225 to .2240 in (Rule 14.3), as the B-3's table takes it. THE OPERATOR'S WORD, 2026-11-28 (\"Yes to all four\", item 4; docs/rulings.md, ledger O25): \"the plugs stand as filed\", 0.224 in for the B-8(P), as the B-3's. The book gives a flange for each caliber it allows; a center-fire caliber is called with its own. The one sheet in hand was shot with a .22 airgun pellet (operator, 2026-11-20), not the pistol this target is made for."
+ },
+ "sheet": {
+  "record_cols": 1,
+  "record_rows": 1,
+  "nominal_pitch_mm": 140.716,
+  "note": "ONE BULL, AND NO SPACING. The key wants a figure over zero; 140.716 is the black's diameter by the rule (the 9 ring, 5.54 in), stated so that the file loads, and is no spacing of bulls, as the B-3's table states its own."
+ },
+ "multiple_shots": {
+  "nra": "Rule 14.10 (printed page 39): \"If more than the required number of hits appear on the target ... (a) If all hits are of equal value, the score will be recorded as the required number of hits of that value. (b) The competitor shall be allowed to accept a score equal to the required number of hits of lowest value. ... (d) If a competitor, by mistake, fires more than the required number of shots, the required number of hits of lowest value will be scored.\" Section 17's courses (printed page 45): \"20 shots, timed fire, at 25 yards, B-8 target\" and the same rapid fire; Rule 14.1: \"Targets are scored after each 10 shot stage or each 5 shot string.\" Every hit on its one bull is a shot of the score.",
+  "default": "lowest",
+  "default_source": "Rule 14.10(b) and (d), as the B-3's table takes it: the kernel's rules count ONE shot a bull, and the B-8 is ONE BULL SHOT FIVE, TEN OR MORE TIMES. A sheet of it is a practice sheet in the app's sense (AGENTS.md, 2026-11-25): every hole a shot with its own call. Match scoring of it is not any rule the kernel carries; the operator's to decide whether it is wanted.",
+  "pocket": "a named rule, pocket/rings.py DOUBLES_RULES",
+  "one_shot_a_bull": false
+ },
+ "ties": "Rule 15.3 (printed page 40), a single stage: \"(a) By the greatest number of X's. (b) By the fewest misses. (c) By the fewest hits of lowest value. (d) By the fewest hits of the next lowest value, etc.\" Rule 15.2: \"In all matches where the X is scored, an X is a hit of highest value.\"",
+ "group_figures": {
+  "es_min_n": 2,
+  "mr_min_n": 2,
+  "sd_min_n": 6,
+  "words": "the kernel's one rule for a group's figures, not the NRA book's: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"
+ },
+ "provenance": {
+  "status": "TRANSCRIBED",
+  "source": "https://competitions.nra.org/media/10579/2026-precisionpistol_rulebook.pdf",
+  "source_page": "https://competitions.nra.org/competition-resources/rule-books/, listed there as \"NRA Precision Pistol Rule Book\", \"(Revised February 2026)\" (as the B-3's table recorded it on 2026-11-25; the page was not opened again)",
+  "source_title": "NRA Precision Pistol Rules, National Rifle Association of America, REVISED FEBRUARY 2026 (its cover's words)",
+  "source_sha256": "3d89a6e32c41c903426ed074a31fd6223a94d8cae9447f8308f75c2d82a1bc49",
+  "source_bytes": 1362544,
+  "read": "2026-11-27",
+  "read_how": "the PDF as served that day (76 pages; the same bytes as the copy the B-3's table was read from on 2026-11-25, by its SHA-256), its text extracted with PyMuPDF and read by the agent: Section 4, Rules 4.7 and 4.8 (printed page 13). Rules 14.1, 14.3, 14.4, 14.10, 15.2 and 15.3 and Section 17's courses are quoted as the B-3's table transcribed them from the same bytes, and were not read again line by line. THE EDITION OF FEBRUARY 2026 GIVES THE SAME SEVEN FIGURES as the copy of May 2018 the print's rings were held to on 2026-11-22 (docs/2026-11-22_one_bull_targets_measured.md section 4.4).",
+  "diameters_in_as_published": {
+   "X": 1.695,
+   "10": 3.36,
+   "9": 5.54,
+   "8": 8.0,
+   "7": 11.0,
+   "6": 14.8,
+   "5": 19.68
+  },
+  "as_published_note": "Rule 4.7: \"25 yard rapid or timed fire - Exactly the same target as the 50 yard slow fire except that only the 9 and 10 rings are black. Target No. B-8(T) is Tag board, B-8(P) is Paper and B-8(C) is Repair Center.\" Rule 4.8: \"50 yard slow fire Standard American Target - 8, 9 and 10 rings black. Target No. B-6, B-6(T) is Tag board, B-6(P) is Paper and 6(C) is Repair Center.\" and seven figures, \"X ring 1.695 in\", \"10 ring 3.36 in\", \"9 ring 5.54 in\", \"8 ring 8.00 in\", \"7 ring 11.00 in\", \"6 ring 14.80 in\", \"5 ring 19.68 in\". Taken as diameters: the paper agrees. `outer_radius_in` is each figure halved. The book gives no line width and no tolerance.",
+  "implementation_of_record": "pocket/rings.py, `call` under the method `plug_touch`",
+  "measured_against_paper": null,
+  "paper_beside_the_rule": {
+   "paper": "the American Target Co. B-8(P) in hand (T8, shot), by three 600 dpi flatbed scans with a steel rule, 2026-11-21, read 2026-11-22: docs/2026-11-22_one_bull_targets_measured.md sections 4.3 and 4.4",
+   "rule_mm": {"X": 43.05, "10": 85.34, "9": 140.72, "8": 203.2, "7": 279.4, "6": 375.92, "5": 499.87},
+   "paper_mm": {"X": 42.58, "10": 85.07, "9": 140.95, "8": 203.22, "7": 279.55, "6": 376.17, "5": 499.98},
+   "paper_outside_edge_mm": {"X": 43.11, "10": 85.62, "9": 140.95, "8": 203.93, "7": 280.27, "6": 376.87, "5": 500.68},
+   "edge_less_rule_radius_mm": {"X": 0.03, "10": 0.14, "9": 0.11, "8": 0.37, "7": 0.44, "6": 0.48, "5": 0.41},
+   "what_the_paper_figures_are": "`paper_mm` is the print's `rings.edges_mm`: the X and 10 white lines in the black at their MIDDLES (0.53 and 0.55 mm wide), the black's rim, an edge, and the 8, 7, 6 and 5 dark lines at their middles (0.69 to 0.74 mm wide); each the mean of its scans, which differ by up to 0.88 mm on a diameter. `paper_outside_edge_mm` is each line's outside edge as the measuring document's table gives it.",
+   "read": "IN STANDARD BY THE PRODUCT RULE OF 2026-11-22 (AGENTS.md), however the rule is read: at the lines' middles no edge is more than 0.24 mm of radius off; at their outside edges no mean is more than 0.48 off, and the worst single scan's reading is 0.69, the 7 line, 0.06 inside the test.",
+   "held": "THE RULE'S FIGURES STAND IN `rings`, as the other NRA tables' do. The paper's outside edges lie up to 0.48 mm of radius outside them on the outer rings: a call on the 8 to 5 lines is to be looked at against the paper before this print is switched on."
+  },
+  "note": "TRANSCRIBED AND FILED 2026-11-27 with kernel 0.2.38 in the Python (ledger rows O25 and T13), with its print (targets/prints/nra_25yd_timed_rapid_fire_pistol_american_target.json). NO SHEET OF IT IS SCORED FOR A SHOOTER: its print has `scored_by_shape` and `released` false."
+ }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "stshot_pocket.rule_table.v1",
+  "name": "nra_precision_air_rifle_10m",
+  "title": "NRA Precision Air Rifle, 10 meters: the AR-5/1, AR-5/5 and AR-5/10 targets (Rule 4.2(a))",
+  "units": "in",
+  "rings": [
+    {"label": "10", "points": 10, "outer_radius_in": 0.00984251968503937},
+    {"label": "9",  "points": 9,  "outer_radius_in": 0.10826771653543307},
+    {"label": "8",  "points": 8,  "outer_radius_in": 0.2066929133858268},
+    {"label": "7",  "points": 7,  "outer_radius_in": 0.3051181102362205},
+    {"label": "6",  "points": 6,  "outer_radius_in": 0.4035433070866142},
+    {"label": "5",  "points": 5,  "outer_radius_in": 0.5019685039370079},
+    {"label": "4",  "points": 4,  "outer_radius_in": 0.6003937007874016},
+    {"label": "3",  "points": 3,  "outer_radius_in": 0.6988188976377954},
+    {"label": "2",  "points": 2,  "outer_radius_in": 0.797244094488189},
+    {"label": "1",  "points": 1,  "outer_radius_in": 0.8956692913385828}
+  ],
+  "scoring": {
+    "method": "plug_touch",
+    "gauge": "rule_plug",
+    "words": "Rule 14.3 (2025 edition, printed pages 42 to 43): \"A shot hole, the leaded edge of which comes in contact with the outside of the bullseye or scoring rings of a target, is given the higher value. ... A scoring gauge will be used to determine the value of close shots. The higher value will be allowed in those cases where the flange on the gauge touches the scoring ring, see Figure 7, except that when the Air Rifle 'outward' scoring plug gauge is used, the higher value is awarded when the flange fails to touch the outside edge of the next scoring ring out, see Figure 8. All shot holes with an estimated value greater than 2 shall be scored with the outward gauge (b) described below. No scoring gauge will be used unless the diameter of the scoring flange is within these limits: (a) Air Rifle, .177-.179 (4.5-4.55 mm). (b) Air Rifle gauge for 'outside' scoring, 5.45-5.50 mm.\" And of Figure 8a: \"The 5.5 mm outward scoring gauge in place, the outside edge of the flange is within the 7 ring, therefore the shot would be scored a 9. ... the outside edge of the flange lying over the 7 demarcation line and into the 6 ring, thereby giving a result of 8.\"",
+    "outward_gauge": {
+      "what_it_is": "A plug whose flange is 5.45 to 5.50 mm across, set in the hole. It is read at the flange's OUTSIDE edge against a ring line TWO rings out from the value in question: the figure's shot is a 9 while the flange's outside edge is within the 7 ring's line and an 8 once it lies over that line. The rule requires it for every shot of an estimated value over 2; values 1 and 2 are read with the inward plug (a), there being no line two rings out from them.",
+      "arithmetic": "By Rule 4.2(a) each ring's line is 5.0 mm of diameter, 2.5 mm of radius, beyond the last, so the line two rings out from ring n is at R(n) + 5.0 mm of radius. With the hole's center r from the bull's and the flange G across, the outward gauge gives n while r + G/2 < R(n) + 5.0, which is r - (10.0 - G)/2 < R(n). A plug of diameter d read inward gives n while r - d/2 <= R(n). THEY ARE THE SAME TEST WITH d = 10.0 - G: the 5.50 mm outward flange is the 4.50 mm inward circle and the 5.45 mm one is the 4.55 mm, which are exactly the limits the rule gives the inward gauge (a). Checked for every value the rule sends to it: 10 (read on the 8 line: r < 5.25 - 2.75 = 2.50; inward r <= 0.25 + 2.25 = 2.50) through 3 (read on the 1 line: r < 22.75 - 2.75 = 20.00; inward r <= 17.75 + 2.25 = 20.00).",
+      "where_they_differ": "(1) An EXACT touch: inward, the touch earns the higher value; outward, the higher value wants the flange to FAIL to touch, so an exact touch is the lower. One radius in each boundary, of no width. (2) Paper not printed to the rule: the two read different lines, so a boundary moves by however far the paper's two lines are from 5.0 mm of radius apart. Rule 4.2(a) permits 0.05 mm on a dimension; on the print measured here the line middles two rings apart are 10.00, 9.99 and 10.01 mm of diameter apart. (3) Within the rule's own tolerance of the gauges, 0.05 mm of diameter, 0.025 of radius, either way. NOT a difference: the pellet. Both are plugs centered in the hole and neither is the caliber's own circle, though for the 4.5 mm pellet the rule requires (3.1(a), 3.17) the inward plug is the pellet's size.",
+      "taken": "NO THIRD METHOD IS BUILT. The table is called by plug_touch with a 4.5 mm plug, which the arithmetic above shows gives the outward 5.5 mm gauge's ring at every radius but the exact touch. Whether that serves is the operator's to say."
+    },
+    "not_stated": "Whether a ring's figure in Rule 4.2(a) is its diameter (taken so: the paper agrees) and to which edge of its line (taken as the OUTSIDE edge, the rule scoring by contact with 'the outside of' a ring). What the 'leaded edge' of a hole is where the paper has torn."
+  },
+  "touch_rule": "a 4.5 mm plug centered on the hole, touching the outside edge of a ring's line, earns that ring (Rule 14.3); the rule's outward gauge gives the same ring but at an exact touch",
+  "touch_eps_in": 1e-9,
+  "flat_zone": {"points": 0, "words": "Rule 14.4: \"Hits outside the scoring rings are scored as misses.\"", "square": "none: past the 1 ring is a miss"},
+  "gauge_in": {"default": 0.17716535433070868, "note": "4.5 mm, the low limit of the rule's inward gauge (a), 4.5 to 4.55 mm, and the circle the rule's 5.5 mm outward gauge is equal to (scoring.outward_gauge). It is the rule's plug and not the caliber entered."},
+  "sheet": {"record_cols": 3, "record_rows": 4, "nominal_pitch_mm": 65.2, "note": "THE AR-5/10: twelve bulls in a lattice of 3 by 4, TEN record bulls and two sighters in the middle, 'enclosed with a guard ring' (Rule 9.2.1); the lattice and which cells are sighters are the print's (targets/prints/nra_ar_5_10_air_rifle_10m.json, `cells`), and 3 by 4 here counts the sighters' cells. nominal_pitch_mm is not the rule's: it is the National Target Co. print's row spacing by flatbed scan. The AR-5/1 and AR-5/5 share the rings and have no print on file."},
+  "multiple_shots": {
+    "nra": "Rule 10.7.1: \"Only one shot shall be fired and scored on each of the bulls without penalty (unless otherwise specified in the match program). ... In case more than one shot strikes in one bull, scoring rules in Section 14 shall govern.\" Rule 14.10(a): more shots on a record bull than the program provides are not penalized for the first two occurrences; for the third and each after, two points off for each, and correspondingly fewer shots fired at the next bull. Rule 14.10(b): more hits on the record target than provided, and no other shooter confirmed: \"the hits of highest value shall be nullified. When using AR-5/10 or AR-5/5 targets, the nullified hit will come from the target with the extra shots.\"",
+    "default": "lowest",
+    "default_source": "Rule 14.10(b), the highest hits nullified. NOT CARRIED: 14.10(a)'s two points off from the third occurrence, which is a count over a match and not a sheet, and no rule of pocket/rings.py DOUBLES_RULES.",
+    "pocket": "a named rule, pocket/rings.py DOUBLES_RULES"
+  },
+  "ties": "Rule 15.3: the last ten shots working back by ten-shot strings; then the most 10s, 9s, 8s and so on; then the most inner tens. Rule 14.3.2: an inner ten is scored only to break a tie, \"when the ten ring (dot) has been shot out completely as determined by the use of a 4.5 mm air rifle plug gauge\". The inner ten is not a ring of this table.",
+  "sighters": "Rule 9.2.1: \"If a 12-bull AR-5/10 target is used, the sighting targets are located in the center of the target and enclosed with a guard ring.\"",
+  "group_figures": {
+    "es_min_n": 2,
+    "mr_min_n": 2,
+    "sd_min_n": 6,
+    "words": "the kernel's one rule for a group's figures, not the NRA book's: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"
+  },
+  "provenance": {
+    "status": "TRANSCRIBED",
+    "source": "https://competitions.nra.org/media/10004/2025-precisionairrifle_rulebook.pdf",
+    "source_page": "https://competitions.nra.org/competition-resources/rule-books/, listed there as \"NRA Precision Air Rifle Rule Book (Revised February 2025)\"",
+    "source_title": "National Rifle Association of America, Precision Air Rifle Rules, Official Rules and Regulations to govern the conduct of all 10 Meter Precision Air Rifle Competition, UPDATED January 2025 (its cover's words)",
+    "source_sha256": "02076a0b05f7749ec21ee9fe33ac733eecf696a78de3e46f8e149ff33068f313",
+    "read": "2026-11-20",
+    "read_how": "the PDF as served that day (74 pages), its text extracted and read by the agent: Rule 3.17 (printed page 16), 4.2(a) (page 17), 9.2.1 (page 26), 10.7.1 (page 32), 14.3 to 14.4 and 14.10 (pages 42 to 44), 15.3. FIGURES 7 AND 8a ARE PICTURES AND WERE NOT SEEN: only their captions and the rule's own account of Figure 8a were read. A search of 2026-11-18 had reported these figures from the edition of January 2015; this is the first reading in the source.",
+    "editions": "TWO READ. The search's file, https://competitions.nra.org/documents/pdf/compete/rulebooks/par/par-book.pdf (72 pages, cover \"UPDATED JANUARY 2015\", sha256 8bc1a0d3c8789e149bf78fa11a8ef56342a74d562dc3b4a6e8417f70cc2aa84f), is still served and IS NOT THE CURRENT ONE: the publisher's rule book page lists the edition of 2025 quoted here. In both, Rule 4.2(a)'s ten figures and the words of 14.3, 14.3.2, 14.4, 14.10, 10.7.1, 9.2.1 and 3.17 are the same. The publisher's sheet of 2024 changes for this book amends Rule 17 (national records) only. Whether an edition later than 2025 exists was not established beyond that page as served on 2026-11-20.",
+    "diameters_mm_as_published": {"10": 0.5, "9": 5.5, "8": 10.5, "7": 15.5, "6": 20.5, "5": 25.5, "4": 30.5, "3": 35.5, "2": 40.5, "1": 45.5},
+    "as_published_note": "Rule 4.2(a) prints each as \"9 ring ... 5.5 mm\" and so on, with \"The scoring rings 4 through 9 are black\", \"Ring thickness 0.1 mm to 0.2 mm\" and \"Permitted deviation from the specified dimension-maximum 0.05 mm\". It does not say diameter or radius, nor which edge of a line. `outer_radius_in` is each figure halved and divided by 25.4.",
+    "implementation_of_record": "pocket/rings.py, `call` under the method `plug_touch`",
+    "measured_against_paper": null,
+    "paper_beside_the_rule": {
+      "paper": "the National Target Co. AR-5/10 (2003) in hand, by two 600 dpi flatbed scans with a steel rule in each, 2026-11-20: fixtures/scan_truth_ar_5_10_20261120/truth.json, targets/prints/nra_ar_5_10_air_rifle_10m.json",
+      "rule_mm":            {"10": 0.5,  "9": 5.5,  "8": 10.5,  "7": 15.5,  "6": 20.5,  "5": 25.5,  "4": 30.5,  "3": 35.5,  "2": 40.5,  "1": 45.5},
+      "paper_mm":           {"10": 0.40, "9": 5.33, "8": 10.34, "7": 15.33, "6": 20.33, "5": 25.34, "4": 30.61, "3": 35.35, "2": 40.36, "1": 45.36},
+      "paper_less_rule_mm": {"10": -0.10, "9": -0.17, "8": -0.16, "7": -0.17, "6": -0.17, "5": -0.16, "4": 0.11, "3": -0.15, "2": -0.14, "1": -0.14},
+      "what_the_paper_figures_are": "NOT THE SAME THING AS THE RULE'S, ring for ring. 9 to 5 and 3 to 1 are each a line's MIDDLE (white lines in the black, dark lines outside it); 4 is the black's rim, an edge; 10 is the white dot's edge. The rule's figure is taken as a line's outside edge, which lies half the line's width beyond its middle.",
+      "read": "The eight line middles lie 0.14 to 0.17 mm of diameter inside the rule's figures, alike to 0.03 mm: what a line about 0.15 mm wide, printed to the rule at its outside edge, would show. THE LINES' WIDTH WAS NOT MEASURED BY THIS READER: its smoothing (a quarter millimeter) is wider than the rule's line, and the 0.55 to 0.6 mm it reports across a line is its own blur. Measured on 2026-11-27 (`held`, below): white 0.10 mm and dark 0.25 mm, so each ring's outside edge lies 0.02 to 0.07 mm of radius from the rule's, and the 1 ring's, 0.13 mm of diameter over, is the farthest outside the rule's 0.05. The spacing is the rule's: 5.00 mm of diameter a ring, within 0.01, between the line middles.",
+      "held": "A SHEET IS SCORED BY THE RINGS PRINTED ON IT AND NOT BY THIS TABLE (operator, 2026-11-22: \"go with the actual target but flag the discrepancy for the shooter\"), and from kernel 0.2.39 (2026-11-27, ledger row O26) a print that states its own scoring rings, `rings.scoring_mm`, each ring's outside edge as measured on the paper, is called against them (pocket/rings.py, `printed`); `rings` here are the book's figures, give each ring its label and its points, and are what a print is held against, 0.75 mm of radius a ring. THE AR-5/10 PRINT STATES ITS TEN RINGS FROM 2026-11-27 (ledger row O26; targets/prints/nra_ar_5_10_air_rifle_10m.json, `rings.scoring_mm` and `scoring_measured`; samples/measured_rings_ar510_20261127/), each ring's outside edge on the same two scans with a rule, read again by pocket/scan_print.py: a line's middle and its own width, the width being the line's light or ink summed across it over the full step from black to paper. THE LINES' WIDTHS: the white lines in the black 0.103 to 0.105 mm, the dark lines outside it 0.245 to 0.251 (both within the rule's 0.1 to 0.2 mm only for the white; ink spreads into the white lines and out from the dark). The white lines' full width at half height, 0.17 mm, is the scanner's blur and not their width. THE 10 RING, the white dot: 0.413 mm across (0.390 to 0.437 over eleven clean views). The 4 ring, the black's rim, 30.585 by that tool (30.61 by pocket/scan_sheet.py). AGAINST THIS TABLE, mm of RADIUS: 10 0.043 inside, 9 0.035, 8 0.028, 7 0.029, 6 0.028, 5 0.024 inside; 4 0.043 outside, 3 0.052, 2 0.060, 1 0.066 outside, the worst. IN STANDARD, by a wide margin; every other reading of the widths moves no ring more than 0.053 mm of radius. The print is not switched on (ledger row T10)."
+    },
+    "note": "TRANSCRIBED, and no sheet of it is scored: no hole on this paper is placed well enough to call a ring near a line (pocket/damage.py), and the scorer's refusal stands. The operator's own calls of the shot sheet are by eye and are not a gauged truth (samples/new_targets_20261119/calls/)."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema": "stshot_pocket.rule_table.v1",
+  "name": "asa_100yd",
+  "title": "ASA Universal 100-Yard Benchrest, the 25-bull sheet",
+  "units": "in",
+  "rings": [
+    {"label": "X",  "points": 10, "outer_radius_in": 0.100},
+    {"label": "10", "points": 10, "outer_radius_in": 0.260},
+    {"label": "9",  "points": 9,  "outer_radius_in": 0.675},
+    {"label": "8",  "points": 8,  "outer_radius_in": 1.090},
+    {"label": "7",  "points": 7,  "outer_radius_in": 1.505},
+    {"label": "6",  "points": 6,  "outer_radius_in": 1.920},
+    {"label": "5",  "points": 5,  "outer_radius_in": 2.335},
+    {"label": "4",  "points": 4,  "outer_radius_in": 2.750}
+  ],
+  "scoring": {"method": "plug_touch", "gauge": "rule_plug", "words": "The rule's own scoring plug is laid on the hole whatever was fired (gauge_in.default, the .35 plug), and the shot earns the highest ring whose ink that plug touches at its outer edge. The kernel's method since 2026-10-18, named here from kernel 0.2.18 so that another rule set may name another (pocket/rings.py SCORING_METHODS)."},
+  "touch_rule": "the gauge, centred on the hole, touching the outer edge of a ring's ink earns that ring; an X counts 10",
+  "touch_eps_in": 1e-9,
+  "flat_zone": {"points": 3, "words": "Any shot landing within the target square and outside of the \"4 Ring\" will be scored a 3.", "square": "the bull's cell in the measured lattice (operator, 2026-10-18)"},
+  "gauge_in": {"default": 0.35, "note": "the target's own scoring plug, whatever was fired (the ASA rule, read 2026-11-12: \"Scoring will be done with a .35 caliber scoring plug\"); the default, which a shooter may change in Settings to the pellet's own caliber"},
+  "sheet": {"record_cols": 5, "record_rows": 5, "nominal_pitch_mm": 176.0, "note": "THE SHEET THIS RULE IS SHOT ON, as data (kernel 0.2.14, 2026-11-18; audit of 2026-11-17: the sheet's shape was a literal in both kernels). record_cols by record_rows: the record bulls the rule scores (\"the 25 target sheet\"), which the whole-sheet check holds a photograph to; the sight-in rows are however many the print has and are not counted here. nominal_pitch_mm: the bulls' spacing the kernel first guesses the scale from, before it has read a ring (about 7 in; the prints measured run 176 to 186, and each print's own is in targets/prints). A print is told from another by targets/prints/<name>.json, not by this."},
+  "multiple_shots": {"asa": "Only one shot per target on the 25 target sheet. The ASA will rely on the local venue rules for resolving multiple shots on a target.", "default": "highest-minus-10", "default_source": "the three 100-yard events that publish a rule, read 2026-11-12: Pyramyd Cup (pyramydaircup.com/competitions/benchrest), RMAC (rockymountainairgunchallenge.com/rules) and Extreme Benchrest (extremebenchrest.com/extreme-benchrest-rules) each count the highest shot on a bull and take 10 off for every shot over 25", "pocket": "a named venue rule, pocket/rings.py DOUBLES_RULES; the default is this table's"},
+  "ties": "Tie scores will revert to the number of \"X\".",
+  "group_figures": {"es_min_n": 2, "mr_min_n": 2, "sd_min_n": 6, "words": "the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent (the one rule, design specification 0 and 8.4; Wind-Fxx's scorer)"},
+  "provenance": {
+    "status": "MEASURED",
+    "source": "https://airgunsporting.org/benchrest-rules",
+    "source_title": "Universal 100-Yard Benchrest Competition Rules (June 2019)",
+    "read": "2026-10-18",
+    "read_again": "2026-11-08",
+    "diameters_in_as_published": {"X": 0.200, "10": 0.520, "9": 1.350, "8": 2.180, "7": 3.010, "6": 3.840, "5": 4.670, "4": 5.500},
+    "implementation_of_record": "~/Wind_Fix/wind_fix/scoring.py (ASA_RINGS_IN), ported to ~/Target_Auto_Scoring/stshot/score/rings.py and from there to pocket/rings.py on 2026-10-18",
+    "measured_against_paper": {
+      "date": "2026-11-09",
+      "sheet": "the NorthEast Airgun Classic 36 x 48 in print (TARGET BY SKOUT AIRGUNS), one bull cut from a pristine sheet and laid flat",
+      "instrument": "flatbed scanner at its nominal 600 dpi (23.622 px/mm), the scan samples/official_36x48/scans/2026-11-09_cutout_tag_bull_and_tape_scan_600dpi.pdf; a steel tape in the same scan reads 23.593 px/mm over 100 mm, so the scanner's scale is true to 0.12 %",
+      "method": "pocket/bull.read_bull on the decoloured scan: every ring fitted as its own circle on its outer edge",
+      "rings_fitted": ["9", "8", "7", "6", "5", "4"],
+      "outer_radius_mm_measured": {"9": 17.166, "8": 27.591, "7": 38.137, "6": 48.649, "5": 59.152, "4": 69.595},
+      "outer_radius_mm_table": {"9": 17.145, "8": 27.686, "7": 38.227, "6": 48.768, "5": 59.309, "4": 69.850},
+      "worst_mm": 0.26,
+      "fit_rms_mm": 0.028,
+      "scale_vs_scanner_percent": -0.43,
+      "scale_vs_tape_percent": -0.31,
+      "earlier": "the same bull at 200 dpi, flat on the sheet: rings 9 to 5 within 0.11 mm, scale -0.33 % (scans/2026-11-09_bull_and_tag_scan_200dpi.pdf)",
+      "not_resolved": "X and 10: the two thin inner lines are not matched by the line finder on a scan"
+    },
+    "note": "The radii are the published diameters halved (TRANSCRIBED 2026-10-18) and, on 2026-11-09, MEASURED on one bull of the NorthEast Airgun Classic print by flatbed scan with a steel tape in frame: rings 9 to 4 within 0.26 mm of the table, the print about 0.3 % under it. The wall photographs of 2026-11-08 had read the rings about 1 % larger than the registration tag; the tag's black square then measured 50.38 mm by scan and 50.35 / 50.44 mm by steel rule against its 50.80 nominal, so the difference was the tag's print (0.8 % small), not the rings or the table."
+  }
+}

@@ -1,0 +1,26 @@
+{
+ "name": "ibs_rimfire_50yd_red_national_target",
+ "title": "IBS Rimfire 50 Yards, red (The National Target Co.)",
+ "rule": null,
+ "default_rule": "ibs_rimfire_50yd_red",
+ "scored_by_shape": true,
+ "standing": "tag_measured",
+ "rings_from": "photograph",
+ "layout": {
+  "cols": 5,
+  "rows": 6,
+  "ink_hue": {"center": -8.0, "within": 14.0, "measured": "KERNEL 0.2.93 (ledger O207; samples/raise_0293_20261209, scripts/o207_tell.py): the median over the bulls of the hue of the colored pixels within one bull radius of each bull's center, on the three photographs of this print in hand: -11 (IMG_2335), -9 (IMG_2337), -13 (IMG_2511); the 100 yd red reads -9 to -3 on three and the 50 yd green 41 to 72 on eight. It tells this print from the 50 yd green, whose shape also fits its sheets (pocket/sheet.py, LOOK_ALIKE_ROW_OUT's note)"},
+  "pitch_mm": [65.89, 65.7],
+  "tolerance_mm": 3.0,
+  "cells": ["SSSS.", "RRRRR", "RRRRR", "RRRRR", "RRRRR", "RRRRR"],
+  "col_mm": [0.0, 66.05, 132.02, 197.83, 263.6],
+  "row_mm": [0.0, 80.2, 145.9, 211.56, 277.25, 343.51],
+  "bull_diameter_mm": 57.11,
+  "black_bulls": false,
+  "pale_ink": true,
+  "numbered_rings": false,
+  "measured": "THE SHAPE DERIVED BY THE AGENT FROM A PHOTOGRAPH (R-spacing-derived, 2026-11-30; ledger row O86), filed at stage 2's build (2026-12-02, kernel 0.2.61): new_targets_20261128/held_apart/ibs_rimfire_50yd_red_national_target/IMG_2337.DNG measured by the long side, 457.6 mm by the operator's steel tape (samples/measured_20261130/results/tuning3/ibs_red50_2337.measured.json; draft samples/measured_20261130/shape_drafts/ibs_rimfire_50yd_red_national_target.draft.json). 29 bodies on the grid, a body from its grid place 0.2 mm median, 0.78 worst. The places are mm from the grid's first column and first row, right and down, the sheet upright; the bull's diameter is the record bodies' median size as the finder fused them, the outer edge of the outermost ink, not a ring measured. The way up is told by the cells. Its shape is the IBS Green's (the same cells, columns 66.0 mm apart in both): where a sheet fits both, the shooter picks (R-shooter-picks, 2026-12-02; ledger row O115)."
+ },
+ "source": "the sheet in hand, photographed 2026-11-28: IBS Rimfire 50 Yards, red, The National Target Co. The record bulls are numbered 1 to 25 on the paper. The head row is four bulls marked S and the title box. A row of nine small bulls of line rings at the foot, marked S, was not found by the finder on the photograph the shape was derived from and is not placed here.",
+ "note": "A TARGET KNOWN BY ITS SHAPE, with no rule of its own and no rings on file: scored by its default rule, a table laid on the bull's center, switched on at kernel 0.2.64 and not in the library (operator, 2026-12-03: \"switch on the six stage-2 prints\"; ledger O116). Filed at stage 2's build, step 1 (2026-12-02)."
+}

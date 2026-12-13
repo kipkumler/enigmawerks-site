@@ -1,0 +1,426 @@
+{
+ "name": "stshot_asa_24x24",
+ "title": "ST•SHOT 24 x 24 in, 25 bulls",
+ "rule": "asa_100yd",
+ "scored_by_shape": true,
+ "released": false,
+ "standing": "tag_measured",
+ "rings_from": "artwork",
+ "sheet_in": {
+  "width": 24,
+  "height": 24
+ },
+ "layout": {
+  "cols": 5,
+  "rows": 6,
+  "pitch_mm": [
+   114.3,
+   93.167
+  ],
+  "tolerance_mm": 3.0,
+  "measured": "THE ARTWORK'S OWN FIGURES, NOT YET A PRINTED SHEET MEASURED WITH A RULE (2026-11-25, kernel 0.2.32). Read from the code that draws the sheet, Target_Auto_Scoring/tools/target_geometry.py (`layout(SKUS[\"24x24\"])`), by samples/stshot_asa_tags_20261125/scripts/make_prints.py, and held to the drawn PDF's own lines by tests/test_pocket_tags.py (samples/stshot_asa_tags_20261125/artwork/ST_SHOT_target_24x24.pdf, SHA-256 7ba8981cdc67385418ef0a3fa5099f4195312b6276fc3d546b3cd2f968e2ba6d). A print of it is these figures as far as the printer kept its scale, and no further: the sheet's own 4.000 in scale cross is there for that, and a printed sheet measured with a rule is owed before the print is switched on.",
+  "cells": [
+   "RRRRR",
+   "RRRRR",
+   "RRRRR",
+   "RRRRR",
+   "RRRRR",
+   "SSSSS"
+  ],
+  "col_mm": [
+   0.0,
+   114.3,
+   228.6,
+   342.9,
+   457.2
+  ],
+  "row_mm": [
+   0.0,
+   93.167,
+   186.334,
+   279.502,
+   372.669,
+   465.099
+  ],
+  "bull_diameter_mm": 76.454,
+  "first_bull_from_sheet_mm": [
+   76.2,
+   79.604
+  ],
+  "tags": {
+   "family": "36h11",
+   "black_mm": 26.0,
+   "marks": [
+    {
+     "id": 100,
+     "corners_mm": [
+      [
+       44.15,
+       33.584
+      ],
+      [
+       70.15,
+       33.584
+      ],
+      [
+       70.15,
+       59.584
+      ],
+      [
+       44.15,
+       59.584
+      ]
+     ]
+    },
+    {
+     "id": 101,
+     "corners_mm": [
+      [
+       158.45,
+       33.584
+      ],
+      [
+       184.45,
+       33.584
+      ],
+      [
+       184.45,
+       59.584
+      ],
+      [
+       158.45,
+       59.584
+      ]
+     ]
+    },
+    {
+     "id": 102,
+     "corners_mm": [
+      [
+       272.75,
+       33.584
+      ],
+      [
+       298.75,
+       33.584
+      ],
+      [
+       298.75,
+       59.584
+      ],
+      [
+       272.75,
+       59.584
+      ]
+     ]
+    },
+    {
+     "id": 103,
+     "corners_mm": [
+      [
+       387.05,
+       33.584
+      ],
+      [
+       413.05,
+       33.584
+      ],
+      [
+       413.05,
+       59.584
+      ],
+      [
+       387.05,
+       59.584
+      ]
+     ]
+    },
+    {
+     "id": 104,
+     "corners_mm": [
+      [
+       44.15,
+       126.751
+      ],
+      [
+       70.15,
+       126.751
+      ],
+      [
+       70.15,
+       152.751
+      ],
+      [
+       44.15,
+       152.751
+      ]
+     ]
+    },
+    {
+     "id": 105,
+     "corners_mm": [
+      [
+       158.45,
+       126.751
+      ],
+      [
+       184.45,
+       126.751
+      ],
+      [
+       184.45,
+       152.751
+      ],
+      [
+       158.45,
+       152.751
+      ]
+     ]
+    },
+    {
+     "id": 106,
+     "corners_mm": [
+      [
+       272.75,
+       126.751
+      ],
+      [
+       298.75,
+       126.751
+      ],
+      [
+       298.75,
+       152.751
+      ],
+      [
+       272.75,
+       152.751
+      ]
+     ]
+    },
+    {
+     "id": 107,
+     "corners_mm": [
+      [
+       387.05,
+       126.751
+      ],
+      [
+       413.05,
+       126.751
+      ],
+      [
+       413.05,
+       152.751
+      ],
+      [
+       387.05,
+       152.751
+      ]
+     ]
+    },
+    {
+     "id": 108,
+     "corners_mm": [
+      [
+       44.15,
+       219.918
+      ],
+      [
+       70.15,
+       219.918
+      ],
+      [
+       70.15,
+       245.918
+      ],
+      [
+       44.15,
+       245.918
+      ]
+     ]
+    },
+    {
+     "id": 109,
+     "corners_mm": [
+      [
+       158.45,
+       219.918
+      ],
+      [
+       184.45,
+       219.918
+      ],
+      [
+       184.45,
+       245.918
+      ],
+      [
+       158.45,
+       245.918
+      ]
+     ]
+    },
+    {
+     "id": 110,
+     "corners_mm": [
+      [
+       272.75,
+       219.918
+      ],
+      [
+       298.75,
+       219.918
+      ],
+      [
+       298.75,
+       245.918
+      ],
+      [
+       272.75,
+       245.918
+      ]
+     ]
+    },
+    {
+     "id": 111,
+     "corners_mm": [
+      [
+       387.05,
+       219.918
+      ],
+      [
+       413.05,
+       219.918
+      ],
+      [
+       413.05,
+       245.918
+      ],
+      [
+       387.05,
+       245.918
+      ]
+     ]
+    },
+    {
+     "id": 112,
+     "corners_mm": [
+      [
+       44.15,
+       313.085
+      ],
+      [
+       70.15,
+       313.085
+      ],
+      [
+       70.15,
+       339.085
+      ],
+      [
+       44.15,
+       339.085
+      ]
+     ]
+    },
+    {
+     "id": 113,
+     "corners_mm": [
+      [
+       158.45,
+       313.085
+      ],
+      [
+       184.45,
+       313.085
+      ],
+      [
+       184.45,
+       339.085
+      ],
+      [
+       158.45,
+       339.085
+      ]
+     ]
+    },
+    {
+     "id": 114,
+     "corners_mm": [
+      [
+       272.75,
+       313.085
+      ],
+      [
+       298.75,
+       313.085
+      ],
+      [
+       298.75,
+       339.085
+      ],
+      [
+       272.75,
+       339.085
+      ]
+     ]
+    },
+    {
+     "id": 115,
+     "corners_mm": [
+      [
+       387.05,
+       313.085
+      ],
+      [
+       413.05,
+       313.085
+      ],
+      [
+       413.05,
+       339.085
+      ],
+      [
+       387.05,
+       339.085
+      ]
+     ]
+    }
+   ],
+   "stated": "THE SHEET IS FOUND BY THESE AND BY NOTHING ELSE (kernel 0.2.32, targets/SCHEMA.md): sixteen AprilTag 36h11 tags, ids 100 to 115, each 26 mm across its black, upright, on the four by four places between the record bulls. `corners_mm` are each tag's black square's corners, upper left, upper right, lower right, lower left, in this print's frame (mm from bull 1's center, x across, y down). The artwork's figures, as `layout.measured` says."
+  }
+ },
+ "rings": {
+  "edges_mm": [
+   3.556,
+   5.08,
+   11.684,
+   13.208,
+   32.766,
+   34.29,
+   53.848,
+   55.372,
+   74.93,
+   76.454
+  ],
+  "measured": "THE ARTWORK'S: each ring is a line 0.030 in (0.762 mm) wide whose OUTER edge is at the ASA diameter (target_geometry.RING_DIA_IN, LINE_IN; gen_targets.draw_bull), and both its edges are stated, inner then outer, for the rings X, 10, 9, 8, 7. The sheet prints no ring outside the 7: a shot past it is the rule's to call, and how is not decided. Not measured on paper."
+ },
+ "artwork_ink": {
+  "file": "stshot_asa_24x24_ink.png",
+  "sha256": "5a8f221077d815a327d1818bf4e876777a9e7d5b0e1bee26f0461eef9684e2bc",
+  "px_per_mm": 8.0,
+  "first_cell_px": [609.6, 636.832],
+  "line_mm": 0.762,
+  "what": "THE WHOLE SHEET'S INK AS ITS ARTWORK DRAWS IT (kernel 0.2.102, ledger row O245; R-kinds-d-e, R-kind-e-build; targets/SCHEMA.md): 4877 x 4877 pixels at 8 px a mm, upright, white paper and black ink, the sheet's corner at the picture's. EVERY PRINTED REVISION'S INK IS LAID TOGETHER, the darkest of the three at each pixel: the three revisions differ only in the company's name at the foot, the sheet does not print which it is, and the kernel is not asked to tell. A sheet found by its tags is read against it (pocket/artwork.py): ink whose place is known is never a hole. Measured at 12, 8 and 6 px a mm on the answer key's six photographs (samples/kind_e_build_o245_20261212/README.md): 8 reads as 12 does, 6 loses one hole of the pasted photograph. first_cell_px is layout.first_bull_from_sheet_mm at this scale; line_mm the ring line's width (rings.measured).",
+  "source": "Target_Auto_Scoring's artwork PDFs, tools/ST_SHOT_target_24x24.pdf at each of the three commits in `revisions`, drawn by tools/gen_targets.py; each PDF held to its SHA-256 when the picture is made",
+  "revisions": [
+   {"lockup": "enigma_gunwerks", "commit": "1447ace", "path": "tools/ST_SHOT_target_24x24.pdf", "sha256": "d247888e2a0dd2a92a30da53f8de058a7760f2f87b125a22215a1bd8276dfc82"},
+   {"lockup": "airworks", "commit": "65cec89", "path": "tools/ST_SHOT_target_24x24.pdf", "sha256": "8a4446cacb76abc9bf317e5a86d6c8d36ca5648eaaf65def610e75b178776d23"},
+   {"lockup": "enigmawerks", "commit": "56d8d04", "path": "tools/ST_SHOT_target_24x24.pdf", "sha256": "7ba8981cdc67385418ef0a3fa5099f4195312b6276fc3d546b3cd2f968e2ba6d"}
+  ],
+  "made": {"by": "samples/kind_e_build_o245_20261212/scripts/make_ink.py --ppm 8 (Fable, ledger row O245), outside the kernel: pymupdf draws each PDF in gray", "date": "2026-12-12"}
+ },
+ "source": "ST•SHOT's own 24 x 24 in sheet, drawn by Target_Auto_Scoring/tools/gen_targets.py: 25 record bulls numbered 1 to 25 left to right and head to foot, five sighters S1 to S5 in a row at the foot under the columns, thin black ASA rings on white with a gapped crosshair, sixteen AprilTags between the record bulls, corner crosshairs and a 4.000 in scale cross. In the release scope as scored (operator, 2026-11-25: \"If Pocket can read reg tag, it can read the tags for the other sheets here\").",
+ "note": "A TARGET FOUND BY ITS PRINTED TAGS (kernel 0.2.32; targets/SCHEMA.md). Its bulls are thin lines and no finder of bulls holds one, so the shape finders pass this print over and the tags place every bull (sheet._tag_lattice). `cells`, `col_mm` and `row_mm` state every bull's and sighter's center. SWITCHED ON AT KERNEL 0.2.67, 2026-12-03 (R-when-able, the operator: \"ST•SHOT 24x24 - switch on when able\"), its four checks shown by the library scoreboard at kernel 0.2.66 (docs/library_scoreboard.md: found 3 of 3, way up 3 of 3, rings the artwork's; no unshot photograph is asked of it, R-step0-owed). NOT IN THE LIBRARY (`released` false): its count fails there on unflagged bulls (IMG_2332 5 for the agent's 10, short on bulls 8 and 17; the pasted sheet 10 for 12, short on bull 24), the marks stage's (ledger T3). `standing` is the internal working state."
+}

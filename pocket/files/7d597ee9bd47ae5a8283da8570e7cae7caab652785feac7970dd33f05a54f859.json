@@ -1,0 +1,57 @@
+{
+ "schema": "stshot_pocket.rule_table.v1",
+ "name": "usas_precision_pistol_50yd",
+ "title": "USA Shooting, 50 yard precision pistol target: the 25 m and 50 m precision pistol target reduced for 25 and 50 yards (USAS 6.3.4.5A); the NRA B-19",
+ "units": "in",
+ "rings": [
+  {"label": "X", "points": 10, "outer_radius_in": 0.440551},
+  {"label": "10", "points": 10, "outer_radius_in": 0.890551},
+  {"label": "9", "points": 9, "outer_radius_in": 1.790551},
+  {"label": "8", "points": 8, "outer_radius_in": 2.690551},
+  {"label": "7", "points": 7, "outer_radius_in": 3.590551},
+  {"label": "6", "points": 6, "outer_radius_in": 4.490551},
+  {"label": "5", "points": 5, "outer_radius_in": 5.390551},
+  {"label": "4", "points": 4, "outer_radius_in": 6.290551},
+  {"label": "3", "points": 3, "outer_radius_in": 7.190551},
+  {"label": "2", "points": 2, "outer_radius_in": 8.090551},
+  {"label": "1", "points": 1, "outer_radius_in": 8.990551}
+ ],
+ "scoring": {
+  "method": "plug_touch",
+  "gauge": "rule_plug",
+  "words": "As the B-39's table (usas_rapid_fire_pistol_50ft.json), the same book: Rule 6.3.5.3, the measuring edge for 5.6 mm (.22) events, 5.60 mm (+0.05/ -0.00 mm), and the book's rule that ring diameters are to the outside edges (6.3.3.5 in that table's reading). NOT READ AGAIN HERE: this draft took the gauge and the edge from the B-39's table and read again only page 204 and 205's rule (README section 2.2).",
+  "not_stated": "THAT THE INNER TEN IS AN X: as the B-39's table writes its own inner ten, under the label X scoring 10; the rule names an \"Inner Ten\" and gives it no letter. THE GAUGE for a center-fire caliber: this target is shot with center-fire pistols too (\"precision stage of Center fire\"), whose gauge (6.3.5.1, 9.65 mm) is the caller's to name."
+ },
+ "touch_rule": "a plug 5.60 mm (0.2205 in) across, centered on the hole, touching the outside edge of a ring earns that ring; outside the 1 ring is a miss",
+ "touch_eps_in": 1e-09,
+ "flat_zone": {"points": 0, "words": "USAS 6.3.4.5A gives no ring past the 1: a hit outside it scores nothing", "square": "none: past the 1 ring is a miss"},
+ "gauge_in": {"default": 0.220472, "note": "Rule 6.3.5.3's measuring edge for 5.6 mm events at its nominal figure, as the B-39's table. TAKEN BY THE AGENT, NOT YET THE OPERATOR'S FOR THIS TABLE."},
+ "sheet": {"record_cols": 1, "record_rows": 1, "nominal_pitch_mm": 182.4, "note": "ONE BULL, AND NO SPACING. 182.4 is the black's diameter by the rule (the 7 ring), stated so that the file loads."},
+ "multiple_shots": {
+  "usas": "USAS 6.3.5A, as transcribed in the B-39's table (not read again here). A precision series is fired several shots to the one bull.",
+  "default": "lowest",
+  "default_source": "TAKEN AS THE B-3's AND B-39's TABLES TAKE THEIRS. Under R-one-bull every hole on a print of one bull is a shot whatever mode is named.",
+  "pocket": "a named rule, pocket/rings.py DOUBLES_RULES",
+  "one_shot_a_bull": false
+ },
+ "ties": "not transcribed",
+ "group_figures": {"es_min_n": 2, "mr_min_n": 2, "sd_min_n": 6, "words": "the kernel's one rule for a group's figures, not the rule book's: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"},
+ "provenance": {
+  "status": "TRANSCRIBED",
+  "source": "https://m.usashooting.org/app/uploads/2022/04/2013_USAS_GTR.pdf",
+  "source_title": "USA Shooting, General Technical Rules, Edition 2013",
+  "source_sha256": "f5dbccfa65f35128aef3a529b1cac73a077bd3aaf958951b8a780cbcd6c1eae5",
+  "source_bytes": 3166279,
+  "read": "2026-12-01",
+  "read_how": "the PDF as served 2026-12-01, the same bytes by SHA-256 as the copies read 2026-11-22 and 2026-11-27 (153 pages), its text extracted with PyMuPDF (samples/prep_print_drafts_20261201/scripts/p2_rule_text.py) and read by the agent: rule USAS 6.3.4.5A, printed pages 204 and 205. No figure was seen.",
+  "diameters_mm_as_published": {"Inner Ten": 22.38, "10": 45.24, "9": 90.96, "8": 136.68, "7": 182.40, "6": 228.12, "5": 273.84, "4": 319.56, "3": 365.28, "2": 411.00, "1": 456.72},
+  "as_published_note": "USAS 6.3.4.5A, \"25m Precision and 50m Pistol Target for Reduced Distance / 50 Yard Precision Pistol Target\", printed page 204: the ten rings, each with its tolerance (10 ring 0.2 mm, 9 0.4, 8 0.6, 7 to 1 1.0), \"Inner Ten = 22.38(0.2mm).\", \"Black from 7 to 10 rings = 182.4mm.\", \"Ring Thickness: 0.2mm to 0.5mm.\", a card of 503 mm by 503 mm or more; page 205: ring values 1 to 9 printed in the zones on the vertical and the horizontal, the 10 zone not numbered. `outer_radius_in` is each figure halved and divided by 25.4, to six places. THE NAME B-19 IS IN NEITHER BOOK: not in this one, and not in the NRA Precision Pistol Rules, Revised February 2026 (https://competitions.nra.org/media/10579/2026-precisionpistol_rulebook.pdf, SHA-256 3d89a6e32c41c903426ed074a31fd6223a94d8cae9447f8308f75c2d82a1bc49, 76 pages), whose full text was searched for B-19 with the B-3 and B-8 found in the same search as the positive control. B-19 is the paper's own (at the foot's right corner, read on IMG_2230), as B-39 is on the B-39's paper. That this drawing is USAS 6.3.4.5A's is the paper's title (\"25/50 YD PISTOL TARGET / REDUCED UIT TARGET FOR USE ON ENGLISH MEASUREMENT DISTANCES\") and its eleven rings' proportions (README section 2.3), not a book's word.",
+  "implementation_of_record": "pocket/rings.py, `call` under the method `plug_touch`",
+  "measured_against_paper": null,
+  "paper_beside_the_rule": {
+   "paper": "one UNSHOT sheet, photographed (IMG_2230), no scan: samples/prep_print_drafts_20261201/work/b19_IMG_2230_rings.json",
+   "read": "IN PROPORTION ONLY. The photograph has no scale of its own, so the black is set to the rule's 182.40 and every other ring read against it: each outside edge within 0.59 mm of radius of the rule's, the inner five within 0.04. That is not the R-scale's 1 per cent to file a print or judge it in or out of standard: a scan with a rule is (docs/2026-11-22_one_bull_targets_measured.md section 6)."
+  },
+  "note": "FILED AT KERNEL 0.2.57, RAISE B (ledger row T14; operator, 2026-12-01: \"Yes, add B-19 to the queue\"), from samples/prep_print_drafts_20261201/, checked in samples/prep_from_scans_20261201/ section 5 (all eleven radii within 0.00001 mm of the book's figures). The figures are the book's, read again that day; nothing in it is measured. Its print, nra_25_50yd_pistol_american_target, is not switched on."
+ }
+}

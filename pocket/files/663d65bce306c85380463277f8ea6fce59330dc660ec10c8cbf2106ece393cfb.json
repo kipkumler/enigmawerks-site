@@ -1,0 +1,56 @@
+{
+  "schema": "stshot_pocket.rule_table.v1",
+  "name": "ibs_rimfire_50yd_red",
+  "title": "IBS Rimfire 50 Yard, the Red target (2024 Ver 1.1; the official target)",
+  "units": "in",
+  "rings": [
+    {"label": "X",  "points": 10, "outer_radius_in": 0.031},
+    {"label": "10", "points": 10, "outer_radius_in": 0.125},
+    {"label": "9",  "points": 9,  "outer_radius_in": 0.250},
+    {"label": "8",  "points": 8,  "outer_radius_in": 0.375},
+    {"label": "7",  "points": 7,  "outer_radius_in": 0.500},
+    {"label": "6",  "points": 6,  "outer_radius_in": 0.625},
+    {"label": "5",  "points": 5,  "outer_radius_in": 0.750},
+    {"label": "4",  "points": 4,  "outer_radius_in": 0.875},
+    {"label": "3",  "points": 3,  "outer_radius_in": 1.000},
+    {"label": "2",  "points": 2,  "outer_radius_in": 1.125}
+  ],
+  "scoring": {
+    "method": "plug_touch",
+    "gauge": "rule_plug",
+    "book_name": "Best Edge",
+    "words": "Best edge (the book's lines 918 to 919 name the method and do not define it): a circle is laid on the hole, and the shot earns the highest ring whose line that circle touches. Lines 926 to 929 give the doubtful shot to an IBS approved reticule, read by the outside diameter of its scribed mark for the caliber used. THE CIRCLE IS 0.224 in, the operator's decision of 2026-11-20 on the book's silence (\"take all recs stated\"): the book is for the .22 rimfire alone and its bullet is 0.224 across. It is the rule's stated circle as the ASA table's is its .35 plug, and so the kernel calls this table by `plug_touch`, which lays the rule's own circle unless the shooter names another; until that day the table named `best_edge`, the caliber entered (0.22). A shooter who scores 'by the hole' names his caliber and that circle is laid.",
+    "not_stated": "Which edge of a ring's printed line a touch is to; whether a bare touch counts; the diameter of the reticule's mark for a .22. ALL THREE DECIDED BY THE OPERATOR, 2026-11-20 (\"take all recs stated\"): touching the OUTER edge of the line earns the ring, and the book's figure is taken as to that edge; a bare touch counts; the circle for a .22 is 0.224 in, changeable in Settings."
+  },
+  "touch_rule": "a circle 0.224 in across, centered on the hole, touching the outer edge of a ring's line earns that ring; the X is earned by a touch of the center dot as a ring is, and counts 10 (the operator's decisions of 2026-11-20 on the book's silence)",
+  "touch_eps_in": 1e-9,
+  "flat_zone": {"points": 0, "words": "NOT STATED in the book: what a shot inside a record bull's box and outside its 2 ring scores. DECIDED BY THE OPERATOR ON THE BOOK'S SILENCE, 2026-11-20 (\"I take your rec; record it\"): IT SCORES 0, AND IT IS THAT BULL'S SHOT. The reasoning: the book gives values to rings only, and under best edge a shot that touches no ring has earned none; the ASA book's flat 3 is ASA's own sentence and cannot be borrowed; the book scores a bull with no shot 0 (lines 939 to 940), so the two agree; and it errs low. The box is the bull's ground (the book uses a box so for sighters, lines 943 to 944), so a second shot in that box is an extra shot on that bull and the lower counts (lines 941 to 942). Until that day this was the kernel's assumption, the same 0. A shooter who knows otherwise sets it under Custom.", "decided": {"by": "the operator", "on": "2026-11-20", "what": "0, and the bull's shot"}, "square": "the bull's printed box"},
+  "gauge_in": {"default": 0.224, "note": "THE OPERATOR'S DECISION OF 2026-11-20 (\"take all recs stated\"): the circle for a .22 is 0.224 in, changeable in Settings. The reticule's scribed mark is 'per the caliber used' (line 928) and the book gives no diameter for it; 0.224 is the .22 rimfire bullet's, not the book's figure. It is the circle a sheet of this target is called with unless the shooter names another. Until that day the default was 0.22 and the circle laid was the caliber entered."},
+  "sheet": {"record_cols": 5, "record_rows": 5, "nominal_pitch_mm": 66.15, "note": "25 record bulls numbered 1 to 25 and four sighters, as the Appendix's picture of the target shows (printed page 33). NO SHEET OF THE RED TARGET IS IN HAND: nominal_pitch_mm is the Green print's and is a first guess only, and no print and no shape of this target is on file."},
+  "multiple_shots": {"ibs": "More than one shot on a record bull, with no identifiable crossfire: the lowest shot on the bull is scored (lines 941 to 942). An identifiable crossfire is moved to the offender's target with a point off (lines 934 to 936), which Pocket does not judge.", "default": "lowest", "default_source": "the rule book itself, lines 941 to 942", "pocket": "a named rule, pocket/rings.py DOUBLES_RULES"},
+  "ties": "Match ties by score, then by score with the X count, then by miss and out from bull 1 to bull 25 (lines 949 to 952).",
+  "sighters": "A shot that touches the sighter bounding box on a score target is counted a sighter (lines 943 to 944).",
+  "group_figures": {"es_min_n": 2, "mr_min_n": 2, "sd_min_n": 6, "words": "the kernel's one rule for a group's figures, not the IBS book's: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"},
+  "provenance": {
+    "status": "TRANSCRIBED",
+    "source": "https://internationalbenchrest.com/documents/folder/rules/2025_rimfire_rule_book",
+    "source_page": "https://internationalbenchrest.com/rules, listed there as \"2026 Rimfire Rule Book\"",
+    "source_title": "International Benchrest Shooters 2026, Official Rules for Rimfire Score Competition, Rev 2.00, 5/1/2026",
+    "source_sha256": "bfd58c6d5063f8a1f6f29f6c42251f51f3033f0d30559b5f7c8bf5f42bc99a17",
+    "read": "2026-11-20",
+    "read_how": "the PDF as served that day (36 pages), its text extracted and read by the agent: the section \"50 Yard Score Target\" (printed page 26, lines 876 to 878), \"F. Scoring\" (pages 27 to 28, lines 918 to 946), \"G) Ties\" (page 28, lines 947 to 958) and the Appendix (page 33, line 1040). A search of 2026-11-18 had reported the same figures; this is the first reading in the source.",
+    "diameters_as_published": {"X Dot": 0.062, "10": 0.250, "9": 0.500, "8": 0.750, "7": 1.00, "6": 1.250, "5": 1.500, "4": 1.750, "3": 2.00, "2": 2.250},
+    "as_published_note": "The Appendix heads the list \"2024 50 Yard Rimfire Target Ver 1.1 (Red Target)\" and prints each figure as \"10 Ring = 0.250\" and so on (the X dot without the equals sign). It prints NO UNIT and does not say diameter or radius, nor which edge of a ring's line a figure is to. Taken as inches and diameters, as the Green target's are, where the paper bears it out.",
+    "implementation_of_record": "pocket/rings.py, `call` under the method `plug_touch` with the table's 0.224 in circle (the book's Best Edge)",
+    "measured_against_paper": null,
+    "not_stated": [
+      "the unit of the Appendix's figures, and whether each is a diameter",
+      "which edge of a ring's printed line a figure is to, and the line's width",
+      "what 'Best Edge' means in words: the method is named and not defined",
+      "the diameter of the approved reticule's scribed mark for a .22",
+      "what a shot inside a record bull's box and outside its lowest ring scores",
+      "whether the X dot is earned by a touch as a ring is"
+    ],
+    "note": "TRANSCRIBED from the rule book and not measured against paper: no sheet of the Red target is in hand, no print and no shape of it is on file, and it scores nothing until one is seen. The book: an official 50 yard target (Red Target) \"has been developed\" and will be the official target for rimfire matches (lines 876 to 878)."
+  }
+}

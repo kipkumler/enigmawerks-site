@@ -1,0 +1,85 @@
+{
+ "schema": "stshot_pocket.rule_table.v1",
+ "name": "usas_rapid_fire_pistol_50ft",
+ "title": "USA Shooting, 50 foot rapid fire pistol target: the 25 m rapid fire target reduced for 50 feet (USAS 6.3.4.4A); the NRA B-39",
+ "units": "in",
+ "rings": [
+  {"label": "X", "points": 10, "outer_radius_in": 0.556496},
+  {"label": "10", "points": 10, "outer_radius_in": 1.156496},
+  {"label": "9", "points": 9, "outer_radius_in": 2.116535},
+  {"label": "8", "points": 8, "outer_radius_in": 3.076575},
+  {"label": "7", "points": 7, "outer_radius_in": 4.036614},
+  {"label": "6", "points": 6, "outer_radius_in": 4.996654},
+  {"label": "5", "points": 5, "outer_radius_in": 5.956496}
+ ],
+ "scoring": {
+  "method": "plug_touch",
+  "gauge": "rule_plug",
+  "words": "Rule 6.3.5 (printed page 211): \"When paper targets are used, scoring gauges must be used to score doubtful shot holes. Scoring gauges must comply with the following requirements:\" and 6.3.5.3 (printed page 212): \"Small bore Rifle and Pistol 5.6 mm (.22\") Measuring edge diameter: 5.60 mm (+0.05/ -0.00 mm) ... To be used for: All events using 5.6 mm\". Rule 6.3.3.5 (printed page 188): \"The dimensions of all scoring rings are measured from the outside edges (outside diameter) of the scoring rings.\" So a plug of 5.60 mm, centered on the hole, touching the outside edge of a ring earns that ring.",
+  "not_carried": "USAS 6.3.5A (printed page 211), a group of three or more shots that holds more shots than can be seen, the shooter given the benefit of the doubt and the higher of two possible rings: a scorer's judgment, and the kernel's pile test is not it (AGENTS.md: no point is given for a shot nobody sees). USAS 6.3.5B, the plus and minus marks of a plugged shot. Rule 6.3.5.1, the 9.65 mm gauge of the center fire pistol events: a center-fire caliber is called with its own gauge, named by the caller.",
+  "not_stated": "THAT A SHOT TOUCHING A RING EARNS IT is not said in this rule's own section in the text read: the sentence found, \"All bullet holes are scored according to the highest value of the target scoring zone or ring that is touched by that bullet hole\", stands on printed page 195 under a USA Shooting 50 foot rifle target, and is taken here as the book's general sense, as the ISSF's is. THAT THE INNER TEN IS AN X: the rule names an \"Inner Ten\" (28.27 mm) and gives it no letter; of inner tens the book says, of that rifle target (printed page 196), \"It is not necessary to score inner tens except if needed for tie-breaking\". It is written here under the label X, the kernel's one name for a ten counted apart, scoring 10. THE OPERATOR'S WORD, 2026-11-28 (\"Yes to all four\", item 4; docs/rulings.md, ledger O25): \"The B-39's inner ten is written as X, and the plugs stand as filed\"."
+ },
+ "touch_rule": "a plug 5.60 mm (0.2205 in) across, centered on the hole, touching the outside edge of a ring earns that ring (Rules 6.3.5.3 and 6.3.3.5); outside the 5 ring, the black's rim, is a miss",
+ "touch_eps_in": 1e-09,
+ "flat_zone": {
+  "points": 0,
+  "words": "USAS 6.3.4.4A gives no ring past the 5, which is the black's rim: a hit outside it scores nothing",
+  "square": "none: past the 5 ring is a miss"
+ },
+ "gauge_in": {
+  "default": 0.220472,
+  "note": "Rule 6.3.5.3's measuring edge for 5.6 mm (.22) events, 5.60 mm (+0.05/ -0.00 mm), at its nominal figure, in inches. THE OPERATOR'S WORD, 2026-11-28 (\"Yes to all four\", item 4; docs/rulings.md, ledger O25): \"the plugs stand as filed\", 5.60 mm for the B-39. The one sheet in hand was shot with a .22 airgun pellet (operator, 2026-11-20)."
+ },
+ "sheet": {
+  "record_cols": 1,
+  "record_rows": 1,
+  "nominal_pitch_mm": 302.59,
+  "note": "ONE BULL, AND NO SPACING. The key wants a figure over zero; 302.59 is the black's diameter by the rule (the 5 ring), stated so that the file loads, and is no spacing of bulls, as the B-3's table states its own."
+ },
+ "multiple_shots": {
+  "usas": "USAS 6.3.5A (printed page 211): \"Courses of fire that require multiple shots on a bull's-eye will occasionally have groups of three or more shots that contain more shots than can be seen. When that happens and there is no evidence that missing shots went elsewhere, the shooter will be given the benefit of the doubt and credited with the missing shots. If the missing shots could be in either of two scoring rings, the shooter will be credited with the higher value.\" The rapid fire event is fired in series of five shots; every hit on the one bull is a shot of the score.",
+  "default": "lowest",
+  "default_source": "TAKEN AS THE B-3's TABLE TAKES ITS OWN, AND NOT READ IN THIS BOOK: the book's rules for too many shots on a paper target (\"Too many shots per paper target\", found in the text and not transcribed here) were not read for this table. The kernel's rules for a bull with several holes count ONE shot a bull, and this target is ONE BULL SHOT FIVE TIMES OR MORE: a sheet of it is a practice sheet in the app's sense (AGENTS.md, 2026-11-25), every hole a shot with its own call. Match scoring of it is not any rule the kernel carries; the operator's to decide whether it is wanted.",
+  "pocket": "a named rule, pocket/rings.py DOUBLES_RULES",
+  "one_shot_a_bull": false
+ },
+ "ties": "not transcribed: the book's section 6.15, TIE-BREAKING (its contents' printed page 285), was not read for this table; inner tens are counted for it (printed page 196)",
+ "group_figures": {
+  "es_min_n": 2,
+  "mr_min_n": 2,
+  "sd_min_n": 6,
+  "words": "the kernel's one rule for a group's figures, not the rule book's: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"
+ },
+ "provenance": {
+  "status": "TRANSCRIBED",
+  "source": "https://m.usashooting.org/app/uploads/2022/04/2013_USAS_GTR.pdf",
+  "source_title": "USA Shooting, General Technical Rules, Edition 2013 (its running foot's words, \"Edition 2013\"; \"For Use in USA Shooting Sanctioned Competitions\")",
+  "source_sha256": "f5dbccfa65f35128aef3a529b1cac73a077bd3aaf958951b8a780cbcd6c1eae5",
+  "source_bytes": 3166279,
+  "read": "2026-11-27",
+  "read_how": "the PDF as served that day (153 pages; the same bytes as the copy read on 2026-11-22, by its SHA-256), its text extracted with PyMuPDF and read by the agent: rule USAS 6.3.4.4A (printed pages 202 and 203), rule 6.3.3.5 (page 188), rules 6.3.5 to 6.3.5.3 and USAS 6.3.5A to 6.3.5C (pages 211 and 212), and the words on scoring a hole and on inner tens under the 50 foot rifle target (pages 195 and 196). No figure was seen (Figure 4, the numerals and the aiming lines, is a picture). One edition read; whether a later one exists was not established.",
+  "diameters_mm_as_published": {
+   "Inner Ten": 28.27,
+   "10": 58.75,
+   "9": 107.52,
+   "8": 156.29,
+   "7": 205.06,
+   "6": 253.83,
+   "5": 302.59
+  },
+  "as_published_note": "USAS 6.3.4.4A, \"50 Foot Rapid Fire Pistol Target: 25 meter rapid fire pistol target reduced for 50 foot (for the Rapid Fire Pistol event and the Rapid Fire stage of the Center Fire and Sport Pistol events)\": \"10 Ring 58.75mm (0.2mm)\", \"9 Ring 107.52mm (0.2mm)\", \"8 Ring 156.29mm (0.5mm)\", \"7 Ring 205.06mm (0.5mm)\", \"6 Ring 253.83mm (0.5m)\" (the book's own slip for mm), \"5 Ring 302.59mm (0.5mm)\", \"Inner Ten = 28.27mm (0.2mm).\", \"Black from 5 to 10 rings = 302.59mm.\", \"Ring Thickness: 0.5mm to 1.0mm.\", \"Minimum visible size of target card: 335mm x 335mm (13.2 x 13.2 inches).\" Ring values 5 to 9 are printed in the scoring zones in vertical lines only, the 10 zone carries no number, and white horizontal aiming lines, each 75.65 mm long and 3.03 mm wide, replace the ring values left and right of the center. Diameters, by rule 6.3.3.5, to the outside edges. `outer_radius_in` is each figure halved and divided by 25.4, to six places. THE NAME B-39 IS NOT THIS BOOK'S: it is printed on the paper (\"B-39 1989\", at the foot's right corner of the American Target Co. sheet, read on the photograph IMG_2241 on 2026-11-27), the NRA's number for the same drawing; the NRA's Precision Pistol Rules of February 2026 give no B-39 in their Section 4 (a search of the whole text finds none).",
+  "implementation_of_record": "pocket/rings.py, `call` under the method `plug_touch`",
+  "measured_against_paper": null,
+  "paper_beside_the_rule": {
+   "paper": "the American Target Co. sheet in hand (T5, shot), by two 600 dpi flatbed scans with a steel rule, 2026-11-20, read 2026-11-22: docs/2026-11-22_one_bull_targets_measured.md sections 3.3 and 3.4",
+   "rule_mm": {"X": 28.27, "10": 58.75, "9": 107.52, "8": 156.29, "7": 205.06, "6": 253.83, "5": 302.59},
+   "paper_mm": {"X": 28.21, "10": 58.89, "9": 107.48, "8": 156.48, "7": 204.87, "6": 253.92, "5": 302.54},
+   "paper_outside_edge_mm": {"X": 28.43, "10": 59.11, "9": 107.67, "8": 156.66, "7": 205.04, "6": 254.10, "5": 302.54},
+   "edge_less_rule_radius_mm": {"X": 0.08, "10": 0.18, "9": 0.07, "8": 0.18, "7": -0.01, "6": 0.13, "5": -0.03},
+   "what_the_paper_figures_are": "`paper_mm` is the print's `rings.edges_mm`: six white lines in the black at their MIDDLES, 0.17 to 0.22 mm wide, and the black's rim, an edge. `paper_outside_edge_mm` is each line's outside edge as the measuring document's table gives it. Each the mean of the two scans, which differ by 0.05 mm or less.",
+   "read": "IN STANDARD BY THE PRODUCT RULE OF 2026-11-22 (AGENTS.md): no scoring ring's outside edge lies more than 0.18 mm of radius from where the rule puts it. The ring lines are 0.17 to 0.22 mm wide where the rule says 0.5 to 1.0; the test is of edges and is untouched.",
+   "held": "THE RULE'S FIGURES STAND IN `rings`, as the other tables' do; the paper differs from them by 0.18 mm of radius at most."
+  },
+  "note": "TRANSCRIBED AND FILED 2026-11-27 with kernel 0.2.38 in the Python (ledger rows O25 and T12), with its print (targets/prints/nra_50ft_rapid_fire_american_target.json). NO SHEET OF IT IS SCORED FOR A SHOOTER: its print has `scored_by_shape` and `released` false. Two things in it were the agent's and wanted the operator's word before a switch-on, the inner ten written as X and the gauge; he gave it on 2026-11-28 (\"Yes to all four\", item 4; docs/rulings.md, ledger O25). The print has since been switched on (kernel 0.2.54) and released (kernel 0.2.58)."
+ }
+}

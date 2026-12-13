@@ -1,0 +1,64 @@
+{
+  "schema": "stshot_pocket.rule_table.v1",
+  "name": "rimfire_benchrest_league",
+  "title": "Rimfire Benchrest League, the red 25-bull sheet (Targets Online 7320025): ring values by the numerals the paper prints, set by Enigmawerks, no published rule being found",
+  "units": "in",
+  "rings": [
+    {"label": "X", "points": 10, "outer_radius_in": 0.047441},
+    {"label": "9", "points": 9,  "outer_radius_in": 0.150000},
+    {"label": "8", "points": 8,  "outer_radius_in": 0.252756},
+    {"label": "7", "points": 7,  "outer_radius_in": 0.431102},
+    {"label": "6", "points": 6,  "outer_radius_in": 0.601575},
+    {"label": "5", "points": 5,  "outer_radius_in": 0.805118},
+    {"label": "4", "points": 4,  "outer_radius_in": 1.021850}
+  ],
+  "scoring": {
+    "method": "plug_touch",
+    "gauge": "rule_plug",
+    "words": "NO PUBLISHED RULE WAS FOUND FOR THIS TARGET, and its rules are Enigmawerks' (operator, 2026-11-22: \"All four approved ... I think T3 is a kind of 'ad-hoc' tgt and we make the rules\"). A circle is laid on the hole, and the shot earns the highest ring whose line that circle touches; a shot touching a line takes the higher value. THE CIRCLE IS 0.224 in, the circle the operator set for a .22 on the IBS rimfire tables on 2026-11-20 (\"the circle for a .22 is 0.224 in, changeable in Settings\") and approved for this target on 2026-11-22; so the kernel calls this table by `plug_touch`, which lays the table's own circle unless the shooter names another, as it calls those tables.",
+    "values_follow_the_paper": "The sheet prints a numeral in each band of every bull: 4 in the outermost red band, then 5, 6, 7, 8 and 9 inward (seen on bulls 20 and 25 of IMG_2280, 2026-11-22). The values here are those numerals: the center dot is 10 and X, the band about it 9, and so outward to 4 inside the last line; a shot outside the last line is 3. They replace the values first set on 2026-11-22 (X the dot alone, then 10 to 5, 4 outside), which stood one higher than the paper in every band and scored nothing.",
+    "not_stated": "There is no book to be silent. MEASURED SINCE 2026-11-22: which edge each of the print's `rings.edges_mm` is to (see provenance.sizes: the six edges of the three red bands, and the inner edge of the center circle's line). OPEN, AND NOT SETTLED HERE: whether the words \"Marksman Sharpshooter Expert\" printed on the sheet label zones of the bull."
+  },
+  "touch_rule": "a circle 0.224 in across, centered on the hole, touching a ring's line earns that ring; a touch of the center dot is 10 and X; past the last line a shot in the bull's cell scores 3 (the operator's ruling of 2026-11-22)",
+  "touch_eps_in": 1e-09,
+  "flat_zone": {
+    "points": 3,
+    "words": "The operator's ruling of 2026-11-22: a shot outside the last line is 3. HOW FAR OUT IS NOT SAID, and the kernel takes the bull's cell of the lattice, half way to the neighboring bulls, as it takes the ASA sheet's flat 3; past the cell is no shot of this bull. The hole finder does not look past the last line by more than the circle's radius and a millimeter (holes.SEARCH_MARGIN_MM), so a 3 is seldom found, and a record bull with no hole found on a shot card is flagged for the shooter to look.",
+    "decided": {"by": "the operator", "on": "2026-11-22", "what": "3 outside the last line"},
+    "square": "the bull's cell of the lattice (the kernel's reading, not the operator's word)"
+  },
+  "gauge_in": {
+    "default": 0.224,
+    "note": "The circle the operator set for a .22 on the IBS rimfire tables on 2026-11-20, approved by him for this target on 2026-11-22. It is the circle a sheet of this target is called with unless the shooter names another."
+  },
+  "sheet": {
+    "record_cols": 5,
+    "record_rows": 5,
+    "nominal_pitch_mm": 63.41,
+    "note": "25 record bulls, not numbered on the paper, and three smaller sighters at its head, off the lattice. nominal_pitch_mm is the print's own spacing, by its two flatbed scans with a rule of 2026-11-21 (targets/prints/rimfire_benchrest_league_red_targets_online.json; 61.8 by the registration tag through kernel 0.2.26)."
+  },
+  "multiple_shots": {
+    "enigmawerks": "No published rule was found for this target. Set by Enigmawerks on the operator's ruling of 2026-11-22: a record bull with more than one shot counts the lowest shot, as the IBS rimfire book has it for its own 25-bull sheet.",
+    "default": "lowest",
+    "default_source": "the operator's ruling of 2026-11-22 (\"All four approved\"), the fourth of kernel session 11's points: the lowest shot counts, as the IBS rimfire book has it (targets/rules/ibs_rimfire_50yd_green.json)",
+    "pocket": "a named rule, pocket/rings.py DOUBLES_RULES"
+  },
+  "group_figures": {
+    "es_min_n": 2,
+    "mr_min_n": 2,
+    "sd_min_n": 6,
+    "words": "the kernel's one rule for a group's figures: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"
+  },
+  "provenance": {
+    "status": "ASSIGNED",
+    "source": "no published rule found; ring values set by Enigmawerks on the operator's ruling of 2026-11-22 (progress.txt, \"THE OPERATOR'S RULINGS ON KERNEL SESSION 11'S FOUR\")",
+    "read": "2026-11-22",
+    "values": "The operator, 2026-11-22, of kernel session 11's four points: \"All four approved; start the kernel session - I think T3 is a kind of 'ad-hoc' tgt and we make the rules\". The first of the four: the ring values follow the numerals the paper prints, the dot 10 and X, then 9, 8, 7, 6, 5, and 4 in the outermost band; a shot outside the last line is 3. The second: the status ASSIGNED. The fourth: a bull with several holes counts the lowest shot, .22 is the 0.224 in circle, and the table is called by `plug_touch` as the IBS tables are. EARLIER THE SAME DAY, AND REPLACED: \"T3 is a lacuna; no rules apparent. Is it not practical, for this one (at moment) case to allow the shooter to number the rings (or approve our suggestion)? Start from the center as X, 10,9,8,7,6,5,4, outside:3????\" and, asked to count the lines, \"Seven lines; best edge and .22 approved\"; the values first written from those words counted the dot as X alone and so stood one higher than the paper's numerals in every band.",
+    "sizes": "THE PAPER'S OWN, AS MEASURED, and no rule's: the seven diameters of the print's `rings.edges_mm` (2.41, 7.62, 12.84, 21.90, 30.56, 40.90, 51.91 mm), halved and written in inches to six places. MEASURED ON THE SHEET'S TWO FLATBED SCANS WITH A STEEL RULE IN THEM, 2026-11-21, read 2026-11-22 (docs/2026-11-22_t3_print_measured.md) and filed with kernel 0.2.27 on the operator's ruling of that day: 20 whole bulls, each scan at its own rule's scale, each edge where the green channel crosses half way between the red and the paper; the two scans within 0.035 mm on every edge. The six outer figures are the edges of the three red bands. THE X RING'S EDGE IS THE INNER EDGE OF THE CENTER CIRCLE'S LINE, 2.41 mm (operator, 2026-11-22, of the recommendation that the X ring keep the inner edge as the file had it: \"I accept all your recs\"); the line's middle is 2.77 and its outer edge 3.14. THROUGH KERNEL 0.2.26 the sizes were the registration tag's on IMG_2190.DNG, 2026-11-18 (2.43, 7.46, 12.65, 21.43, 30.01, 40.13, 51.05 mm), which the scans show to be these at 98.2 %: 1.83 % small on the six band edges, the outer line 0.43 mm of radius short.",
+    "edges_mm_as_measured": [2.41, 7.62, 12.84, 21.90, 30.56, 40.90, 51.91],
+    "print": "targets/prints/rimfire_benchrest_league_red_targets_online.json, standing `tag_measured`: never shown to a user and not in the published sheet list",
+    "implementation_of_record": "pocket/rings.py, `call` under the method `plug_touch` with the table's 0.224 in circle",
+    "measured_against_paper": null,
+    "note": "ASSIGNED: no published rule was found for this target. The ring VALUES are Enigmawerks', by the numerals the paper prints, on the operator's ruling of 2026-11-22; the ring SIZES are the paper's own as measured on its two flatbed scans with a rule (by the registration tag through kernel 0.2.26). It is not a rule book's table and not a rule's table checked on paper. Filed with kernel 0.2.26, which scores a sheet found by its shape where its print names a rule set; its sizes corrected with kernel 0.2.27, which also withholds the sheet from shooters (the print's `released`)."
+  }
+}

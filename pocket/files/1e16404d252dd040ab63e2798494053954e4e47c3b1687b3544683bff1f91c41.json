@@ -1,0 +1,96 @@
+{
+ "name": "nra_tq_1_1_national_target",
+ "title": "NRA TQ-1/1, Official 50-Ft. Rifle Target (The National Target Co.)",
+ "rule": "nra_tq_1_1_50ft",
+ "scored_by_shape": true,
+ "released": false,
+ "switched_on": "KERNEL 0.2.66, THE STAGE 3 RAISE, on the operator's word of 2026-12-03: \"yes, switch on the TQ‑1/1 at the Stage 3 raise\" (R-b39-filed, ledger O60). Its `held_back` (black_ink, filed at 0.2.57) is gone; it states the most its rings may misfit (`rings.misfit_max_mm`, 0.225 mm) and its clean reference. NOT released. ITS CARD ON ITS ONE SHOT SHEET, IMG_2397, at every quarter turn: 9 holes and 46, for his 13, two of his outside the printed square (the shortfall is the counting stage's: two holes in one tear, two at the center almost one). THE 2 ZONE: scored inside the printed square (the rule's `flat_zone.square_mm`), and LOOKED FOR only within 74.9 mm of the center, which the card says; ledger O145.",
+ "standing": "tag_measured",
+ "rings_from": "ruled_scan",
+ "layout": {
+  "cols": 1,
+  "rows": 1,
+  "cells": [
+   "R"
+  ],
+  "col_mm": [
+   0.0
+  ],
+  "row_mm": [
+   0.0
+  ],
+  "bull_diameter_mm": 38.19,
+  "black_bulls": true,
+  "white_lines_in_black_band": true,
+  "measured": "FILED AT KERNEL 0.2.57, 2026-12-01, BY A 600 DPI FLATBED SCAN WITH A STEEL RULE of an UNSHOT sheet (new_targets_20261201/nra_tq_1_1_unshot_scan/Last  last batch 2 3.tif, SHA-256 cccc358d9c40e2ce69b109b8203ecc89435630476417f977d1983232ac4237e0; samples/prep_from_scans_20261201/, stages f1 to f5). THE SCALE IS THE SCAN'S: down, the scan's own rule, 23.6293 px a mm (27 bands of the rule, within 0.02 per cent of each other); across, the scanner's 23.6002. THE DRAFT OF THE SAME DAY FROM TWO PHOTOGRAPHS (samples/prep_print_drafts_20261201/) TOOK THE PAPER TO BE 11.000 in LONG AND IT IS NOT: every figure of it is 1.2203 times this scan's (the one factor that lays its eight rings on the scan's, each then within 0.04 mm but the 3 ring, 0.19), and the photographed paper is 229.0 mm long, not 279.4. bull_diameter_mm is the black's rim, 38.19 mm, read on 714 rays of 720 (pocket/scan_print.read_part_bull, unchanged), the 6 ring's edge, the body the kernel takes the bull by. ONE BULL: no spacing, no pitch_mm or tolerance_mm, as the B-3. THE PRINTED SQUARE FRAME, which bounds the 2 zone, is 159.878 by 159.734 mm between its lines' middles and 160.217 by 160.094 mm outside to outside (6.31 in), its four lines within 0.015 degree of square, the bull's center -0.012 and -0.021 mm from its middle; it is stated nowhere a kernel reads it. NO TITLE WINDOWS: a print of one bull is not served by them as they stand (samples/prep_titles_clean_20261201/README.md section 3)."
+ },
+ "rings": {
+  "edges_mm": [
+   3.43,
+   11.89,
+   20.4,
+   28.84,
+   38.19,
+   45.8,
+   88.66,
+   142.03
+  ],
+  "misfit_max_mm": 0.225,
+  "misfit_max_measured": "THE MOST A SHEET'S RINGS MAY MISFIT THESE EDGES AND BE SCORED AS THIS PRINT (kernel 0.2.66, stage 3; ledger rows O60, O69): the RMS of the bull's ring edges about the stated ones at one scale, as the ring reader gives it. MEASURED 2026-12-03 on this print's two photographs, each found and read at all four quarter turns by the kernel as built (samples/stage3_build_20261203/results/build/tq_*.json): IMG_2393, unshot, 8 of 8 edges, 0.023 mm (0.00061 of the black's 38.19); IMG_2397, the shot sheet, 8 of 8, 0.090 mm (0.00236). 0.225 mm is 2.5 times the worse of its own, the NRA B-39's rule. A lone bull of the five-spot read as this print (IMG_2233, 2234, 2239, 2242, 2243) fits as near, 0.0020 to 0.0023 of the black, and is put out by the finder's gate on stated edges, not by this figure: it leaves the 88.66, and on one the 3.43, unread. PROVISIONAL: two photographs of two sheets.",
+  "measured": "ON THE SAME SCAN, ONE BULL VIEW: every line of the bull's median profile, each on 720 rays (none left out) about the one center that fits them all (pocket/scan_print.read_part_bull, unchanged; results/measure_tq11.json): four white lines in the black at their middles, 3.426, 11.890, 20.403, 28.844 (the 10, 9, 8 and 7); the black's rim, 38.191 (the 6); and three dark lines on the paper at their middles, 45.795, 88.663, 142.032 (the 5, 4 and 3). THERE IS NO 2 RING LINE: the 2 zone is the square inside the printed frame (layout.measured) and outside the 3 ring. THE SAME RINGS BY THE PHOTOGRAPHS' DRAFT, divided by 1.2203: within 0.04 mm each but the 3 ring, which the photographs read 0.19 mm large, their lens's distortion at the paper's edge.",
+  "scoring_mm": [
+   {
+    "label": "10",
+    "outside_edge_mm": 3.766
+   },
+   {
+    "label": "9",
+    "outside_edge_mm": 12.24
+   },
+   {
+    "label": "8",
+    "outside_edge_mm": 20.753
+   },
+   {
+    "label": "7",
+    "outside_edge_mm": 29.194
+   },
+   {
+    "label": "6",
+    "outside_edge_mm": 38.191
+   },
+   {
+    "label": "5",
+    "outside_edge_mm": 46.255
+   },
+   {
+    "label": "4",
+    "outside_edge_mm": 89.013
+   },
+   {
+    "label": "3",
+    "outside_edge_mm": 142.392
+   }
+  ],
+  "scoring_measured": "Each a line's middle plus its width, the full width at half height on the same scan (0.34 to 0.35 mm the white lines, 0.46 the 5, 0.35 and 0.36 the 4 and 3); the 6 the rim as it is. Read the AR-5/10's way (the line's summed light), the white lines would come some 0.03 mm smaller in radius. AGAINST THE NRA SMALLBORE RIFLE RULES' 50 FT TABLE (targets/rules/nra_smallbore_rifle_50ft.json, Rule 4.2), BY LABEL, OF RADIUS: 10 -0.022, 9 -0.014, 8 +0.001, 7 -0.008, 6 +0.261, 5 +0.052: THE 10 TO 5 ARE THAT BOOK'S RINGS, within 0.26 mm of radius, the black the furthest. The book gives no 4, 3 or 2. The photographs' draft said these rings were the A-17's enlarged 1.22 times; that was its scale, and they are the A-17's book's at their own size."
+ },
+ "source": "the shot sheet and an unshot sheet of the same print, photographed 2026-11-29 (new_targets_20261129/nra_tq_1_1/, IMG_2397 and IMG_2393). SEEN ON THE PHOTOGRAPHS AND ON THE SCAN OF 2026-12-01, NOT MEASURED: at the head NATIONAL RIFLE ASSOCIATION over OFFICIAL 50-FT. RIFLE TARGET; one bull in a printed square frame; the numerals 2 3 4 5 left of the bull on the horizontal in the white, 6 7 8 9 in the black; under the frame Position, Name, Street, Town, Shooting Witnessed by, Score, and SHOTS TOUCHING A SCORING RING RECEIVE THE HIGHER VALUE; at the foot THE NATIONAL TARGET CO., 2940 Washington Blvd. Baltimore, MD 21230, N.R.A. LICENSE NO 1, in a box; at the foot's right the NRA seal (OFFICIAL COMPETITION, COPYRIGHT 2009 NATIONAL RIFLE ASSOCIATION) and NRA TQ-1/1. THE PART NUMBER IS PRINTED: NRA TQ-1/1. Its maker is The National Target Co., not the American Target Co. of the other NRA prints on file.",
+ "clean_reference": {
+  "file": "nra_tq_1_1_national_target_clean.jpg",
+  "sha256": "a3537f2041eefda9a5508940895df0a6fc5d69e66b1f2c6cfe3612dc0f2e67b3",
+  "px_per_mm": 10.0,
+  "first_cell_px": [
+   898.0,
+   1008.9
+  ],
+  "way_up_reach_mm": 60.0,
+  "way_up_reach_measured": "KERNEL 0.2.66, STAGE 3 (ledger row O60; samples/stage3_recognizing_20261203/README.md section 2): the way up is read within 60 mm of the bull's center, where the numerals are. 86 % of this picture's unround ink lies 85 to 156 mm out, the printed square and the form, which read alike at every quarter turn (0.85 to 0.90 at all four) and of which a shot sheet's flat holds 0.226 and 0.232, under the comparison's floor: no quarter was read. Within 45 to 70 mm the right quarter is 0.97 against 0.31 at most (IMG_2393) and 0.96 against 0.24 (IMG_2397).",
+  "what": "FILED AT KERNEL 0.2.57, RAISE B (ledger rows O60, O96): a flatbed scan of an UNSHOT sheet of this print, cut clear of its steel rule, brought to 10 px a mm by each scan's own steel rule down the scan (stage f1: 23.629 to 23.632 px a mm, every band of the rule within 0.02 per cent) and the scanner's 23.6002 across, no rule lying across (docs/2026-11-25_a17_layout_measured.md section 2); UPRIGHT BY ITS PRINTED SQUARE FRAME: its four lines read 0.002 to 0.015 degree from square, their mean 0.006, taken out; the bull's center stands within 0.02 mm of the frame's middle; WHAT THE SCAN DOES NOT COVER is the paper's median tone, clear of every bull's reach (73 mm); cut to the paper (1765 by 2284 px); NOT SOFTENED, AND NO SOFTENING COULD BE CHOSEN: MEASURED AT THE RAISE (samples/raise_b_20261201/README.md), the print switched on in a wrapper alone, NEITHER PHOTOGRAPH OF THIS PRINT IS READ. The shot IMG_2397 is not found as this print, unsoftened or softened 0.2 or 0.4 mm (\"the lattice is 4 x 3 but 5 cell(s) hold no bull\": its holes or its frame are taken for bulls of a sheet of many); the unshot IMG_2393 is found as it and refused, its way up not told against this picture, unsoftened and at 0.4 mm. Both are owed before the print is switched on (ledger row O60). No left_out place is stated: none was looked for.",
+  "source": "new_targets_20261201/nra_tq_1_1_unshot_scan/ in the corpus, scanned by the operator 2026-12-01 at 600 dpi with a steel rule: Last  last batch 2 3.tif, SHA-256 cccc358d9c40e2ce69b109b8203ecc89435630476417f977d1983232ac4237e0",
+  "made": {
+   "by": "samples/prep_from_scans_20261201/scripts/f4_clean.py tq11, from stages f1 to f3 of the same folder (preparation for raise B; operator, 2026-12-01: \"Yes, file them all\"); filed to the byte at the raise",
+   "date": "2026-12-01"
+  }
+ },
+ "note": "FILED AT KERNEL 0.2.57, RAISE B, FOR LEDGER ROW O60: the draft of samples/prep_print_drafts_20261201/ as corrected 2026-12-01 by samples/prep_from_scans_20261201/ from the unshot sheet's ruled scan (operator, 2026-12-01: \"Verify\"). WHAT IS OPEN: (1) SETTLED: which table scores it. Its 10 to 5 are the NRA 50 ft smallbore book's within 0.26 mm of radius, its 4, 3 and 2 in no book; the operator, 2026-12-01: \"your call on rule book\", and the agent's call is its own numbered rings as measured (R-numbered-rings), the table nra_tq_1_1_50ft; (2) the 2 zone is a printed square, and the kernel's flat zone is a lattice cell: kernel work; (3) rings.misfit_max_mm, owed before it is switched on, is not measured, and a lone TQ-1/5(T) bull fits its six inner edges within 0.08 mm, so the 4 and 3 must be read to tell them apart (README section 6); (4) the paper's nominal size: sheet_in is left out (README section 4.3); (5) FOUND AT THE RAISE: the shot sheet IMG_2397 is not found as this print and the unshot IMG_2393's way up is not told (clean_reference.what). NOT SCORED: scored_by_shape and released false. standing tag_measured, as every NRA print on file: an internal working state, never shown to a user."
+}

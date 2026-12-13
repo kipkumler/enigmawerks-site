@@ -1,0 +1,74 @@
+{
+ "name": "dirty_bird_16_bull",
+ "title": "Dirty Bird, 16 bulls",
+ "rule": "dirty_bird_16_bull",
+ "scored_by_shape": true,
+ "released": true,
+ "standing": "tag_measured",
+ "rings_from": "ruled_scan",
+ "layout": {
+  "cols": 4,
+  "rows": 4,
+  "pitch_mm": [
+   76.23,
+   76.22
+  ],
+  "tolerance_mm": 3.0,
+  "cells": [
+   "RRRR",
+   "RRRR",
+   "RRRR",
+   "RRRR"
+  ],
+  "col_mm": [
+   0.0,
+   76.23,
+   152.46,
+   228.69
+  ],
+  "row_mm": [
+   0.0,
+   76.22,
+   152.43,
+   228.65
+  ],
+  "bull_diameter_mm": 76.34,
+  "black_bulls": true,
+  "white_lines_in_black_band": true,
+  "holes_show_light": true,
+  "reactive_coating": true,
+  "reactive_coating_measured": "A PRINT OF A REACTIVE COATING (kernel 0.2.75, ledger O164; R-clean-diff-reactive, operator 2026-12-05): its holes found as the difference in color from a clean bull made from the sheet, on its shot sheet T13 (IMG_2282, his count of 30) and three unshot photographs (IMG_2205 to IMG_2207): 8 errors and no false hole, against 16 and 2 by the disc finder with two of the four not finished in 45 minutes (samples/clean_diff_reactive_20261205/README.md)",
+  "holes_show_light_measured": "ON THE 0.2.69 HARVEST OF EVERY CARD OF THE SCOREBOARD'S LIST, 2026-12-05 (samples/marks_o75_20261204/README.md section 11; kernel 0.2.73, ledger row O75): a shot lifts this print's black ink and shows the light layer under it, so a true hole's caliber's disc is no more than 0.505 darker than gray 0.35 over its 25 holes labeled a hole, and its false holes are discs of black ink (86 of the 92 labeled no hole over 0.6). A place over 0.6 is no hole (score_photo.no_hole_here, its fifth rule): the cards 47 errors and 59 unshot holes to 15 and 2, no labeled hole dropped.",
+  "center_disc_mm": 12.2,
+  "center_disc_measured": "THE SOLID RED DISC AT EACH BULL'S CENTER, 12.20 mm across: the innermost of rings.edges_mm, measured as `rings.measured` says (where its redness halves; the median of 8 bulls on the scan of 2026-11-24). Stated here so that a sheet may be found by its sixteen red centers (kernel 0.2.30, targets/SCHEMA.md; the operator, 2026-11-25: \"yes\"): the black, 76.34 mm on a spacing of 76.22, meets its neighbors' and no bull's body stands alone in a photograph.",
+  "title": {
+   "windows_mm": [
+    [
+     104.0,
+     258.45,
+     6.0,
+     3.0
+    ],
+    [
+     118.5,
+     258.45,
+     6.0,
+     3.0
+    ]
+   ],
+   "measured": "BY A FLATBED SCAN WITH A STEEL RULE CLEAR OF THE LOGO, 2026-11-25 (kernel 0.2.31): t13_shot_scan_20261125_foot_rule_600dpi.tif, T13's foot, scanned by the operator that day for this (\"DB, T13 footer scan w/rule\"; SHA-256 29417b8b433a0060097f18ad21a2ef9c2a082139e03b536f17af874b31cf1917), read by samples/dirty_bird_foot_20261125/scripts/f1_logo_windows.py. THE TITLE IS THE LOGO AT THE SHEET'S FOOT (the operator, 2026-11-25: \"WE earlier slved the orientation issue by incorporating its title; that should include its footer, where necessary. Dont complicate or add unnecessary tasks to the shooter\"): a black oval between the second and third columns, the words \"Dirty Bird\" in white on it and \"Splattering Targets\" under them, a bird standing on it. THE SCALE IS THE RULE'S: down the scan 23.624 px a mm by the scan's own rule (237 marks over 236 mm, misfit 0.56 px; 0.03 % from the scanner's 23.632 of 2026-11-21), across it the scanner's 23.602 of 2026-11-20, no rule lying across this scan. The scan is laid on this print's lattice by a turn and a shift and NO SCALE, through its nine whole red centers: misfit 0.12 mm at most, 0.06 median. WHAT THE SCAN SHOWS, mm across from the first column's centers and below the foot row's (228.65): \"Dirty Bird\" from 102.9 to 125.5 across and 29.0 to 33.2 below with the y's tail, \"Dirt\" ending at 111.85 and \"Bird\" running from 115.75 to 125.5; \"Splattering Targets\" from 105.65 to 123.25 across and 33.5 to 35.75 below; the oval's foot 37.4 below. THE TWO WINDOWS are 6 by 3 mm, 29.8 to 32.8 below the foot row: 104.0 to 110.0 across, from inside the D to the r of \"Dirt\", and 118.5 to 124.5, from the B's end into the d of \"Bird\"; each 1 mm or more inside its line's ends, the oval's black about them. They read 0.576 and 0.529 on the scan (sheet._window_ink). THEY WERE FIRST STATED FROM THE PHOTOGRAPH IMG_2282 laid on the lattice, the same day, no scan then holding the letters (the unshot scan of 2026-11-24 ends in the fourth row; on T13's scan of 2026-11-21 the foot lies under the rule); held to this scan they stand as stated, the photograph's figures within 0.2 mm of the scan's. THE SAME PLACES TURNED HALF ROUND ABOUT THE LATTICE'S MIDDLE are in the head margin, 29.8 to 32.8 above the head row: 118.69 to 124.69 across, BARE ON A SCAN WITH A RULE (the unshot half of 2026-11-24, which holds the sheet from its fold at about 112.7 across: it reads 0.005), 4 mm clear of the black and 3.3 mm above the punched hole (110 to 119 across, 17.5 to 26.5 above the head row); and 104.19 to 110.19 across, which is IN NO SCAN CLEAR OF ITS RULE (left of the unshot half's fold; under the rule on T13's scan of 2026-11-21) and is seen bare in the photograph alone. WAIVED by the operator, 2026-11-27 (\"Yes, if no downside\", to the offer that the photograph stand for that strip; ledger row O8, closed): that second bare place on a scan with a rule is no longer owed, and it stands as seen bare in the photograph. WHAT THE WINDOWS READ on IMG_2282, the one photograph of this print on file, the logo's two and then the bare two: 0.381 and 0.366, 0.013 and 0.007 from the raw at 18 px a mm; 0.374 and 0.356, 0.013 and 0.007 on the kept picture at 4.5 px a mm (fixtures/disk_candidates/photo_dirty_bird_raw.jpg). T13 has handwriting in its head margin (\"8,9\" from 99 to 110 across, 30 to 38 above the head row) and it lies outside both bare places."
+  },
+  "measured": "BY ONE FLATBED SCAN WITH A STEEL RULE IN IT, 2026-11-24, read 2026-11-24/25 (docs/2026-11-24_new_material_run.md, section 4): dirty_bird_clean_scan_20261124_half_rule_600dpi.tif, an UNSHOT half, two columns of four bulls, at the scanner's scale measured by its rule on 2026-11-21 (23.602 px a mm across, 23.632 down). Each bull's center its red disc's centroid; a grid fitted to the eight, misfit 0.03 mm at most, the half turned 0.46 degrees on the scanner; the spacing 76.23 mm across and 76.22 down. THE OTHER HALF BY SYMMETRY (the operator: the sheet is symmetric): its two columns repeat the spacing. CHECKED on the two shot halves of T13 (T13_shot_scan_20261121_half_a and _b, three columns each, across the middle of the sheet): centers within 0.10 and 0.12 mm of this grid at most, their own spacings within 0.07 mm of it. The bull's diameter is the black's outer edge, 76.34 mm (samples/new_material_20261124/scripts/s38_dirty_bird_line_edges.py; 76.4 by s31 in 0.05 mm steps). Owed: the outer columns measured on a scan of them, and a whole sheet's spacing end to end."
+ },
+ "rings": {
+  "edges_mm": [
+   12.2,
+   25.0,
+   50.44,
+   76.34
+  ],
+  "measured": "ON THE SAME SCAN (s38, results/dirty_bird_line_edges_unshot_half.json), the median of 8 bulls, each over 720 rays in 0.01 mm steps: the red disc's edge 12.20 mm (where its redness halves); the two white lines, thin lines and so one figure each at their middle (targets/SCHEMA.md), 25.00 and 50.44 mm, each 0.28 mm wide (inner and outer edges 24.75 to 25.31 and 50.16 to 50.71, the outer edges being what targets/rules/dirty_bird_16_bull.json scores by); the black's outer edge 76.34 mm. Spreads over the 8 bulls 0.03 to 0.12 mm of radius. The scan is of an unshot sheet, so no hole or numeral is left out; the white flecks on it are scuffs (the operator's word)."
+ },
+ "source": "the sheets in hand: an unshot Dirty Bird scanned in one half on 2026-11-24, and T13, a shot one photographed and scanned in two halves on 2026-11-21, its foot scanned again with the rule clear of the logo on 2026-11-25. Sixteen record bulls, four by four, not numbered on the paper; the Dirty Bird logo at the foot. No maker's part number read. No rule book for it has been found.",
+ "note": "A TARGET KNOWN BY ITS SHAPE (kernel 0.2.16; targets/SCHEMA.md). `cells` is the lattice from the head of the upright sheet: R a record bull. The bulls are labeled 1 to 16 left to right and head to foot, which is how the operator numbers T13's. The lattice reads the same upside down and there is no bull off it, and THE LOGO AT THE FOOT TELLS WHICH WAY UP A SHEET LIES (kernel 0.2.31; `layout.title`, two windows on its letters, measured on a scan with a rule as `layout.title.measured` says): a sheet photographed upside down comes out flipped (`upright_by` title), the same numbers on the same bulls, and nothing is asked of the shooter. Where the logo does not say (out of the frame, covered, or something lying or written in the head margin's two bare places) nothing is guessed and the sheet is taken as photographed (`upright_by` photograph). Filed on the operator's word of 2026-11-25 (\"Yes, that's right; file the layout\"), in targets/ since kernel 0.2.29. `rule` names the table set for it (targets/rules/dirty_bird_16_bull.json, ASSIGNED). IN THE LIBRARY FROM KERNEL 0.2.76 (operator, 2026-12-05: \"Yes, Dirty Bird into the library\"; R-dirty-bird-library, ledger O107): `scored_by_shape` and `released` true, from the library scoreboard at 0.2.75 showing it meeting the bar, its holes found as the difference in color (R-clean-diff-reactive). Held back until then as `black_ink`. Its table says the target is shot several to a bull, which since kernel 0.2.29 refuses nothing: a sheet is scored in match mode or in practice mode as the shooter says (targets/SCHEMA.md). No opening ratio is stated for its paper (`holes`, targets/SCHEMA.md): none has been measured. `standing` is tag_measured: AN INTERNAL WORKING STATE, never shown to a user (operator, 2026-11-19); measured by scan and not certified, as the League print. Never in the published sheet list (scripts/sheet_list.py)."
+}

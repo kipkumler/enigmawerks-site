@@ -1,0 +1,45 @@
+{
+  "schema": "stshot_pocket.rule_table.v1",
+  "name": "splatterburst_18x24_as_printed",
+  "title": "Splatterburst 4 in bullseye, as printed",
+  "units": "in",
+  "measured_from_print": "splatterburst_18x24_4in",
+  "rings": [
+    {"label": "10", "points": 10, "outer_radius_in": 0.499150, "edge": "outer edge of the first yellow line (25.36 mm)"},
+    {"label": "9",  "points": 9,  "outer_radius_in": 0.997950, "edge": "outer edge of the second yellow line (50.70 mm)"},
+    {"label": "8",  "points": 8,  "outer_radius_in": 1.482640, "edge": "outer edge of the third yellow line (75.32 mm)"},
+    {"label": "7",  "points": 7,  "outer_radius_in": 2.001310, "edge": "the black's outer edge (101.67 mm)"}
+  ],
+  "scoring": {
+    "method": "best_edge",
+    "gauge": "caliber_fired",
+    "book_name": "As printed",
+    "words": "NO RULE BOOK WAS FOUND FOR THIS SHEET. The values are the sheet's own print: the numerals 9, 8 and 7 in the zones out from its first, second and third yellow lines on every bull. The kernel's best_edge lays a circle of the caliber fired and gives the highest ring its near edge touches, so each radius is a ring's OUTER boundary: a line's outer edge, and the black's edge for the 7.",
+    "values_follow_the_paper": "Read by the agent on the ruled scan of 2026-11-21 (samples/batch_o140_20261204/README.md section 3): a red disc ringed by a thin yellow line, then three thin yellow lines on the black. The 9 inside the second line, the 8 inside the third, the 7 the black outside it. The zone inside the first line, with the red disc, carries no numeral and is taken as the 10, one more than the 9 beside it.",
+    "not_stated": "Everything but what the sheet prints. The zone inside the first line is a 10, no X is given for the red disc, and a shot outside the black scores 0: Enigmawerks' recommendation, accepted by the operator 2026-12-04 (\"accept your rec for scoring 12x18\", and asked whether it covered the 18x24 too, \"yes\"; ledger O153). Which edge of a printed line a touch is to: the outer, as the kernel takes the ASA and IBS rules.",
+    "accepted": "The operator, 2026-12-04, of the recommendation (10 for the unnumbered center, then the printed 9, 8 and 7, no X, 0 outside the black): \"accept your rec for scoring 12x18\", and asked \"Does your word cover the 18x24 too?\", \"yes\" (relayed by the coordinating session; ledger O153)."
+  },
+  "touch_rule": "a circle of the caliber fired, centered on the hole, touching the outer edge of a ring's line earns that ring; past the black 0",
+  "touch_eps_in": 1e-09,
+  "flat_zone": {"points": 0, "words": "Not printed: a shot outside the black scores 0, Enigmawerks' reading of a sheet whose lowest printed numeral is 7, accepted by the operator 2026-12-04."},
+  "gauge_in": {"default": 0.22, "note": "Best edge lays the caliber fired, and no other gauge is named for it (rings.gauge_for); this default is not used by that method."},
+  "sheet": {"record_cols": 4, "record_rows": 5, "nominal_pitch_mm": 114.04, "note": "20 record bulls, four across by five down, not numbered on the paper. nominal_pitch_mm is the print's column spacing (targets/prints/splatterburst_18x24_4in.json, 114.04 by 112.0 mm)."},
+  "multiple_shots": {
+    "enigmawerks": "No rule book was found. Not stated on the sheet; the lowest shot counts, the common reading (pocket/rings.py DOUBLES_RULES), set by Enigmawerks and the operator's to confirm.",
+    "default": "lowest",
+    "default_source": "Enigmawerks, no rule being found",
+    "one_shot_a_bull": true,
+    "pocket": "a named rule, pocket/rings.py DOUBLES_RULES"
+  },
+  "group_figures": {"es_min_n": 2, "mr_min_n": 2, "sd_min_n": 6, "words": "the kernel's one rule for a group's figures: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"},
+  "provenance": {
+    "status": "MEASURED",
+    "source": "no rule book found; the values are the sheet's own print; THE SIZES MEASURED BY ENIGMAWERKS ON A FLATBED SCAN WITH A STEEL RULE: T15_scan_20261121_bulls_rule_600dpi.tif (SHA-256 4bd0431b6a8a12b4fbb7a221e02e8b9d879075ed20b8ad7ede4c589a67695117), the unshot foot rows of the shot sheet T15, read 2026-12-04 by pocket/scan_print.py --part (samples/batch_o140_20261204/results/t15_part.json)",
+    "read": "2026-12-04",
+    "sizes": "Each yellow line's middle and width ray by ray over 720 rays on each of four bulls, none whole in the scan (250 to 359 degrees read); each radius the median over the bulls of the line's middle plus half its width (0.34 to 0.35 mm). Spread over the bulls of the lines' middles 0.07, 0.03 and 0.08 mm of diameter; of the black's rim 0.19.",
+    "scale": "The rule lying down the scan, 23.6294 px a mm, and the scanner's 23.602 across of 2026-11-20 (pocket/scan_print.py: a scanner's two scales differ and repeat). The scan holds no rule across, so the sizes across the scan rest on the scanner's figure of another day.",
+    "implementation_of_record": "pocket/rings.py, `call` under the method `best_edge` with the caliber fired",
+    "measured_against_paper": "the scan of 2026-11-21 with a steel rule; no ring plugged on paper",
+    "note": "MEASURED, AS PRINTED (R-default-rule's second choice): no rule book; the values are the numerals the sheet prints; the ring SIZES are this print's own as measured by Enigmawerks on a ruled flatbed scan of four of its bulls."
+  }
+}

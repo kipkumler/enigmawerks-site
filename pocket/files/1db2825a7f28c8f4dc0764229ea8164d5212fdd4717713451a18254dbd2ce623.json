@@ -1,0 +1,110 @@
+{
+ "schema": "stshot_pocket.rule_table.v1",
+ "name": "nra_tq_1_1_50ft",
+ "title": "NRA TQ-1/1, 50 feet: the print's own numbered rings, 10 to 3, and the 2 zone inside its printed square (no rule book gives its sizes)",
+ "units": "in",
+ "rings": [
+  {
+   "label": "10",
+   "points": 10,
+   "outer_radius_in": 0.07413
+  },
+  {
+   "label": "9",
+   "points": 9,
+   "outer_radius_in": 0.24094
+  },
+  {
+   "label": "8",
+   "points": 8,
+   "outer_radius_in": 0.40852
+  },
+  {
+   "label": "7",
+   "points": 7,
+   "outer_radius_in": 0.57469
+  },
+  {
+   "label": "6",
+   "points": 6,
+   "outer_radius_in": 0.75179
+  },
+  {
+   "label": "5",
+   "points": 5,
+   "outer_radius_in": 0.91053
+  },
+  {
+   "label": "4",
+   "points": 4,
+   "outer_radius_in": 1.75222
+  },
+  {
+   "label": "3",
+   "points": 3,
+   "outer_radius_in": 2.80299
+  }
+ ],
+ "scoring": {
+  "method": "plug_touch",
+  "gauge": "rule_plug",
+  "words": "THE PAPER'S OWN WORDS, printed under the frame: \"SHOTS TOUCHING A SCORING RING RECEIVE THE HIGHER VALUE\". No rule book governs this print (README section 1.3). The plug is taken from the NRA Smallbore Rifle Rules (Revised February 2026), Rule 14.3(a), the inward gauge of the NRA's 50 ft rifle target, .2225 to .2240 in, as the A-17's table takes it.",
+  "not_stated": "WHICH EDGE: the paper says touching a ring; taken, as the NRA book says of its own targets, as the outside edge of the line. THE GAUGE is the agent's, from the A-17's book, not this print's. WHAT A SHOT OUTSIDE THE FRAME SCORES: taken as a miss, the paper printing no value there."
+ },
+ "touch_rule": "a plug 0.224 in across, centered on the hole, touching the outside edge of a ring's line earns that ring; inside the printed square and outside the 3 ring, 2; outside the square, a miss",
+ "touch_eps_in": 1e-09,
+ "flat_zone": {
+  "points": 2,
+  "words": "the numeral 2 is printed between the 3 ring and the printed square frame, and no 2 ring line is printed: the 2 zone is the square less the 3 ring",
+  "square_mm": [
+   160.217,
+   160.094
+  ],
+  "square": "THE PRINTED FRAME, 160.217 by 160.094 mm outside to outside about the bull on the ruled scan of 2026-12-01 (6.31 in; the photographs' 195.2 mm was at a paper wrongly taken as 11 in long), the bull's center within 0.021 mm of its middle. NOT A LATTICE CELL, which is what the kernel takes a flat zone's square to be where a table states none (pocket/rings.py, the ASA sheet): a one-bull print has no cell. STATED AS `square_mm` AND READ BY THE KERNEL FROM 0.2.66 (stage 3, ledger row O60; `rings.RuleSet.flat_square_mm`): a plug touching the square's outside edge and clear of the 3 ring scores 2, and one clear of the square is a miss. THE SEARCH DOES NOT YET RUN OUT TO THE SQUARE: a hole is looked for within the 3 ring, the plug's radius and a millimeter (74.9 mm of the center), and the card says so. Tried in the stage 3 build and not kept (samples/stage3_build_20261203/README.md section 2): the comparison with the clean picture run out to the square's corners read 7 holes and 30 on IMG_2397 where it reads 9 and 46 within the 3 ring, two holes at the center lost; ledger row O145"
+ },
+ "gauge_in": {
+  "default": 0.224,
+  "note": "the upper limit of the NRA smallbore book's inward gauge, .2225 to .2240 in (Rule 14.3(a)), as nra_smallbore_rifle_50ft.json takes it. TAKEN BY THE AGENT, NOT THE OPERATOR'S: the TQ-1/1 is in no book."
+ },
+ "sheet": {
+  "record_cols": 1,
+  "record_rows": 1,
+  "nominal_pitch_mm": 38.19,
+  "note": "ONE BULL, AND NO SPACING. 38.19 is the black's diameter on the ruled scan, stated so that the file loads, as the B-3's and B-39's tables state theirs."
+ },
+ "multiple_shots": {
+  "nra": "no book: the TQ targets are training and qualification targets. The sheet in hand carries 13 shots on its one bull (operator, 2026-11-29: \"13 shots, two merging, two almost one\"; docs/2026-11-29_new_targets_inventory.md section 5).",
+  "default": "lowest",
+  "default_source": "TAKEN AS THE B-3's AND B-39's TABLES TAKE THEIRS. Under R-one-bull every hole on a print of one bull is a shot whatever mode is named, so this is not used on a card of it.",
+  "pocket": "a named rule, pocket/rings.py DOUBLES_RULES",
+  "one_shot_a_bull": false
+ },
+ "ties": "no book",
+ "group_figures": {
+  "es_min_n": 2,
+  "mr_min_n": 2,
+  "sd_min_n": 6,
+  "words": "the kernel's one rule for a group's figures, not a rule book's: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"
+ },
+ "provenance": {
+  "status": "MEASURED",
+  "source": "the paper itself: a 600 dpi flatbed scan with a steel rule of an unshot sheet, new_targets_20261201/nra_tq_1_1_unshot_scan/Last  last batch 2 3.tif (SHA-256 cccc358d...), read by samples/prep_from_scans_20261201/ (results/rings.json)",
+  "source_title": "NRA TQ-1/1, Official 50-Ft. Rifle Target, The National Target Co., COPYRIGHT 2009 NATIONAL RIFLE ASSOCIATION (the paper's own words)",
+  "read": "2026-12-01",
+  "rings_as_measured_mm": {
+   "10": 3.766,
+   "9": 12.24,
+   "8": 20.753,
+   "7": 29.194,
+   "6": 38.191,
+   "5": 46.255,
+   "4": 89.013,
+   "3": 142.392
+  },
+  "as_measured_note": "each the diameter of the ring's outside edge on the ruled scan (the line's middle plus its full width at half height; the 6 the rim); `outer_radius_in` is each halved and divided by 25.4. THE PHOTOGRAPHS' DRAFT HAD THEM 1.2203 TIMES LARGER, its paper taken as 11 in long.",
+  "implementation_of_record": "pocket/rings.py, `call` under the method `plug_touch`",
+  "measured_against_paper": null,
+  "note": "FILED AT KERNEL 0.2.57, RAISE B (ledger row O60), from the draft of samples/prep_print_drafts_20261201/ corrected by the ruled scan in samples/prep_from_scans_20261201/ (drafts/). ON THE OPERATOR'S WORD of 2026-12-01, \"your call on rule book\": the agent's call, the print scored by its own numbered rings as measured (R-numbered-rings), this table. The print is NOT SWITCHED ON: its file states no rings.misfit_max_mm, and the 2 zone's square is stated here in words and read by no kernel (`flat_zone.square`).",
+  "status_note": "MEASURED in the schema's sense, every ring read on a flatbed scan with a steel rule. THE DRAFT OF THE PHOTOGRAPHS SAID \"DRAFT, NO STATUS\", WHICH THE KERNEL REFUSES (pocket/rings.py load_table: a status of TRANSCRIBED, MEASURED, SYNTHETIC or ASSIGNED). ITS 10 TO 5 COULD INSTEAD BE TRANSCRIBED: they are the NRA Smallbore Rifle Rules' 50 ft table (Rule 4.2) within 0.26 mm of radius. The operator left the rule book to the agent (\"your call on rule book\", 2026-12-01); the paper's own rings are taken, as measured, for all eight and the 2 zone, so that one table and one paper decide every call."
+ }
+}

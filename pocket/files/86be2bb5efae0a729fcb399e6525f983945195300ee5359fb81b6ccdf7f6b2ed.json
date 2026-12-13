@@ -1,0 +1,57 @@
+{
+  "schema": "stshot_pocket.rule_table.v1",
+  "name": "extreme_benchrest",
+  "title": "Extreme Benchrest (airgun, 75 and 100 yards): the event's own ring sizes, as its rules page publishes them",
+  "units": "in",
+  "rings": [
+    {"label": "X",  "points": 10, "outer_radius_in": 0.100},
+    {"label": "10", "points": 10, "outer_radius_in": 0.2375},
+    {"label": "9",  "points": 9,  "outer_radius_in": 0.625},
+    {"label": "8",  "points": 8,  "outer_radius_in": 1.000},
+    {"label": "7",  "points": 7,  "outer_radius_in": 1.400},
+    {"label": "6",  "points": 6,  "outer_radius_in": 1.790},
+    {"label": "5",  "points": 5,  "outer_radius_in": 2.180},
+    {"label": "4",  "points": 4,  "outer_radius_in": 2.5625}
+  ],
+  "scoring": {
+    "method": "plug_touch",
+    "gauge": "rule_plug",
+    "words": "The rules page: \"Targets will be inward scoring\" and \"All scorecards will be plugged equally\". A plug centered on the hole, touching the outside edge of a ring's line, earns that ring: the kernel's plug_touch, the ASA table's method.",
+    "not_stated": "NOT STATED BY THE RULES PAGE, each taken here as follows and each the operator's to confirm: (1) THE PLUG'S SIZE: no figure is given; the table carries 0.35 in (gauge_in), the ASA rule's plug, the page allowing \"Any pellet gun up to .35 caliber\"; (2) THE UNIT AND WHETHER A FIGURE IS A DIAMETER OR A RADIUS: the figures are printed bare; taken as inches of diameter, which the practice sheet's paper agrees with (provenance.paper_beside_the_rule); (3) WHICH EDGE OF A LINE: taken as the outside edge, the edge a touch rule scores by, the ASA's and the NRA's; read at the line's middle instead, the paper agrees as closely; (4) WHAT TOUCHING MEANS: taken as a bare touch counting, inward; (5) THE X: \"A 10X will be scored higher than a 10\" (ties) is the page's one word of it; taken as a ring of 10 points counted for ties, as the ASA table's; (6) THE SQUARE in which a shot outside the 4 ring scores 3 (flat_zone)."
+  },
+  "touch_rule": "a plug 0.35 in across, centered on the hole, touching the outside edge of a ring's line earns that ring; an X counts 10; outside the 4 ring and on the bull's square, 3",
+  "touch_eps_in": 1e-9,
+  "flat_zone": {"points": 3, "words": "Anything outside of the target rings will be scored a 3", "square": "NOT STATED by the rules page: taken as the bull's cell in the measured lattice, as the ASA table's is (operator, 2026-10-18, of that table)"},
+  "gauge_in": {"default": 0.35, "note": "NOT STATED BY THE RULES PAGE, which says only that cards \"will be plugged equally\" and that \"Any pellet gun up to .35 caliber may be used\". 0.35 in is the ASA rule's plug (\"Scoring will be done with a .35 caliber scoring plug\"), TAKEN BY THE AGENT ON 2026-11-27 AND NOT YET THE OPERATOR'S: a placeholder the loader requires, said as such. A shooter may change it in Settings."},
+  "sheet": {"record_cols": 5, "record_rows": 5, "nominal_pitch_mm": 186.0, "note": "THE OFFICIAL 25-BULL SHEET, the match's (\"25 targets per shooter\", \"1 shot per target\", \"4 sighter targets\"): five by five record bulls, the four sighters in a row of their own below a banner (samples/extreme_benchrest_25bull/README.md). nominal_pitch_mm is not the rule's: it is that sheet's spacing across as photographs of it read, 185.5 to 186.3 mm (kernel 0.2.6 to 0.2.9 on IMG_0401 and IMG_0413; targets/prints/rmac_25bull.json layout.measured). THE SIX-BULL PRACTICE SHEET names this table too (targets/prints/extreme_benchrest_practice_6bull.json); its lattice is its print's own, 3 by 2 at about 139.7 by 137.0 mm, and none of these three figures is its."},
+  "multiple_shots": {
+    "extreme_benchrest": "Highest shot per target is scored. ... Any additional competitive shots over 25 will have a 10 point penalty per shot. ... Any shot above the sighter line will be counted as a competitive shot.",
+    "default": "highest-minus-10",
+    "default_source": "the rules page's own words, read 2026-11-27 (the same reading the ASA table's default_source cites from 2026-11-12): the highest shot on a bull counts and 10 points come off for every competitive shot over 25",
+    "pocket": "a named venue rule, pocket/rings.py DOUBLES_RULES; the default is this table's"
+  },
+  "ties": "Tie breakers are determined by score (first card on Final) using first bull moving left to right from top to bottom of card. A 10X will be scored higher than a 10.",
+  "group_figures": {"es_min_n": 2, "mr_min_n": 2, "sd_min_n": 6, "words": "the kernel's one rule for a group's figures, not the Extreme Benchrest's: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"},
+  "provenance": {
+    "status": "TRANSCRIBED",
+    "source": "https://extremebenchrest.com/extreme-benchrest-rules",
+    "source_title": "Extreme Benchrest Rules (extremebenchrest.com), the section \"Target Size Measures\" under the links \"Sample Target - Practice Target\" and \"Official Extreme Benchrest Target\"",
+    "source_sha256": "97ba0cbc31c69b87acc6ff9d6eabe6a66fc13e5fe30de5b3e81a22850c193a6a",
+    "read": "2026-11-27",
+    "read_how": "the page's HTML as served that day (55,228 bytes; the digest above is of those bytes, and a page served again may differ in its markup), its text read by the agent and the eight figures read twice, once by a fetching agent and once from the HTML itself. THE PAGE CARRIES NO EDITION AND NO DATE of its own: its foot reads \"Copyright (c) 2026\" and its banner the event of Oct 15-18, 2026. Its two target links are PDFs of scans with no text in them (wp-content/uploads/2013/05/ExtremeBenchrestSampleTarget.pdf, 2013/10/FullTargetReduced.pdf); no figure was read from them.",
+    "diameters_in_as_published": {"X": 0.200, "10": 0.475, "9": 1.250, "8": 2.000, "7": 2.800, "6": 3.580, "5": 4.36, "4": 5.125},
+    "as_published_note": "\"Target Size Measures: X ring ... 0.200, 10 ring ... 0.475, 9 ring ... 1.250, 8 ring ... 2.000, 7 ring ... 2.800, 6 ring ... 3.580, 5 ring ... 4.36, 4 ring ... 5.125\", printed with no unit and no word of diameter or radius or of which edge. Taken as inches of diameter: the paper agrees (paper_beside_the_rule). `outer_radius_in` is each figure halved. THESE ARE NOT THE ASA 100-YARD RINGS (targets/rules/asa_100yd.json: X 0.200, 10 0.520, 9 1.350 ... 4 5.500): the X is the same and every other ring is smaller, the 4 ring by 0.375 in of diameter. The page gives no line width and no tolerance.",
+    "implementation_of_record": "pocket/rings.py, `call` under the method `plug_touch`",
+    "measured_against_paper": null,
+    "paper_beside_the_rule": {
+      "paper": "the six-bull practice sheet in hand (PRACTICE 75/100, EXTREME BENCHREST, AIRGUNS OF ARIZONA printed on it), unshot, by two 600 dpi flatbed scans with a steel rule, 2026-11-27, each of one end of the sheet (corpus new_targets_20261127/extreme_benchrest_practice_3x2/, SHA-256 6b80b7fe... upright and 0bb678c4... turned): samples/ebr_practice_vs_neac_20261127/results/e3_rings.json and e4_compare.json; targets/prints/extreme_benchrest_practice_6bull.json",
+      "rule_mm":               {"X": 5.080, "10": 12.065, "9": 31.750, "8": 50.800, "7": 71.120, "6": 90.932, "5": 110.744, "4": 130.175},
+      "paper_middle_mm":       {"X": 4.897, "10": 11.661, "9": 31.374, "8": 51.029, "7": 70.701, "6": 90.346, "5": 110.031, "4": 129.711},
+      "paper_outside_edge_mm": {"X": 5.139, "10": 11.908, "9": 31.621, "8": 51.275, "7": 70.951, "6": 90.594, "5": 110.277, "4": 129.956},
+      "edge_less_rule_radius_mm": {"X": 0.030, "10": -0.079, "9": -0.065, "8": 0.238, "7": -0.084, "6": -0.169, "5": -0.233, "4": -0.109},
+      "what_the_paper_figures_are": "each the mean of four whole bulls (two of each scan, four bulls of paper), the spread over the four 0.008 to 0.066 mm. `paper_middle_mm` is each line's middle; `paper_outside_edge_mm` its outer half-height crossing, the middle plus the line's measured width: the X a WHITE line 0.241 mm wide in the red center, the 10 to 4 dark lines 0.243 to 0.250 mm wide. The outside edges are the print's `rings.scoring_mm`.",
+      "read": "IN STANDARD BY THE PRODUCT RULE OF 2026-11-22 (AGENTS.md: out of standard is any scoring ring's edge more than 0.75 mm from where the rule puts it): the worst is the 8 ring, its outside edge 0.24 mm of radius outside the rule's; every other ring within 0.24. Read at the line's middle the worst is the 4 ring, 0.23 inside. So the page's figures are this paper's rings as inches of diameter, to about a quarter of a millimeter of radius, which is what makes the unit and the diameter readings above more than a guess. Against the ASA table the same paper is 1.3 to 4.9 mm of radius inside from the 9 ring out, and out of standard (e4_compare.json)."
+    },
+    "note": "TRANSCRIBED from the event's own rules page, 2026-11-27, and NO SHEET OF IT IS SCORED: the one print that names it, the practice sheet, is not switched on (operator's to say). Of its eight figures the page states the numbers alone; what they are is read from the paper, and six points the page leaves unsaid are listed in scoring.not_stated, each the operator's to confirm. WHETHER THE OFFICIAL 25-BULL SHEET IS PRINTED TO THESE FIGURES IS NOT MEASURED: no paper of it is in hand, and on the operator's ruling of 2026-11-26 it is to be certified from a photograph with its rings held to the practice sheet's measured rings (ledger row T5)."
+  }
+}

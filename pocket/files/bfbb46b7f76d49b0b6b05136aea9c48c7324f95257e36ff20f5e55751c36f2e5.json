@@ -1,0 +1,48 @@
+{
+  "schema": "stshot_pocket.rule_table.v1",
+  "name": "eley_x_shot_as_printed",
+  "title": "ELEY x-shot, as printed",
+  "units": "in",
+  "measured_from_print": "eley_x_shot",
+  "rings": [
+    {"label": "X",  "points": 10, "outer_radius_in": 0.013425, "edge": "the center dot's outer edge (0.341 mm)"},
+    {"label": "10", "points": 10, "outer_radius_in": 0.131890, "edge": "outer edge of the first line (3.350 mm)"},
+    {"label": "9",  "points": 9,  "outer_radius_in": 0.257008, "edge": "outer edge of the second line (6.528 mm)"},
+    {"label": "8",  "points": 8,  "outer_radius_in": 0.382520, "edge": "outer edge of the third line (9.716 mm)"},
+    {"label": "7",  "points": 7,  "outer_radius_in": 0.502126, "edge": "the red band's INNER edge (12.754 mm)"},
+    {"label": "6",  "points": 6,  "outer_radius_in": 0.634173, "edge": "outer edge of the white line inside the red band (16.108 mm)"},
+    {"label": "5",  "points": 5,  "outer_radius_in": 0.747913, "edge": "the red band's OUTER edge (18.997 mm)"}
+  ],
+  "scoring": {
+    "method": "best_edge",
+    "gauge": "caliber_fired",
+    "book_name": "Best edge scoring",
+    "words": "NO RULE BOOK WAS FOUND FOR THIS SHEET (targets/selection/rule_choices_proposed.json, presets, eley_x_shot). The values and the method are the sheet's own print: the numerals 5 to 9 in its zones on every bull, a diagram with 10 and 10x, and the words \"Best edge scoring\". The kernel's best_edge lays a circle of the caliber fired and gives the highest ring its near edge touches, so each radius is a ring's OUTER boundary: a line's outer edge.",
+    "values_follow_the_paper": "Read by the agent on IMG_2341 (samples/stage2_build_20261202/results/w6/pictures/eley_x_2341_flat4.jpg): a dot, three thin lines, then a red band split by a thin white line. The 10 inside the first line, 9 and 8 inside the second and third, the 7 the white out to the red, the 6 the red within the white line, the 5 the red outside it: as the numerals printed in each zone say.",
+    "not_stated": "Everything but what the sheet prints. Whether the X (10x) is earned by a touch of the dot: taken as a touch, as the IBS tables take it. What a shot outside the 5 scores: 0. Which edge of a printed line a touch is to: the outer, as the kernel takes the ASA and IBS rules."
+  },
+  "touch_rule": "a circle of the caliber fired, centered on the hole, touching the outer edge of a ring's line earns that ring; a touch of the dot is 10 and X; past the red band 0",
+  "touch_eps_in": 1e-09,
+  "flat_zone": {"points": 0, "words": "Not printed: a shot outside the red band scores 0, Enigmawerks' reading of a sheet whose lowest printed numeral is 5."},
+  "gauge_in": {"default": 0.22, "note": "Best edge lays the caliber fired, and no other gauge is named for it (rings.gauge_for); this default is not used by that method."},
+  "sheet": {"record_cols": 5, "record_rows": 5, "nominal_pitch_mm": 48.59, "note": "25 record bulls numbered 1 to 25 in printed squares; sighter boxes at the head and the foot and small bulls down each side. nominal_pitch_mm is the print's column spacing (targets/prints/eley_x_shot.json, 48.59 by 48.42 mm)."},
+  "multiple_shots": {
+    "enigmawerks": "No rule book was found. Not stated on the sheet; the lowest shot counts, the common reading (pocket/rings.py DOUBLES_RULES), set by Enigmawerks and the operator's to confirm.",
+    "default": "lowest",
+    "default_source": "Enigmawerks, no rule being found",
+    "one_shot_a_bull": true,
+    "pocket": "a named rule, pocket/rings.py DOUBLES_RULES"
+  },
+  "group_figures": {"es_min_n": 2, "mr_min_n": 2, "sd_min_n": 6, "words": "the kernel's one rule for a group's figures: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"},
+  "provenance": {
+    "status": "MEASURED",
+    "source": "no rule book found; the values and the method are the sheet's own print; THE SIZES MEASURED BY ENIGMAWERKS ON A PHOTOGRAPH: the unshot sheet new_targets_20261128/held_apart/eley_x_shot/IMG_2341.DNG, kernel 0.2.60, read by pocket-raw-decode (coreimage_linear_raw); samples/stage2_build_20261202/results/w6/eley_x_2341.json (profiles), results/w8/edges_eley_x_2341.json (the dot and the three lines) and results/w8/bands_eley_x_2341.json (the red band and its white line)",
+    "read": "2026-12-02",
+    "sizes": "Each record bull's radial darkness profile (255 less the least channel, the median over angle, 0.05 mm steps) at the scale of the bulls' spacing on file; each line's edges where the profile crosses half way between the paper and the line's peak (scripts/w8_edges.py); the band's edges half way between the paper and the band, the white line's half way between the band and its least darkness (scripts/w8_bands.py); each radius the median over the bulls. Every edge read on 25 of 25 bulls. Spread, p90 less p10 over the bulls, of the edges used: dot 0.057, lines 0.041, 0.074, 0.101, band inner 0.129, white line outer 0.136, band outer 0.161 mm. Under R-scale's 0.3 mm.",
+    "edges_mm_as_measured": {"dot_outer": 0.341, "line_1": [2.981, 3.350], "line_2": [6.149, 6.528], "line_3": [9.320, 9.716], "red_band": [12.754, 18.997], "white_line_in_band": [15.615, 16.108]},
+    "scale": "The bulls' spacing on file (targets/prints/eley_x_shot.json), derived from the shot IMG_2348's long side, 419.8 mm by the operator's steel tape. On IMG_2341 the 25 record bulls' centers fit the file's places at a scale of 0.99996 (-0.004 %), rms 0.033 mm (results/w8/edges_eley_x_2341.json, scale_check); this holds the photograph to the file, not the file to the paper: the operator's one check measurement (ledger O86) is not in hand.",
+    "implementation_of_record": "pocket/rings.py, `call` under the method `best_edge` with the caliber fired",
+    "measured_against_paper": null,
+    "note": "MEASURED, AS PRINTED (R-default-rule's second choice): no rule book; the values are the numerals the sheet prints and its own words \"Best edge scoring\"; the ring SIZES are this print's own as measured by Enigmawerks on one unshot photograph, not on a flatbed scan with a rule."
+  }
+}

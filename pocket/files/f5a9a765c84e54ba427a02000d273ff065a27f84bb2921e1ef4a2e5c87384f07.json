@@ -1,0 +1,64 @@
+{
+  "schema": "stshot_pocket.rule_table.v1",
+  "name": "nra_smallbore_rifle_50ft",
+  "title": "NRA Smallbore Rifle, 50 feet: the A-17 target's rings (Rule 4.2), as the A-17 and the TQ-1/5 five-bull sheet print them",
+  "units": "in",
+  "rings": [
+    {"label": "10", "points": 10, "outer_radius_in": 0.075},
+    {"label": "9",  "points": 9,  "outer_radius_in": 0.2415},
+    {"label": "8",  "points": 8,  "outer_radius_in": 0.4085},
+    {"label": "7",  "points": 7,  "outer_radius_in": 0.575},
+    {"label": "6",  "points": 6,  "outer_radius_in": 0.7415},
+    {"label": "5",  "points": 5,  "outer_radius_in": 0.9085}
+  ],
+  "scoring": {
+    "method": "plug_touch",
+    "gauge": "rule_plug",
+    "words": "Rule 14.3 (printed pages 39 to 40): \"A shot hole, the leaded edge of which comes in contact with the outside of the bullseye or scoring rings of a target, is given the higher value. If a competitor fails to hit any target (shot(s) outside the scoring ring) that shot will be scored as a miss (zero). A scoring gauge will be used to determine the value of close shots. ... (a) Inward scoring is done as follows: The higher value will be allowed in cases where the flange on the gauge touches the scoring ring. Inward gauges must be within the following limits: .2225-.2240 inches (5.65 - 5.69 mm).\" WHICH EDGE DECIDES: the outside edge of a ring's line; Section 4 opens \"The dimensions given are to the outside edge of the scoring rings.\" So a plug centered on the hole, its flange touching the outside edge of a ring's line, earns that ring.",
+    "not_carried": "Rule 14.3(b), the outward gauge, is for \"10 dot shots\" (the NRA/USAS-50 target) and is not this target's. Rule 14.3(f)(1) and (g), CENTER SHOTS on the A-17 (a hole touching the ten ring and not touching the outside edge of the nine ring; of higher value, one that obliterates the ten ring): they break ties only, are no ring of this table, and no X is counted on a sheet of it. Rule 14.3(d) and 14.9, the overlay for shot groups and the benefit of the doubt for a shot through an enlarged hole: a scorer's judgment, not arithmetic.",
+    "not_stated": "THE TQ-1/5 IS NOT IN THE RULE BOOK: a search of its whole text for \"TQ\" finds nothing, the book being for sanctioned competition and the TQ targets being training and qualification targets. That its rings are the A-17's is taken from the paper (provenance.paper_beside_the_rule): six rings 10 to 5, the 6 to 10 black, each within 0.38 mm of radius of Rule 4.2's. What the \"leaded edge\" of a hole is where the paper has torn. How many shots a bull of the TQ-1/5 takes (multiple_shots)."
+  },
+  "touch_rule": "a plug 0.224 in across, centered on the hole, touching the outside edge of a ring's line earns that ring (Rule 14.3(a)); outside the 5 ring is a miss (Rule 14.4)",
+  "touch_eps_in": 1e-9,
+  "flat_zone": {"points": 0, "words": "Rule 14.4: \"Hits outside the scoring rings of the competitor's target are scored as misses.\"", "square": "none: past the 5 ring is a miss"},
+  "gauge_in": {"default": 0.224, "note": "The upper limit of the rule's inward gauge, .2225 to .2240 in (Rule 14.3(a)), and the circle the operator set for a .22 on the IBS tables on 2026-11-20 (\"the circle for a .22 is 0.224 in, changeable in Settings\"). TAKEN BY THE AGENT, NOT YET THE OPERATOR'S FOR THIS TABLE: the limits are 0.0015 in apart, 0.02 mm of radius. It is the rule's plug and not the caliber entered."},
+  "sheet": {"record_cols": 3, "record_rows": 3, "nominal_pitch_mm": 50.93, "note": "THE TQ-1/5 AS THE AMERICAN TARGET CO. PRINTS IT: five record bulls in a lattice of 3 by 3, two at the head, one in the middle, two at the foot; which cells hold a bull is the print's (targets/prints/nra_50ft_smallbore_rifle_american_target.json, `cells`), and 3 by 3 here counts the empty cells. nominal_pitch_mm is not the rule's: it is that print's column spacing by flatbed scan. The A-17 itself (eleven bulls, one a sighter) names this table too since 2026-11-27 (targets/prints/nra_a17_american_target.json); its lattice is its print's own, 3 by 5, and none of these three figures is its."},
+  "multiple_shots": {
+    "nra": "Rule 14.7(a): \"If a competitor fires more than the required number of shots on a target card, he will be scored only the required number of hits of lowest value minus a penalty of one point for each hit in excess of the required number on the individual bullseye(s) on which the excessive hits occur.\" The book does not say how many shots a record bull takes: that is the course of fire's (the match program's), and the TQ-1/5 is in no course of the book.",
+    "default": "lowest-minus-1",
+    "default_source": "Rule 14.7(a), the nearest of pocket/rings.py DOUBLES_RULES, AND IT ASSUMES ONE SHOT A BULL, which the kernel's rules all do. NOT CARRIED, AND OWED BEFORE A SHOT SHEET OF THIS TARGET IS SCORED: the required number of shots a bull. The one shot sheet in hand carries 27 holes on five bulls by the operator's count; under any rule of DOUBLES_RULES each bull would count one of them.",
+    "pocket": "a named rule, pocket/rings.py DOUBLES_RULES",
+    "one_shot_a_bull": false
+  },
+  "ties": "Rule 15.7.2(a): by the greater number of center shots over the course; then the highest total on the last stage and back; then the highest total on each bullseye in reverse order; (4) \"For the 50 foot target (A-17), score the center shots of higher value\". Rule 15.2: the bullseye numbers printed on the targets run in sequence through the course. The TQ-1/5 in hand prints no numbers.",
+  "group_figures": {
+    "es_min_n": 2,
+    "mr_min_n": 2,
+    "sd_min_n": 6,
+    "words": "the kernel's one rule for a group's figures, not the NRA book's: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"
+  },
+  "provenance": {
+    "status": "TRANSCRIBED",
+    "source": "https://competitions.nra.org/media/10575/2026-smallbore_rulebook.pdf",
+    "source_page": "https://competitions.nra.org/competition-resources/rule-books/, listed there as \"NRA Smallbore Rifle Rule Book\", \"(Revised February 2026)\"",
+    "source_title": "National Rifle Association of America, Smallbore Rifle Rules, Official Rules and Regulations to govern the conduct of all Conventional and Metric Smallbore Rifle Competitions, REVISED FEBRUARY 2026 (its cover's words; its running head reads \"2025 NRA SMALLBORE RULEBOOK\")",
+    "source_sha256": "f48a116c99a7b5399a7a78bf8538cdd279f27efa8b01361cdb00d7d75f8b295d",
+    "read": "2026-11-22",
+    "read_how": "the PDF as served that day (94 pages), its text extracted and read by the agent: Section 4's opening sentence and Rules 4.1 and 4.2 (printed page 10), 14.3 to 14.4 (pages 39 to 41), 14.7, 14.9 and 14.10 (pages 41 to 42), 15.2 and 15.7.2 (page 43). No figure or picture was seen. One edition read; whether a later one exists was not established beyond the publisher's page as served that day.",
+    "diameters_in_as_published": {"10": 0.150, "9": 0.483, "8": 0.817, "7": 1.150, "6": 1.483, "5": 1.817},
+    "as_published_note": "Rule 4.2: \"50 Foot Target. A-17 - 11 bullseyes (1 for sighting) for use in Conventional 4-Position competition only. 6 through 10 rings black.\" and the six figures, printed without their leading point's zero (\"10 ring ... 150 inch\", \"9 ring ... 483 inch\", \"8 ring ... 817 inch\") and in full from the 7 (\"1.150 inches\", \"1.483 inches\", \"1.817 inches\"). Section 4: \"The dimensions given are to the outside edge of the scoring rings.\" Taken as diameters: the paper agrees. `outer_radius_in` is each figure halved. The book gives no line width and no tolerance.",
+    "implementation_of_record": "pocket/rings.py, `call` under the method `plug_touch`",
+    "measured_against_paper": null,
+    "paper_beside_the_rule": {
+      "paper": "the American Target Co. TQ-1/5(T) in hand, by two 600 dpi flatbed scans with a steel rule, 2026-11-20 and 2026-11-21: fixtures/scan_print_nra_50ft_smallbore_20261121/geometry.json, targets/prints/nra_50ft_smallbore_rifle_american_target.json",
+      "rule_mm":               {"10": 3.81, "9": 12.27, "8": 20.75, "7": 29.21, "6": 37.67, "5": 46.15},
+      "paper_mm":              {"10": 3.47, "9": 11.54, "8": 19.96, "7": 28.45, "6": 37.18, "5": 45.03},
+      "paper_outside_edge_mm": {"10": 3.81, "9": 11.86, "8": 20.34, "7": 28.79, "6": 37.18, "5": 45.40},
+      "edge_less_rule_radius_mm": {"10": 0.00, "9": -0.20, "8": -0.21, "7": -0.21, "6": -0.25, "5": -0.38},
+      "what_the_paper_figures_are": "`paper_mm` is the print's `rings.edges_mm`: 10 to 7 each a white line's MIDDLE, 0.33 to 0.38 mm wide; 6 the black's rim, an edge; 5 the outer line's middle, 0.37 mm wide. `paper_outside_edge_mm` is the print's `rings.scoring_mm` to the hundredth: each line's own measured width (0.340, 0.325, 0.375 and 0.340 for the white lines, 0.370 for the outer) added to its middle's diameter, which is the thing the rule's figure is of; the rim is its own outside edge. (Until 2026-11-27 the white lines were each given their mean width, 0.355, and the figures read 3.83, 11.90, 20.32 and 28.81.)",
+      "read": "IN STANDARD BY THE PRODUCT RULE OF 2026-11-22 (AGENTS.md: out of standard is any scoring ring's edge more than 0.75 mm from where the rule puts it): the worst is the 5 ring, its outside edge 0.38 mm of radius inside the rule's. The 10 ring is the rule's to 0.01 mm; the 9 to 6 are each 0.20 to 0.25 mm of radius inside, alike, and the 5 further. NOT OUR MISMEASUREMENT so far as two scans can say: every figure is the median of ten bull views of two scans, each scaled by a steel rule's own marks, alike from view to view to 0.05 mm (0.1 for the smallest line). One sheet is in hand. BY DIAMETER the 5 ring is 0.75 mm under the rule's (45.40 against 46.15), which is the test's figure exactly; the test is read here as the record of 2026-11-22 reads it for the 50 ft rapid fire target, by the edge's place, a radius. That reading is the operator's to confirm.",
+      "held": "A SHEET OF THE TQ-1/5 PRINT IS CALLED AGAINST THE PRINT'S OWN RINGS, NOT THIS TABLE'S (kernel 0.2.39, 2026-11-27, ledger row O26; operator, 2026-11-22: \"go with the actual target but flag the discrepancy for the shooter\"; \"The only thing a shooter can go by is what he sees\"). `rings` here are the book's figures and stay so: they give each ring its label and its points, and they are what a print is held against, 0.75 mm of radius a ring (pocket/rings.py, `OUT_OF_STANDARD_MM`, `ring_offsets`). The radii a hole is called against are the print's `rings.scoring_mm`, each ring's outside edge as measured on the paper (`rings.printed`), and the card says so (`rule.printed_rings`). The kernel reads a bull's center and scale against the paper's edges (the print's `rings.edges_mm`), as before. Through 0.2.38 a hole was called against this table's radii at that scale, so that a hole between the paper's line and the rule's, 0.2 to 0.4 mm of radius, was called by the rule's and not by the ink the shooter sees. A PRINT THAT NAMES THIS TABLE AND STATES NO `rings.scoring_mm` is still called against the table: the A-17's print (targets/prints/nra_a17_american_target.json) states none."
+    },
+    "note": "TRANSCRIBED, AND NO SHEET OF IT IS SCORED YET (operator, 2026-11-22: the five-spot stays refused). Kernel 0.2.26 lifts the refusal of a sheet found by its shape for a print that names a rule set, and NOT for this one: `multiple_shots.one_shot_a_bull` is false here, the target being shot several to a bull, and the kernel refuses such a sheet in words that say why: it does not find a hole in black ink, and it does not count more than one shot a bull. The table was written on 2026-11-22 ahead of the lifting of that refusal."
+  }
+}

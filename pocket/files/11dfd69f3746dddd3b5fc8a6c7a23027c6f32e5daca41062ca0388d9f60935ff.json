@@ -1,0 +1,45 @@
+{
+  "schema": "stshot_pocket.rule_table.v1",
+  "name": "ara_factory",
+  "title": "ARA (American Rimfire Association), the Factory Class target",
+  "units": "in",
+  "measured_from_print": "ara_factory",
+  "rings": [
+    {"label": "100", "points": 100, "outer_radius_in": 0.360669, "edge": "inner edge of the first thick band (9.161 mm)"},
+    {"label": "50",  "points": 50,  "outer_radius_in": 0.558543, "edge": "inner edge of the thin line (14.187 mm)"},
+    {"label": "25",  "points": 25,  "outer_radius_in": 0.654331, "edge": "inner edge of the outer thick band (16.620 mm)"},
+    {"label": "10",  "points": 10,  "outer_radius_in": 0.950654, "edge": "the outer thick band's OUTER edge (18.457 mm) and the book's .224 in plug's diameter (5.690 mm): a hole that breaks the band scores 10, as the sheet's Scoring Example shows"}
+  ],
+  "scoring": {
+    "method": "worst_edge",
+    "gauge": "caliber_fired",
+    "book_name": "worst edge",
+    "words": "ARA Rule Book 2026, 15.3: \"Scoring is based on the worst edge scoring method. A bullet hole that breaks a line is given the lower value. If in doubt, review the Scoring Example on the upper left corner of the target.\" 15.1: the values are 100, 50, 25, 10 and 0. 15.4: Factory class shoots the Factory Class Target. 15.5.1: \"The scoring plug MUST measure .224 in diameter.\" The kernel's worst_edge lays a circle of the caliber fired and gives the ring it lies wholly within, so each radius here is the boundary its far edge must not cross: for 100, 50 and 25 a line's INNER edge.",
+    "values_follow_the_paper": "WHICH LINE BOUNDS WHICH VALUE IS THE SHEET'S OWN SCORING EXAMPLE (15.3), read by the agent on IMG_2362 (samples/stage2_build_20261202/results/w6/pictures/ara_factory_2362_flat4.jpg, the head row's left box), the same scheme as the Unlimited target's: a hole inside the first thick band, touching it from within, 100; breaking it 50; breaking the thin line 25; touching the outer band from within 25; breaking the outer band 10; outside it, touching it from without, 0. THE 10 IS THE OUTER BAND ITSELF, so its radius is that band's OUTER edge plus the plug's diameter, 0.224 in, in the method's far-edge arithmetic; exact for a 0.224 in circle, 0.05 mm of radius generous for a 0.22 caliber fired.",
+    "not_stated": "The X, \"a shot that completely removes the center blue dot and leaves no blue showing\" (15.2), is NOT BUILT: no ring of this table is an X. The dot is 3.54 mm across on IMG_2362 (outer edge 1.768 mm of radius, the median of 25 bulls)."
+  },
+  "touch_rule": "a circle of the caliber fired, centered on the hole, earns the ring it lies wholly within; a hole breaking a line takes the lower value (worst edge, ARA 15.3); a hole breaking the outer band scores 10; past it 0 (15.9)",
+  "touch_eps_in": 1e-09,
+  "flat_zone": {"points": 0, "words": "ARA 15.9: \"Any shot outside the largest scoring ring, but within the scoring box, is scored zero\".", "square": "the bull's printed scoring box"},
+  "gauge_in": {"default": 0.22, "note": "Worst edge lays the caliber fired, and no other gauge is named for it (rings.gauge_for); this default is not used by that method. The book's plug is .224 in (15.5.1); the 10's radius is written for it."},
+  "sheet": {"record_cols": 5, "record_rows": 5, "nominal_pitch_mm": 54.16, "note": "25 record bulls numbered 1 to 25, each in a printed scoring box; three sighters and the Scoring Example in the head row, five unmarked bulls at the foot. nominal_pitch_mm is the print's column spacing (targets/prints/ara_factory.json, 54.16 by 54.92 mm)."},
+  "multiple_shots": {
+    "book": "ARA Rule Book 2026, Rule 15.10: one shot a scoring box; 15.10.2: a second shot in a box scores zero for that box (as read and summarized in targets/selection/rule_choices_proposed.json, presets, ara; the passage is not quoted there word for word).",
+    "default": "zero",
+    "default_source": "the rule book, 15.10.2",
+    "one_shot_a_bull": true,
+    "pocket": "a named rule, pocket/rings.py DOUBLES_RULES"
+  },
+  "group_figures": {"es_min_n": 2, "mr_min_n": 2, "sd_min_n": 6, "words": "the kernel's one rule for a group's figures, not the ARA book's: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"},
+  "provenance": {
+    "status": "MEASURED",
+    "source": "the values and the method from the ARA Rule Book 2026 (https://www.americanrimfire.com/media/ara-rule-book-2026.pdf, SHA-256 84edc99d1d603dc5ef77fda392ef89815f22493fa25766bef95f31ca4d957549, read 2026-11-30), which states no ring size; THE SIZES MEASURED BY ENIGMAWERKS ON A PHOTOGRAPH: the unshot sheet new_targets_20261129/ara_factory_class_blue/IMG_2362.DNG, kernel 0.2.60, read by pocket-raw-decode (coreimage_linear_raw); samples/stage2_build_20261202/results/w6/ara_factory_2362.json (profiles) and results/w8/edges_ara_factory_2362.json",
+    "read": "2026-12-02",
+    "sizes": "Each record bull's radial darkness profile (255 less the least channel, the median over angle, 0.05 mm steps) at the scale of the bulls' spacing on file; each line's edges where the profile crosses half way between the paper and that line's peak; each radius the median over the bulls (samples/stage2_build_20261202/scripts/w8_edges.py). Every line read on 25 of 25 bulls. Spread, p90 less p10 over the bulls, of the edges used: 0.118 (first band, inner), 0.150 (thin line, inner), 0.120 (outer band, inner), 0.119 mm (outer band, outer); IQR 0.058, 0.085, 0.075, 0.070. Every edge under R-scale's 0.3 mm.",
+    "edges_mm_as_measured": {"dot_outer": 1.768, "band_1": [9.161, 10.793], "thin_line": [14.187, 14.678], "band_2": [16.620, 18.457]},
+    "scale": "The bulls' spacing on file (targets/prints/ara_factory.json), derived from the shot IMG_2363's long side, 432.9 mm by the operator's steel tape. On IMG_2362 the 25 record bulls' centers fit the file's places at a scale of 0.99982 (-0.018 %), rms 0.026 mm (results/w8/edges_ara_factory_2362.json, scale_check); this holds the photograph to the file, not the file to the paper: the operator's one check measurement (ledger O86) is not in hand.",
+    "implementation_of_record": "pocket/rings.py, `call` under the method `worst_edge` with the caliber fired",
+    "measured_against_paper": null,
+    "note": "MEASURED: the ring values and the method are the ARA book's; the ring SIZES are this print's own as measured by Enigmawerks on one unshot photograph, not on a flatbed scan with a rule. Its rings are not the Unlimited 25 bull's (ara_25_bull), more than 0.3 mm apart on every line, so the two have a table each."
+  }
+}

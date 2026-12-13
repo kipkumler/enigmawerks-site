@@ -1,0 +1,48 @@
+{
+  "schema": "stshot_pocket.rule_table.v1",
+  "name": "usra_ir5050",
+  "title": "USRA IR 50/50, the official target",
+  "units": "in",
+  "measured_from_print": "usra_ir5050",
+  "rings": [
+    {"label": "X",  "points": 10, "outer_radius_in": 0.011890, "edge": "the center dot's outer edge (0.302 mm)"},
+    {"label": "10", "points": 10, "outer_radius_in": 0.124764, "edge": "outer edge of the first line (3.169 mm)"},
+    {"label": "9",  "points": 9,  "outer_radius_in": 0.244488, "edge": "outer edge of the second line (6.210 mm)"},
+    {"label": "8",  "points": 8,  "outer_radius_in": 0.370394, "edge": "outer edge of the third line (9.408 mm)"},
+    {"label": "7",  "points": 7,  "outer_radius_in": 0.483465, "edge": "outer edge of the fourth line (12.280 mm)"},
+    {"label": "6",  "points": 6,  "outer_radius_in": 0.585433, "edge": "the black band's INNER edge (14.870 mm)"},
+    {"label": "5",  "points": 5,  "outer_radius_in": 0.710000, "edge": "outer edge of the white line inside the black band (18.034 mm)"},
+    {"label": "4",  "points": 4,  "outer_radius_in": 0.819528, "edge": "the black band's OUTER edge (20.816 mm)"}
+  ],
+  "scoring": {
+    "method": "plug_touch",
+    "gauge": "rule_plug",
+    "words": "IR 50-50 Rulebook, revised December 20, 2025, 6.1: \"If a bullet hole touches a line or X on the target bull, shooter receives the highest point. Inner most ring counts as ten points, and each succeeding ring counts one point less. Outer most ring counts as 4 points. The dot in the middle of the inner most ring counts as an X. Any shot not touching a scoring ring will be scored a 0.\" 6: \"Only USRA-IR50/50 approved scoring plugs shall be used in scoring of targets.\" The kernel's plug_touch lays the rule's plug and gives the highest ring its near edge touches, so each radius is a ring's OUTER boundary: a line's outer edge.",
+    "values_follow_the_paper": "THE SHEET PRINTS NO VALUES. Counted on IMG_2338 (samples/stage2_build_20261202/results/w6/pictures/usra_2338_flat4.jpg) by the agent: a dot, four thin black lines, then a black band split by a thin white line, so seven zones inside the band's outer edge, 10 to 4 as the 2025 book counts them (the 2019 edition's outermost 3 would want an eighth). The 6 is the white between the fourth line and the band, bounded by the band's inner edge; the 5 the band within the white line, the line its own; the 4 the band outside the white line.",
+    "not_stated": "The approved plug's diameter (the book says only \"a .22 plug\"): 0.224 in here, the circle the operator set for a .22 on the IBS rimfire tables (2026-11-20), UNTIL USRA STATES ITS PLUG. Which edge of a printed line a touch is to: the outer, as the kernel takes the ASA and IBS rules. Whether the X is earned by a touch of the dot: taken as a touch (\"touches a line or X\")."
+  },
+  "touch_rule": "the 0.224 in plug centered on the hole, touching the outer edge of a ring's line earns that ring; a touch of the dot is 10 and X; a shot touching no ring is 0 (IR 50/50 6.1)",
+  "touch_eps_in": 1e-09,
+  "flat_zone": {"points": 0, "words": "IR 50/50 6.1: \"Any shot not touching a scoring ring will be scored a 0.\"", "square": "the bull's printed square"},
+  "gauge_in": {"default": 0.224, "note": "THE BOOK'S \"a .22 plug\", taken as 0.224 in, the circle the operator set for a .22 on the IBS rimfire tables on 2026-11-20 and approved for the League on 2026-11-22, until USRA states the approved plug's diameter. It is the circle a sheet of this target is called with unless the shooter names another."},
+  "sheet": {"record_cols": 5, "record_rows": 5, "nominal_pitch_mm": 45.88, "note": "25 record bulls numbered 1 to 25 in printed squares; three bulls of the record size in the head box and 23 small ones round the sheet taken as sighters. nominal_pitch_mm is the print's column spacing (targets/prints/usra_ir5050.json, 45.88 by 57.64 mm)."},
+  "multiple_shots": {
+    "book": "IR 50/50 6.1: \"If more than one shot appears in a target square, shooter receives lowest score minus one (1) point.\" The kernel's 'lowest-minus-1' counts the lowest and takes 1 off the card's total for each shot over the sheet's 25 record bulls, which is the book's point a square where each extra shot is one over 25.",
+    "default": "lowest-minus-1",
+    "default_source": "the rule book, 6.1",
+    "one_shot_a_bull": true,
+    "pocket": "a named rule, pocket/rings.py DOUBLES_RULES"
+  },
+  "group_figures": {"es_min_n": 2, "mr_min_n": 2, "sd_min_n": 6, "words": "the kernel's one rule for a group's figures, not the IR 50/50 book's: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"},
+  "provenance": {
+    "status": "MEASURED",
+    "source": "the values and the method from the IR 50-50 Rulebook, revised December 20, 2025 (SHA-256 6e41c17dff11f3fc348de4b3f21bcc764861b2ca68dccf1e4a3cc63013f82eeb, read 2026-11-30; targets/selection/rule_choices_proposed.json), which states no ring size and no plug diameter; THE SIZES MEASURED BY ENIGMAWERKS ON A PHOTOGRAPH: the unshot sheet new_targets_20261128/held_apart/usra_ir5050/IMG_2338.DNG, kernel 0.2.60, read by pocket-raw-decode (coreimage_linear_raw); samples/stage2_build_20261202/results/w6/usra_2338.json (profiles), results/w8/edges_usra_2338.json (the dot and the four lines) and results/w8/bands_usra_2338.json (the band and its white line)",
+    "read": "2026-12-02",
+    "sizes": "Each record bull's radial darkness profile (255 less the least channel, the median over angle, 0.05 mm steps) at the scale of the bulls' spacing on file; each line's edges where the profile crosses half way between the paper and the line's peak (scripts/w8_edges.py); the band's edges half way between the paper and the band, the white line's half way between the band and its least darkness (scripts/w8_bands.py); each radius the median over the bulls. Every edge read on 25 of 25 bulls. Spread, p90 less p10 over the bulls, of the edges used: dot 0.078, lines 0.045, 0.061, 0.091, 0.107, band inner 0.095, white line outer 0.150, band outer 0.126 mm. Under R-scale's 0.3 mm.",
+    "edges_mm_as_measured": {"dot_outer": 0.302, "line_1": [2.702, 3.169], "line_2": [5.735, 6.210], "line_3": [8.935, 9.408], "line_4": [11.808, 12.280], "black_band": [14.870, 20.816], "white_line_in_band": [17.529, 18.034]},
+    "scale": "The bulls' spacing on file (targets/prints/usra_ir5050.json), derived from the shot IMG_2340's long side, 432.5 mm by the operator's steel tape. On IMG_2338 the 25 record bulls' centers fit the file's places at a scale of 1.00000, rms 0.028 mm (results/w8/edges_usra_2338.json, scale_check); this holds the photograph to the file, not the file to the paper: the operator's one check measurement (ledger O86) is not in hand.",
+    "implementation_of_record": "pocket/rings.py, `call` under the method `plug_touch` with the table's 0.224 in plug",
+    "measured_against_paper": null,
+    "note": "MEASURED: the values and the method are the IR 50/50 book's; the ring SIZES are this print's own as measured by Enigmawerks on one unshot photograph, not on a flatbed scan with a rule; the plug is the operator's .22 circle until USRA states its own."
+  }
+}

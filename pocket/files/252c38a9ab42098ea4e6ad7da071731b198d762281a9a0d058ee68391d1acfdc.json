@@ -1,0 +1,32 @@
+{
+ "name": "ara_factory",
+ "title": "ARA, Factory Class",
+ "rule": null,
+ "default_rule": "ara_factory",
+ "scored_by_shape": true,
+ "standing": "tag_measured",
+ "rings_from": "photograph",
+ "layout": {
+  "cols": 5,
+  "rows": 6,
+  "pitch_mm": [54.16, 54.92],
+  "tolerance_mm": 3.0,
+  "cells": [".SSS.", "RRRRR", "RRRRR", "RRRRR", "RRRRR", "RRRRR"],
+  "col_mm": [0.0, 54.41, 108.42, 162.49, 216.74],
+  "row_mm": [0.0, 56.66, 111.51, 166.64, 221.51, 276.43],
+  "bull_diameter_mm": 37.19,
+  "black_bulls": false,
+  "pale_ink": true,
+  "numbered_rings": false,
+  "off_lattice": [
+   {"label": "S4", "role": "sighter", "x_mm": -0.3, "y_mm": 354.2, "diameter_mm": 37.2},
+   {"label": "S5", "role": "sighter", "x_mm": 54.2, "y_mm": 353.6, "diameter_mm": 21.9},
+   {"label": "S6", "role": "sighter", "x_mm": 108.3, "y_mm": 353.7, "diameter_mm": 37.2},
+   {"label": "S7", "role": "sighter", "x_mm": 162.6, "y_mm": 353.6, "diameter_mm": 21.9},
+   {"label": "S8", "role": "sighter", "x_mm": 217.0, "y_mm": 353.9, "diameter_mm": 37.2}
+  ],
+  "measured": "THE SHAPE DERIVED BY THE AGENT FROM A PHOTOGRAPH (R-spacing-derived, 2026-11-30; ledger row O86), filed at stage 2's build (2026-12-02, kernel 0.2.61): new_targets_20261129/ara_factory_class_blue/IMG_2363.DNG measured by the long side, 432.9 mm by the operator's steel tape (samples/measured_20261130/results/tuning3/ara_factory_2363.measured.json; draft samples/measured_20261130/shape_drafts/ara_factory.draft.json). 28 bodies on the grid, a body from its grid place 0.21 mm median, 0.63 worst. The places are mm from the grid's first column and first row, right and down, the sheet upright; the bull's diameter is the record bodies' median size as the finder fused them, the outer edge of the outermost ink, not a ring measured. The way up is told by the cells: the head row is three sighters between two empty cells. THE FIVE UNMARKED BULLS AT THE FOOT (S4 to S8) are no record bull and are filed as bulls off the lattice, role sighter (the only role for a bull that is not a record bull), at the draft's places (its not_record); S8 at 37.2 mm, the record size, as the draft's own words have it (three of the record size and two smaller), where its list said 21.9. Three of the record size may sort in as a seventh row; the finder drops that row and keeps the fit only where they lie as stated here (sheet._end_dropped)."
+ },
+ "source": "the sheet in hand, photographed 2026-11-29: ARA Factory Class, blue. The record bulls are numbered 1 to 25 on the paper. The head row is the scoring diagram (found as a body, no bull), three bulls marked SIGHTER and the score box. The five bulls at the foot, three of the record size and two smaller, are unmarked and are no record bull.",
+ "note": "A TARGET KNOWN BY ITS SHAPE, with no rule of its own and no rings on file: scored by its default rule, a table laid on the bull's center, switched on at kernel 0.2.64 and not in the library (operator, 2026-12-03: \"switch on the six stage-2 prints\"; ledger O116). Filed at stage 2's build, step 1 (2026-12-02)."
+}

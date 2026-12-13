@@ -1,0 +1,82 @@
+{
+ "schema": "stshot_pocket.rule_table.v1",
+ "name": "dirty_bird_16_bull",
+ "title": "Dirty Bird, the 16-bull sheet: ring values by the operator's word, sizes the paper's own as measured, no published rule being found",
+ "units": "in",
+ "rings": [
+  {
+   "label": "X",
+   "points": 10,
+   "outer_radius_in": 0.240157
+  },
+  {
+   "label": "10",
+   "points": 10,
+   "outer_radius_in": 0.498228
+  },
+  {
+   "label": "9",
+   "points": 9,
+   "outer_radius_in": 0.998228
+  },
+  {
+   "label": "8",
+   "points": 8,
+   "outer_radius_in": 1.502756
+  }
+ ],
+ "scoring": {
+  "method": "plug_touch",
+  "gauge": "rule_plug",
+  "words": "NO PUBLISHED RULE WAS FOUND FOR THIS TARGET. The ring values are the operator's (2026-11-25, \"Yes, that's right; file the layout\", to: 8 between the black's edge and the outer white line, 9 between the two white lines, 10 inside the inner line, X the red center). A circle is laid on the hole, and the shot earns the highest ring whose edge that circle touches. The edge of the 10 and of the 9 is the OUTER edge of each white line, so that touching the line anywhere earns the ring inside it (targets/SCHEMA.md); the X's is the red disc's edge; the 8's the black's outer edge.",
+  "values_follow_the_paper": "The sheet prints 8 in the black between its edge and the outer white line and 9 between the two lines, and no numeral inside the inner line. The values are those numerals, with 10 inside the inner line and X the red center as the operator calls them on T13 (samples/new_targets_20261119/calls/t13_dirty_bird_calls_as_written.csv) and confirmed on 2026-11-25.",
+  "not_stated": "There is no book to be silent. SET BY THE OPERATOR, 2026-11-25 (\"Yes to A-D\", to the four put to him as taken and not his): the circle, 0.224 in (gauge_in); a shot outside the black scores 0 (flat_zone); the rule for a bull with several holes in match mode, \"lowest\" (multiple_shots). Taken with every table on file and not asked of him for this one: that a bare touch counts. T13's caliber is not recorded."
+ },
+ "touch_rule": "a circle 0.224 in across, centered on the hole, touching a ring's edge earns that ring; a touch of the red disc is 10 and X; past the black is 0",
+ "touch_eps_in": 1e-09,
+ "flat_zone": {
+  "points": 0,
+  "words": "0, the operator's (2026-11-25, \"Yes to A-D\"): past the black's edge is no ring. On T13 he called the one such shot \"1 out\" with no value.",
+  "square": "none: past the 8 ring is a miss"
+ },
+ "gauge_in": {
+  "default": 0.224,
+  "note": "The operator's for this target (2026-11-25, \"Yes to A-D\"): the circle he set for a .22 on the IBS rimfire tables on 2026-11-20 (\"the circle for a .22 is 0.224 in, changeable in Settings\"). A shooter may name another."
+ },
+ "sheet": {
+  "record_cols": 4,
+  "record_rows": 4,
+  "nominal_pitch_mm": 76.23,
+  "note": "16 record bulls, not numbered on the paper, four by four, and no sighter; the Dirty Bird logo at the foot. nominal_pitch_mm is the print's own spacing on the unshot half's flatbed scan with a rule (targets/prints/dirty_bird_16_bull.json)."
+ },
+ "multiple_shots": {
+  "enigmawerks": "No published rule was found for this target. The sheet is shot several to a bull: T13 carries one to three holes on each. In match mode the lowest shot on a bull counts, the operator's (2026-11-25); in practice mode every hole is a shot.",
+  "default": "lowest",
+  "default_source": "the operator, 2026-11-25 (\"Yes to A-D\"). It was first taken by the agent as the nearest of pocket/rings.py DOUBLES_RULES; he asked why and accepted it: the common reading (\"generally on double shots on one Bull it is scored the lower of the two\"), it carries no penalty a rule book would have to name, and \"flag\" scores nothing on a sheet shot several to a bull. He was offered \"flag\" in its place and did not take it.",
+  "pocket": "a named rule, pocket/rings.py DOUBLES_RULES, in match mode; in practice mode (kernel 0.2.29) every hole is a shot and no rule of these is applied",
+  "one_shot_a_bull": false
+ },
+ "group_figures": {
+  "es_min_n": 2,
+  "mr_min_n": 2,
+  "sd_min_n": 6,
+  "words": "the kernel's one rule for a group's figures: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"
+ },
+ "provenance": {
+  "status": "ASSIGNED",
+  "source": "no published rule found; ring values on the operator's word of 2026-11-25 (progress.txt, \"THE DIRTY BIRD WRITTEN\"); sizes measured on the unshot half's 600 dpi scan with a rule, 2026-11-24/25 (docs/2026-11-24_new_material_run.md, section 4)",
+  "read": "2026-11-25",
+  "values": "The operator, 2026-11-25, \"Yes, that's right; file the layout\", to the reading: 8 between the black's edge and the outer white line, 9 between the lines, 10 inside the inner line, X the red center.",
+  "sizes": "THE PAPER'S OWN, AS MEASURED, and no rule's: on dirty_bird_clean_scan_20261124_half_rule_600dpi.tif (an unshot half, 8 whole bulls), at the scanner's scale measured by its rule on 2026-11-21 (23.602 px a mm across, 23.632 down), each bull's radial profile over 720 rays in 0.01 mm steps (samples/new_material_20261124/scripts/s38_dirty_bird_line_edges.py; results/dirty_bird_line_edges_unshot_half.json). The X's edge is the red disc's, where its redness halves, 12.20 mm across (spread 0.03 mm of radius over 8 bulls). The 10's and the 9's edges are the OUTER edges of the two white lines, where the profile falls half way from the line's peak to the black: 25.31 mm and 50.71 mm (spreads 0.05 and 0.08); their inner edges 24.75 and 50.16, the lines 0.28 mm wide. The 8's edge is the black's outer edge, half way from black to paper, 76.34 mm (spread 0.12). Halved and written in inches to six places. CHECKED on the two shot halves of T13 (2026-11-21): the line middles within 0.05 mm of radius of these, the red within 0.03, the black within 0.05 (section 4 of the report).",
+  "edges_mm_as_measured": [
+   12.2,
+   25.31,
+   50.71,
+   76.34
+  ],
+  "print": "targets/prints/dirty_bird_16_bull.json, standing `tag_measured`: never shown to a user and not in the published sheet list",
+  "implementation_of_record": "pocket/rings.py, `call` under the method `plug_touch` with the table's 0.224 in circle",
+  "measured_against_paper": null,
+  "note": "ASSIGNED: no published rule was found for this target. The ring VALUES are the operator's word of 2026-11-25; the ring SIZES are the paper's own, measured on one unshot half's scan with a rule and checked on T13's two shot halves. The circle, a shot outside the black and the match rule for several shots a bull are the operator's too (2026-11-25, \"Yes to A-D\"; scoring.not_stated). A sheet of it is not scored for a shooter: the print is not switched on (scored_by_shape) or released. Held to T13 from kernel 0.2.29 (docs/2026-11-25_several_shots_a_bull.md)."
+ }
+}

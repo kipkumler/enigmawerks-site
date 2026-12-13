@@ -1,0 +1,55 @@
+{
+  "schema": "stshot_pocket.rule_table.v1",
+  "name": "ibs_rimfire_100yd",
+  "title": "IBS Rimfire 100 Yard (the official 100 yard target)",
+  "units": "in",
+  "rings": [
+    {"label": "X",  "points": 10, "outer_radius_in": 0.035},
+    {"label": "10", "points": 10, "outer_radius_in": 0.250},
+    {"label": "9",  "points": 9,  "outer_radius_in": 0.500},
+    {"label": "8",  "points": 8,  "outer_radius_in": 0.750},
+    {"label": "7",  "points": 7,  "outer_radius_in": 1.000},
+    {"label": "6",  "points": 6,  "outer_radius_in": 1.250},
+    {"label": "5",  "points": 5,  "outer_radius_in": 1.500}
+  ],
+  "scoring": {
+    "method": "plug_touch",
+    "gauge": "rule_plug",
+    "book_name": "Best Edge",
+    "words": "Best edge (the book's lines 918 to 919: \"All IBS Rimfire targets shall be scored using the 'Best Edge' scoring method\"; the method is named and not defined): a circle is laid on the hole, and the shot earns the highest ring whose line that circle touches. Lines 926 to 929 give the doubtful shot to an IBS approved reticule, read by \"the outside diameter of the scribed mark per the caliber used\". THE CIRCLE IS 0.224 in, as on the two 50 yard tables, where it is the operator's decision of 2026-11-20 on the book's silence (\"take all recs stated\": the circle for a .22 is 0.224 in, changeable in Settings). CARRIED TO THIS TABLE BY THE AGENT ON 2026-11-30, the book and its sentences being the same for both distances; his to confirm for the 100 yard target. The kernel calls the table by `plug_touch`, which lays the rule's own circle unless the shooter names another.",
+    "not_stated": "Which edge of a ring's printed line a touch is to; whether a bare touch counts; the diameter of the reticule's mark for a .22. On the 50 yard tables all three are the operator's decisions of 2026-11-20 (the OUTER edge of the line, a bare touch counts, 0.224 in). They are CARRIED HERE BY THE AGENT and are his to confirm for this target."
+  },
+  "touch_rule": "a circle 0.224 in across, centered on the hole, touching the outer edge of a ring's line earns that ring; the X is earned by a touch of the center dot as a ring is, and counts 10 (the operator's decisions of 2026-11-20 for the 50 yard tables, carried here by the agent and his to confirm)",
+  "touch_eps_in": 1e-9,
+  "flat_zone": {"points": 0, "words": "NOT STATED in the book: what a shot inside a record bull's box and outside its 5 ring scores. Taken as 0 and as that bull's shot, as on the 50 yard tables, where it is the operator's decision of 2026-11-20 (\"I take your rec; record it\"); CARRIED HERE BY THE AGENT, his to confirm. The book gives values to rings only and scores a bull with no shot 0 (lines 939 to 940).", "decided": {"by": "the operator, for the 50 yard tables; carried to this table by the agent", "on": "2026-11-20, carried 2026-11-30", "what": "0, and the bull's shot"}, "square": "the bull's printed box"},
+  "gauge_in": {"default": 0.224, "note": "The circle the operator set for a .22 on the IBS 50 yard tables on 2026-11-20 (\"take all recs stated\"), changeable in Settings. CARRIED TO THIS TABLE BY THE AGENT, his to confirm. The reticule's scribed mark is 'per the caliber used' (line 928) and the book gives no diameter for it; 0.224 is the .22 rimfire bullet's, not the book's figure."},
+  "sheet": {"record_cols": 5, "record_rows": 5, "nominal_pitch_mm": 87.0, "note": "25 record bulls numbered 1 to 25 and four official sighters, as the book has it (lines 885 to 887) and as its Appendix pictures the target. nominal_pitch_mm IS A FIRST GUESS BY EYE AND NOT A MEASUREMENT: on the photograph IMG_2360 of the National Target Co. sheet the bulls stand about 1.15 of the heavy band's outer diameter apart, and that diameter is taken as the 5 ring's 3.00 in. FROM KERNEL 0.2.92 THE PRINT IS ON FILE, its spacing measured on his ruled scan of 2026-12-09 (targets/prints/ibs_rimfire_100yd_red.json: 88.88 mm across, 89.36 down, the head row 102.32 above the first record row); a sheet of it is scaled by that file and not by this figure, which stays the first guess. The sheet in hand also prints a row of nine small sighters at its foot, which the book does not mention."},
+  "multiple_shots": {"ibs": "More than one shot on a record bull, with no identifiable crossfire: the lowest shot on the bull is scored (lines 941 to 942). An identifiable crossfire is moved to the offender's target with a point off (lines 934 to 936), which Pocket does not judge.", "default": "lowest", "default_source": "the rule book itself, lines 941 to 942", "pocket": "a named rule, pocket/rings.py DOUBLES_RULES"},
+  "ties": "Match ties by score, then by score with the X count, then by miss and out from bull 1 to bull 25 (lines 949 to 952).",
+  "sighters": "A shot that touches the sighter bounding box on a score target is counted a sighter (lines 943 to 944).",
+  "group_figures": {"es_min_n": 2, "mr_min_n": 2, "sd_min_n": 6, "words": "the kernel's one rule for a group's figures, not the IBS book's: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"},
+  "provenance": {
+    "status": "TRANSCRIBED",
+    "source": "https://internationalbenchrest.com/documents/folder/rules/2025_rimfire_rule_book",
+    "source_page": "https://internationalbenchrest.com/rules, listed there as \"2026 Rimfire Rule Book\"",
+    "source_title": "International Benchrest Shooters 2026, Official Rules for Rimfire Score Competition, Rev 2.00, 5/1/2026",
+    "source_sha256": "bfd58c6d5063f8a1f6f29f6c42251f51f3033f0d30559b5f7c8bf5f42bc99a17",
+    "read": "2026-11-30",
+    "read_how": "the PDF as served that day (36 pages; the same bytes as were read for the 50 yard tables on 2026-11-20, by SHA-256), its text extracted and read by the agent: the section \"100 Yard Score Target\" (printed pages 26 to 27, lines 884 to 892), \"F. Scoring\" (pages 27 to 28, lines 918 to 946), \"G) Ties\" (page 28, lines 947 to 958) and the Appendix (printed page 34, lines 1041 to 1042), whose picture of the target carries the words \"Official I.B.S. Rimfire 100 Yard Match\" and \"2024 V 2.2\".",
+    "diameters_as_published": {"X Dot": 0.070, "10": 0.5, "9": 1.00, "8": 1.50, "7": 2.00, "6": 2.50, "5": 3.00},
+    "as_published_note": "The Appendix heads the list \"100 yard Rimfire Target\" and prints each figure as \"10 Ring = 0.5\" and so on. It prints NO UNIT and does not say diameter or radius, nor which edge of a ring's line a figure is to. Taken as inches and diameters, as the 50 yard targets' are. `outer_radius_in` is each figure halved. The lowest ring is the 5: the book lists no 4, 3 or 2 for this target.",
+    "implementation_of_record": "pocket/rings.py, `call` under the method `plug_touch` with the table's 0.224 in circle (the book's Best Edge)",
+    "measured_against_paper": null,
+    "paper_in_hand": "One print is in the corpus, unshot and shot (new_targets_20261129/ibs_rimfire_100yd_red, IMG_2360 and IMG_2361): The National Target Co., red, headed \"Official I.B.S. Rimfire 100 Yard Match\" and marked \"V 2025 1.2\", where the book's picture is marked \"2024 V 2.2\". Whether the two versions' rings are the same size is NOT KNOWN: the sheet has not been scanned with a rule, and the book's figures are for the target it pictures.",
+    "not_stated": [
+      "the unit of the Appendix's figures, and whether each is a diameter",
+      "which edge of a ring's printed line a figure is to, and the line's width",
+      "what 'Best Edge' means in words: the method is named and not defined",
+      "the diameter of the approved reticule's scribed mark for a .22",
+      "what a shot inside a record bull's box and outside its lowest ring scores",
+      "whether the X dot is earned by a touch as a ring is",
+      "which version of the printed target the figures are for, beyond the picture's \"2024 V 2.2\""
+    ],
+    "note": "TRANSCRIBED from the rule book and not measured against paper. It was filed on 2026-11-30 on the operator's word of that day (\"Find the rule books, where needed\"; docs/rulings.md, R-rule-choice). FROM KERNEL 0.2.92 IT IS THE DEFAULT RULE OF THE I.B.S. 100 yd Red (targets/prints/ibs_rimfire_100yd_red.json; his word of 2026-12-09, \"It uses the IBS rules unless shooter selects another\", R-target-own item 5, ledger O199), laid on each record bull's center, the printed rings not read (R-table-applied); it is still not measured against paper. The book: \"An Official 100 target consists of 25 record bulls, upon which 1 shot per bull is fired for record and four official sighter targets is available. This shall be the official target for all 100 yard rimfire matches.\" (lines 885 to 887)."
+  }
+}
