@@ -1,0 +1,24 @@
+{
+  "name": "northeast_airgun_classic",
+  "title": "NorthEast Airgun Classic",
+  "rule": "asa_100yd",
+  "sheet_in": {"width": 36, "height": 48},
+  "standing": "certified",
+  "archived": "2026-12-15, kernel 0.2.107 (R-neac-archived, ledger O310; the operator: \"Let's archive the NEAC target; this competition is no longer held and the NEAG replaces it.\"): on record and put to no shooter. Its file, rings, photographs, scans and fixtures stay; a sheet of the banded drawing is found and scored as before, and no card names this print as what the sheet may be.",
+  "rings_from": "ruled_scan",
+  "certified": {
+    "print_against_table": "2026-11-09: one bull cut from a pristine sheet, flatbed scan at 600 dpi with a steel tape in the scan; rings 9 to 4 within 0.26 mm of the table (targets/rules/asa_100yd.json, provenance.measured_against_paper)",
+    "holes_against_scan": "2026-11-11: every bull and sighter of a shot sheet scanned and read (pocket/scan_truth.py; fixtures/ground_truth_card_20261111/truth)",
+    "record": "targets/provenance/northeast_airgun_classic.json"
+  },
+  "layout": {
+    "cols": 5,
+    "rows": 6,
+    "band_hue": {"center": 26.5, "within": 10.0, "measured": "KERNEL 0.2.93 (ledger O207; samples/raise_0293_20261209, scripts/o207_tell.py): the bands' hue as the kernel reads it (sheet.band_hue) on the fourteen photographs of this print in hand, 25 to 28. The Extreme Benchrest 25-bull's red bands read 0, and this print is not offered for a sheet whose bands read that (sheet._ask_band_or_shape)"},
+    "pitch_mm": [180.6, 177.6],
+    "tolerance_mm": 3.0,
+    "measured": "the median of five photographs of the print as the kernel reads them (IMG_2124, 2125, 2126, 2142, 2147), by the bulls' own rings: across 179.5 to 181.5, down 176.2 to 179.2. Rows count the sight-in row. In the rings' millimeters, not a rule's: it tells this print from another, and is not the print's true scale."
+  },
+  "source": "the print in hand, read 2026-11-09: the NorthEast Airgun Classic 36 x 48 in sheet (TARGET BY SKOUT AIRGUNS), the same sheet targets/rules/asa_100yd.json was measured against",
+  "note": "A print is one maker's paper carrying a rule's bulls: its name and its paper size, shown beside a kept sheet. Nothing here is scored by, so the file is not hashed into a card. The paper size is the print's nominal figure, not measured. A card does not yet say which print it was shot on. Since 2026-11-15 the app takes a kept sheet for this print where its bulls' count and spacing fit `layout`, and shows the print's `standing`; a sheet that fits no print is Unregistered (docs/2026-11-15_sheet_registration_levels.md)."
+}

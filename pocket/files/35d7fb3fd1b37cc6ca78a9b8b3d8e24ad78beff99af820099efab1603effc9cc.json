@@ -1,0 +1,111 @@
+{
+ "name": "extreme_benchrest_25bull",
+ "title": "Extreme Benchrest official match sheet, 25 bulls (Airguns of Arizona)",
+ "printed_names": ["Daystate"],
+ "rule": "extreme_benchrest",
+ "scored_by_shape": true,
+ "released": true,
+ "in_the_library": "KERNEL 0.2.92 (ledger O138), R-when-able (operator, 2026-12-03: the EBR 25-bull enters the library \"when able\", at the raise after the scoreboard shows it meeting the bar): the board on the 0.2.92 tree (samples/ibs100_file_20261209/README.md) shows it found as itself on 7 of 7 photographs judged, told upright, its count passing on every counted photograph (IMG_0401, handed the shooter's pick, 25 for the agent's 28, three short on flagged bulls 1, 6 and 7, R-flagged-short), its rings passing as certified from a photograph; the unshot check its paper cannot give (\"no paper\", 2026-12-08). IMG_0410, cut by the frame, is not judged.",
+ "switched_on": "KERNEL 0.2.66, THE STAGE 3 RAISE, on the operator's word of 2026-12-03: \"yes, switch on EBR 25-bull with shooter picks\" (R-ebr25-picks, ledger O138). Its `held_back` (not_found, filed at 0.2.65) is gone. Not released at 0.2.66; IN THE LIBRARY FROM KERNEL 0.2.92 (`in_the_library`). Where a photograph of it is taken by the finder by its colored bands and the bands read red (`layout.band_hue`), the card asks the shooter which target it is, this print or a banded print of as many rows and columns (the NorthEast Airgun Classic, the RMAC), and his pick names the print: of the eight photographs IMG_0401 alone asks (samples/stage3_build_20261203/README.md section 3).",
+ "standing": "certified_from_photograph",
+ "rings_from": "photograph",
+ "certified_from_photograph": {
+  "words": "certified from a photograph; paper size not measured",
+  "decided": "operator, 2026-11-26: \"Yes to T5 proposal\" (ledger T5): the practice 6-bull certified from paper as its own print, and the official 25-bull certified from a photograph with its rings held to that print's measured rings; 2026-12-06, its unshot bull the 6-bull's, its rings held to it within 0.75 mm (R-ebr25-from-6bull); 2026-12-08, \"no paper\"; and 2026-12-09, that standing set at kernel 0.2.92 (\"Why do these things (EBR sheet is accepted based on 6 bull sheet on hand) keep coming back because you never carried out the command from me?\"; ledger O138); and 2026-12-03, \"run the next batch on extra usage\" (ledger O136, R-target-batches), with the same day's word that its photographs are of a competition, so match, its sighters not counted (R-sighters)",
+  "paper": "No unshot sheet of this print is in hand. There is no scan and no rule: part 1 of the standard of 2026-11-21 is met by the rings' proportions on photographs, held to the practice 6-bull's rings measured on its scans with a rule (targets/prints/extreme_benchrest_practice_6bull.json), and by nothing that measures size.",
+  "photograph": "eight photographs of competitors' sheets at a match, 4284 x 5712 (corpus new_targets_20261203/extreme_benchrest_25bull/IMG_0399 to 0403, 0410, 0412, 0413; catalog/photographs.csv); the rings read on the three closest and squarest, IMG_0413 (R4:B36), IMG_0412 (R4:B33) and IMG_0410 (R4:B15), 3.4 to 3.9 px a mm",
+  "rings_against_table": "2026-12-03 (samples/new_targets_batch_20261203/scripts/nb_rings.py, results/rings.json): on each bull the ink's darkness on 720 rays, the 7 to the 4 lines found and fitted to this file's edges_mm (the 6-bull's) by one scale and one offset, the offset a line's blur: the worst line on any bull 0.095 mm, the median of the bulls' worst 0.014 mm, on 29, 28 and 24 bulls of IMG_0413, 0412 and 0410 (the sighters among them), against the 0.75 mm an out-of-standard print is past; the 6-bull's own photographs IMG_2352 and 2353, read the same way as the control, 0.021 and 0.116 at worst. The red band's edges by its color, at that scale: 15.45 to 15.62 mm inside and 25.56 to 25.67 outside (radius), where the 6-bull's photographs read 15.89 to 15.98 and 25.38 to 25.43; the X, 10 and 9 lines lie against red ink and were not fitted, and the band's edges by color differ from the 6-bull's by 0.45 mm at most, within the line. IN PROPORTION ONLY",
+  "holes_against_calls": "2026-12-03, kernel 0.2.64 with this file on file, match mode (samples/new_targets_batch_20261203/README.md): no count of the operator's covers these sheets; the agent's count of the record bulls stands for it (R-agent-reads; samples/new_targets_batch_20261203/agent_counts_extreme_25bull.json). Six of the eight are found as this print: IMG_0400, 0402 and 0413 the agent's count exactly (25, 25, 25); IMG_0399 26 for 28, bull 1 not read and the hole off bull 14's rings not found, both bulls flagged; IMG_0403 and IMG_0412 one over on a bull the card flags (bull 12, a torn hole read as two; bull 23, one ragged hole read as two). R-flagged-short passes each. IMG_0410 is refused, bulls 15, 20 and 25 cut by the frame. IMG_0401 (R2:B36) is NOT found as this print: the finder takes 29 bulls and says they are not laid out as it, and the sheet is read by its colored band as the drawing it shares with the NorthEast Airgun Classic (ledger O138). No ring call of anyone's is set against the card's",
+  "not_established": "the rings' absolute size; the layout's absolute size; the paper's size; the X, 10 and 9 lines against the 6-bull's; why IMG_0401 is not found as this print; any unshot sheet of the print"
+ },
+ "layout": {
+  "cols": 5,
+  "rows": 6,
+  "pitch_mm": [
+   173.5,
+   161.4
+  ],
+  "tolerance_mm": 3.0,
+  "band_hue": {
+   "center": 0.0,
+   "within": 12.0,
+   "measured": "KERNEL 0.2.66 (ledger O138; samples/stage3_build_20261203/scripts/ebr_pick.py, results/ebr25/): the hue of the colored pixels within 0.2 of the bands' spacing about each band's center, OpenCV's 0 to 180 taken from -90 to 90, the median over a sheet's bands. This print's eight photographs read 0.0, every band of them -2 to 2; the NorthEast Airgun Classic's six read 25 to 28, the RMAC's IMG_6831 22, the Pyramyd Cup's two 42 to 44. 12 stands between this print's 2 and the RMAC's 22. One band of the Classic's IMG_2126 reads 0 (its bands 0 to 29, median 28): the median holds. NOT MEASURED: a drawn sheet's bands; a photograph in light that turns red toward orange."
+  },
+  "cells": [
+   "RRRRR",
+   "RRRRR",
+   "RRRRR",
+   "RRRRR",
+   "RRRRR",
+   "SS.SS"
+  ],
+  "col_mm": [
+   0.0,
+   173.5,
+   347.0,
+   520.5,
+   694.0
+  ],
+  "row_mm": [
+   0.0,
+   161.9,
+   323.4,
+   484.5,
+   645.2,
+   962.3
+  ],
+  "bull_diameter_mm": 50.8,
+  "black_bulls": false,
+  "measured": "BY PHOTOGRAPH, 2026-12-03 (samples/new_targets_batch_20261203/scripts/nb_layout.py and nb_rings.py, results/layout.json and rings.json): each bull's center the red band's annulus by its color, each spacing in the millimeters of the bull's own 7 to 4 lines held to the 6-bull's (certified_from_photograph.rings_against_table), so in the rings' millimeters and not a rule's. Across, between neighbors, 173.3 to 173.8; down, each gap of the record rows 160.7 to 162.3, row_mm their mean added; the record rows' foot to the sighter row 315 to 319 (962.3 less 645.2, 317.1). The foot row holds four sighters at the columns 1, 2, 4 and 5 and none at the middle, where the maker's box is printed: cells \"SS.SS\". The kernel's own cards of the six photographs found as it read 173.3 to 174.7 across and 161.5 to 165.1 down (results/run). THE 6-BULL'S CONTROL by the same script on IMG_2352 and 2353: 140.1 to 140.3 across against its scanned 139.5, 135.9 to 136.7 down against 137.04. bull_diameter_mm is the red band's outer edge, the 8 ring's line, as on the 6-bull. THE BULLS ARE NOT BLACK: red and white with black lines, so no clean reference is owed. The shape is not the same turned half round (the sighter row lies at the foot), so its way up is told by the cells and no title window is stated"
+ },
+ "rings": {
+  "edges_mm": [
+   4.897,
+   11.661,
+   31.374,
+   51.029,
+   70.701,
+   90.346,
+   110.031,
+   129.711
+  ],
+  "measured": "THE PRACTICE 6-BULL'S, AS RULED (operator, 2026-11-26, T5: the official 25-bull's rings held to that print's measured rings): copied from targets/prints/extreme_benchrest_practice_6bull.json, its two 600 dpi scans with a steel rule; on this print's photographs the 7 to the 4 lines meet them in proportion within 0.095 mm (certified_from_photograph.rings_against_table)",
+  "scoring_mm": [
+   {
+    "label": "X",
+    "outside_edge_mm": 5.139
+   },
+   {
+    "label": "10",
+    "outside_edge_mm": 11.908
+   },
+   {
+    "label": "9",
+    "outside_edge_mm": 31.621
+   },
+   {
+    "label": "8",
+    "outside_edge_mm": 51.275
+   },
+   {
+    "label": "7",
+    "outside_edge_mm": 70.951
+   },
+   {
+    "label": "6",
+    "outside_edge_mm": 90.594
+   },
+   {
+    "label": "5",
+    "outside_edge_mm": 110.277
+   },
+   {
+    "label": "4",
+    "outside_edge_mm": 129.956
+   }
+  ],
+  "scoring_measured": "THE PRACTICE 6-BULL'S, each ring's outside edge on its scans (that file's scoring_measured), by which a hole on a sheet of this print is called"
+ },
+ "source": "photographs of competitors' shot sheets at an Extreme Benchrest match, sent by the operator 2026-12-03 (corpus new_targets_20261203/extreme_benchrest_25bull/): EXTREME BENCHREST and AIRGUNS OF ARIZONA printed in a band between the fifth record row and the sighter row, with a sponsor's label (\"R4:B36\" and others) at its right; 25 record bulls in five rows of five and four sighters below the band. The bulls are the practice 6-bull's: red center with a white X line, white 9 zone, red band, black lines. NOT THE NORTHEAST AIRGUN CLASSIC'S, whose band is yellow and whose spacing is 181.5 by 176.6 (as the band reads it). The rule's sheet record (targets/rules/extreme_benchrest.json, nominal_pitch_mm 186.0) is in the ASA band's millimeters, about 173.5 in this print's ring millimeters",
+ "note": "A TARGET KNOWN BY ITS SHAPE, FILED 2026-12-03 AT KERNEL 0.2.65 in the batch of new targets of that day (ledger O136, O134): `cells` is the lattice from the head of the upright sheet, the 25 record bulls labeled 1 to 25 left to right and head to foot, the four sighters S. Rings held to the practice 6-bull's, read on photographs. FILED AND NOT SWITCHED ON, `held_back` not_found (kernel 0.2.65; R-target-batches, a gap is a ledger row and its target is filed and not switched on; the coordinating session's word, 2026-12-03): one photograph of eight, IMG_0401, is not found as it (ledger O138), and the counts on the six found as it are within the bar (certified_from_photograph.holes_against_calls). NOT IN THE LIBRARY THEN; in it from kernel 0.2.92 (`in_the_library`). Before this file a sheet of this print was found by its colored band and scored by the ASA table as the NorthEast Airgun Classic's drawing; from 0.2.65 a sheet found as it is refused in the words of its cause, a wrong card being worse than a refusal (R-refusal-gate); its cards above were read with the file switched on in the batch's wrapper (samples/new_targets_batch_20261203/drafts/). `standing` certified_from_photograph FROM KERNEL 0.2.92 (his word of 2026-11-26, T5, carried out on 2026-12-09; ledger O138), as the RMAC's and the Pyramyd Cup's: part 1 met in proportion, held to the practice 6-bull's ruled rings (`certified_from_photograph`); through 0.2.91 it said tag_measured and kept the same record under `from_photograph`. Never in the published sheet list (scripts/sheet_list.py)."
+}

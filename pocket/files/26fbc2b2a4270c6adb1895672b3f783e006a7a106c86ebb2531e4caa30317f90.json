@@ -1,0 +1,48 @@
+{
+ "name": "nra_sr_1_100yd_national_target",
+ "title": "NRA SR-1, Official 100 Yard Military Type Target",
+ "printed_names": ["SR-1", "Military Type"],
+ "rule": "nra_high_power_100yd_sr_1",
+ "scored_by_shape": true,
+ "released": true,
+ "standing": "tag_measured",
+ "rings_from": "ruled_scan",
+ "layout": {
+  "cols": 1,
+  "rows": 1,
+  "cells": ["R"],
+  "col_mm": [0.0],
+  "row_mm": [0.0],
+  "bull_diameter_mm": 161.17,
+  "black_bulls": true,
+  "white_lines_in_black_band": true,
+  "measured": "BY THREE 600 DPI FLATBED SCANS OF AN UNSHOT SHEET, EACH WITH A STEEL RULE DOWN ITS EDGE (the corpus, new_targets_20261207/nra_sr_1_100yd/: NRA SR-1.tif, the bull's center; NRA SR-1 1.tif, a strip to the right; NRA SR-1 2.tif, the outer rings), read 2026-12-14 (samples/batch_sr_20261214/, scripts s1_rules.py to s4_figures.py). THE SCALE of each scan by its rule, 17 to 22 bands of millimeter marks: 23.6295, 23.6311 and 23.6306 px a mm, each within 0.041 % across its bands (R-scale's 1 %). ONE BULL, its black 161.17 mm across (the rim, the median of the three scans). `black_bulls` true: the bull's body is black ink. `white_lines_in_black_band` true: the X and 10 rings are thin white lines in the black."
+ },
+ "rings": {
+  "edges_mm": [33.5, 84.29, 161.17, 236.35, 312.66, 388.62, 464.82],
+  "misfit_max_mm": 0.62,
+  "misfit_max_measured": "THE MOST A SHEET'S RINGS MAY MISFIT THESE EDGES AND BE SCORED AS THIS PRINT: the RMS of the bull's ring edges about the stated ones at one scale, as the ring reader gives it (the B-2's and the B-39's measure). MEASURED 2026-12-14 at kernel 0.2.104, an export of HEAD 97381738 with this file on file (samples/batch_sr_20261214/, scripts/s5_find.py, results/s5_find/): the print's three photographs, all found as it, on all 7 of its edges: 0.102 (IMG_2528, unshot), 0.148 (IMG_2532, backlit) and 0.248 mm (IMG_2531, shot). 0.62 mm is 2.5 times the worst of its own, the B-39's rule. IT PARTS NOTHING: none of the 83 photographs and scans of the other one-bull prints is read as this print, each found as it was at 0.2.93 (results/s5_parts/; samples/rings_gate_20261210/results/misfit_0293_mini_table.txt), and no photograph of the NRA SR-C is scored as it (results/s10_cards_src/). THIN, AND SAID: one sheet, three photographs.",
+  "measured": "THE EDGES THE RING READER LOOKS FOR, diameters in mm, on the same three scans (results/s4_figures.json), each the median of the scans that see it: the X and 10 rings' white lines in the black at their middles, 33.50 (inside 32.78, outside 34.22) and 84.29 (83.58 and 84.99), each line about 0.7 mm wide; the black's rim, 161.17; and the 8, 7, 6 and 5 rings' dark lines on the paper at their middles, 236.35, 312.66, 388.62 and 464.82 (each about 0.8 mm wide). The 5's line is the outermost stated, and the reader asks every stated edge but it.",
+  "scoring_mm": [
+   {"label": "X", "outside_edge_mm": 34.216},
+   {"label": "10", "outside_edge_mm": 84.994},
+   {"label": "9", "outside_edge_mm": 161.173},
+   {"label": "8", "outside_edge_mm": 237.145},
+   {"label": "7", "outside_edge_mm": 313.449},
+   {"label": "6", "outside_edge_mm": 389.411},
+   {"label": "5", "outside_edge_mm": 465.62}
+  ],
+  "scoring_measured": "THE RINGS A SHEET OF THIS PRINT IS SCORED BY (R-as-printed): each the DIAMETER of a ring's OUTSIDE EDGE on this paper, the edge the NRA High Power Rifle Rules score by, measured on the same three scans and each the median of the scans that see it (the X, 10, 9 on all three; the 8 and 7 on all three; the 6 and 5 on the strip and the outer scan). THE PAPER IS IN STANDARD: against the rule's ring sizes for the SR-1 (Rule 4.2(a), targets/rules/nra_high_power_100yd_sr_1.json) the worst ring is the 6, 0.239 mm of radius inside the rule's, within the 0.75 mm of R-as-printed; every ring lies inside the rule's by 0.037 to 0.239 mm."
+ },
+ "clean_reference": {
+  "file": "nra_sr_1_100yd_national_target_clean.jpg",
+  "sha256": "593a9d2fe149e52ad3f456f0da1fb2399dd4809129b792fde37fb003c7c55662",
+  "px_per_mm": 10.0,
+  "first_cell_px": [2660.0, 2620.0],
+  "what": "FILED WITH THE PRINT (R-clean-all; R-enroll-protocol step 1): the one unshot photograph of this print in hand, IMG_2528, decoded by the Mac's raw decoder as the kernel decodes a photograph, laid on the print's millimeters through the bull's own plane as the kernel's finder fitted it, turned -2.50 degrees about the bull's center (UPRIGHT by its title, OFFICIAL 100 YARD MILITARY TYPE TARGET, the turn at which that band's rows are sharpest, samples/batch_sr_20261214/scripts/s7_clean.py), brought to 10 px a mm by cubic interpolation and NOT SOFTENED; the box kept runs -266 to 266 mm across and -262 to 270 mm down from the bull's center, the whole paper. Its native scale is 10.09 px a mm. Its three photographs lie within 2.5 degrees of it (results/s12_turn.json), and none reads a numeral or a line as a hole. SAID: the unshot check of this print is answered on the same photograph its clean picture is made from, no other unshot sheet being in hand.",
+  "source": "new_targets_20261208/nra_sr_1_100yd/IMG_2528.DNG in the corpus, SHA-256 77ca09994fd2aadae56c4450129bbb9f1d3643d45b3269b1cac3abb2b61b7692",
+  "made": {"by": "samples/batch_sr_20261214/scripts/s7_clean.py <flats> sr1_2528 -266,-262,266,270 -2.5", "date": "2026-12-14"}
+ },
+ "source": "an unshot sheet scanned in three parts, 600 dpi, each with a steel rule (the corpus, new_targets_20261207/nra_sr_1_100yd/: NRA SR-1.tif, SHA-256 2947158a48fb63940761a153e6efd92dd375fc2569e80d74b37bd507d5d2acd2; NRA SR-1 1.tif, 3ae8f96df14557705859e924a57bf94968d671395518e8740b12e235a7c71719; NRA SR-1 2.tif, c467a1160e86f48d8d1510fed25d08717ac944da933486c65143ca991250074f), an unshot sheet photographed (new_targets_20261208/nra_sr_1_100yd/IMG_2528.DNG, SHA-256 77ca09994fd2aadae56c4450129bbb9f1d3643d45b3269b1cac3abb2b61b7692), and a shot sheet, 28 shots by his count of 2026-12-09, shot by another shooter in another range session (his word, 2026-12-14), its caliber his \".22\" of 12-09 and not known for certain, photographed and backlit (new_targets_20261209/nra_sr_1_100yd/IMG_2531.DNG and IMG_2532.DNG). SEEN, NOT MEASURED: at the head NATIONAL RIFLE ASSOCIATION over OFFICIAL 100 YARD MILITARY TYPE TARGET; at the foot a box of the maker's lines, and at the foot's right the NRA's OFFICIAL COMPETITION seal and NRA SR-1; the ring numerals 10 to 5 printed along the right of the horizontal axis.",
+ "note": "MEASURED 2026-12-14 for the SR batch (ledger O191; operator, 2026-12-14, of the SR-1: \"yes, add it\"), at kernel 0.2.104 from an export of HEAD 97381738 with no file under pocket/ or targets/ changed (rules 14 and 15), the Mac's raw decoder copied beside it (samples/batch_sr_20261214/README.md). ONE BULL: `cells` [\"R\"], `col_mm` and `row_mm` [0], as the B-3's and the B-2's. `rule` names the table filed with it (targets/rules/nra_high_power_100yd_sr_1.json, TRANSCRIBED from Rule 4.2(a)), the print's own rule book and so its default rule (R-default-rule). THE PAPER IS IN STANDARD (`rings.scoring_measured`). NO TITLE WINDOWS: a sheet of one bull is brought upright against its clean picture (`clean_compare.quarter_agreement`), and on its three photographs the way up was told so. KIND A, an NRA black bullseye (targets/kinds.json). THE NRA SR-C 200 YD IS THIS DESIGN AT ABOUT TWICE THE SCALE (its black 330.52 mm against this 161.17, its white lines 3 mm wide against 0.7): the ring reader tells the two apart on every photograph of this print, and on a photograph of the SR-C the card may ask which of the two it is (R-shooter-picks; the batch's README). ON THE BOARD (samples/batch_sr_20261214/results/s11_board.json): found 3 of 3, way up told 3 of 3, its unshot photograph reads no hole, its shot sheet 26 for his 28 with the bull flagged (two single holes missed, one beside the printed 10 and one in the black, the marks stage's), rings from ruled scans: it meets the bar, and enters the library at the raise that files it (R-auto-library)."
+}

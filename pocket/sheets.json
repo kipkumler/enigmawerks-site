@@ -1,6 +1,6 @@
 {
   "app": {
-    "latest_build": 13,
+    "latest_build": 35,
     "latest_version": "1.0"
   },
   "delivered": {
@@ -15,11 +15,11 @@
             "sha256": "f4cb81934c3ffea6b898e141f061838cc5b8a9ab3982b06c3c5a0479093555f9"
           }
         ],
-        "bytes": 2703,
+        "bytes": 2740,
         "kind": "C",
         "min_kernel": "0.2.104",
         "name": "ara_25_bull",
-        "sha256": "29cea891c0831089cefcab79343d90b49f04054691d2d217b0cb34805694c7c2",
+        "sha256": "08f2e13d6e54e8b9551a22c98c16850f396dd991ef1f29e20f79c6a289392b1e",
         "title": "ARA, 25 bull"
       },
       {
@@ -31,11 +31,11 @@
             "sha256": "11dfd69f3746dddd3b5fc8a6c7a23027c6f32e5daca41062ca0388d9f60935ff"
           }
         ],
-        "bytes": 3049,
+        "bytes": 3086,
         "kind": "C",
         "min_kernel": "0.2.104",
         "name": "ara_factory",
-        "sha256": "252c38a9ab42098ea4e6ad7da071731b198d762281a9a0d058ee68391d1acfdc",
+        "sha256": "f9b06de5eacd42a9c624c7673ba5fa73aab60ee128a867e1b63918b3de525cb5",
         "title": "ARA, Factory Class"
       },
       {
@@ -47,27 +47,27 @@
             "sha256": "1499b4c0e51fba9c71043ef6cf82b14d437f2ae2e0e16faa8f7ff1ce684b9c28"
           }
         ],
-        "bytes": 9968,
+        "bytes": 10002,
         "kind": "D",
         "min_kernel": "0.2.104",
         "name": "dirty_bird_16_bull",
-        "sha256": "b0a1e75b4e7835c229539ece9db687d1c36c5892c9671be9144268eac6f635a5",
+        "sha256": "4bedcc680be5df796f0f2128169de4511db4efc8aeafd16a44736414c358db8a",
         "title": "Dirty Bird, 16 bulls"
       },
       {
         "beside": [
           {
-            "bytes": 5727,
+            "bytes": 6949,
             "name": "eley_psl.json",
             "role": "rule",
-            "sha256": "b0200a6ce74f4f2024f2814f77fa08705d18d052dba0675c6948e58d15ce4f60"
+            "sha256": "5d934e0f60d56fd9950696d2a1afac44c0198be4df3051e0e6d351c3c6fc7db2"
           }
         ],
-        "bytes": 3737,
+        "bytes": 3789,
         "kind": "C",
         "min_kernel": "0.2.104",
         "name": "eley_psl",
-        "sha256": "49fb62ddfd962800dad240b48355fc3bf7cc7ff87d7d02f6f772b1119a26853e",
+        "sha256": "2465d9839c2b5ed6acc8a96b7a2279d3c6f2feb1d09c8572982ecbed365201ae",
         "title": "ELEY / Professional Shooting League"
       },
       {
@@ -79,11 +79,11 @@
             "sha256": "bfbb46b7f76d49b0b6b05136aea9c48c7324f95257e36ff20f5e55751c36f2e5"
           }
         ],
-        "bytes": 6144,
+        "bytes": 6179,
         "kind": "C",
         "min_kernel": "0.2.104",
         "name": "eley_x_shot",
-        "sha256": "35a40c3b0415a3af2d993b0dc8408fbc424d4898a478e385c01dcbf48c428909",
+        "sha256": "ddbf3dd58c5bff64a37797f5f8aed6a1bb03f943e90eb27b1c0e15d71b9943f3",
         "title": "ELEY x-shot"
       },
       {
@@ -95,11 +95,11 @@
             "sha256": "86be2bb5efae0a729fcb399e6525f983945195300ee5359fb81b6ccdf7f6b2ed"
           }
         ],
-        "bytes": 11368,
+        "bytes": 11400,
         "kind": "C",
         "min_kernel": "0.2.104",
         "name": "extreme_benchrest_25bull",
-        "sha256": "4bc121b9c158fe5b7f5d94fe3096597849cd8930a13be219ebbd6887150f8ed4",
+        "sha256": "35d7fb3fd1b37cc6ca78a9b8b3d8e24ad78beff99af820099efab1603effc9cc",
         "title": "Extreme Benchrest official match sheet, 25 bulls (Airguns of Arizona)"
       },
       {
@@ -127,11 +127,11 @@
             "sha256": "252a483d875160a2c480355d37cebb3ba86a21164c43efdf7398c869c291f391"
           }
         ],
-        "bytes": 7467,
+        "bytes": 7505,
         "kind": "C",
         "min_kernel": "0.2.104",
         "name": "ibs_rimfire_100yd_red",
-        "sha256": "cbdc1f446238048eb4aa361bfd63de8ccedac5f66ade0b7fd2e171916806f94b",
+        "sha256": "9e207a2600357a499cbf8828d90a934cfbb77d321695ba1d4b2c947d04b365fd",
         "title": "I.B.S. 100 yd Red"
       },
       {
@@ -149,11 +149,11 @@
             "sha256": "8fc9ed0c246526e23b5536e0648d09efd2e64f4c66c690fa66d4222ed609c640"
           }
         ],
-        "bytes": 13677,
+        "bytes": 13718,
         "kind": "B",
         "min_kernel": "0.2.104",
         "name": "ibs_rimfire_50yd_black_targets_online",
-        "sha256": "f374d6fe689fb144cb00803636cf036f24100240a2e818dcccd3dffb896895a9",
+        "sha256": "b341a58ebeed8f1b3ee54ac6da079b65144a2c4bca418fb6a4ddbdd9e11585e3",
         "title": "IBS Rimfire 50 Yards, black (Targets Online)"
       },
       {
@@ -197,11 +197,11 @@
             "sha256": "4d2c2dae4fd0e65438b0e60b9bbfbbd89df381c3b87b3e0ad42eba1f87da9aa6"
           }
         ],
-        "bytes": 2255,
+        "bytes": 2646,
         "kind": "C",
-        "min_kernel": "0.2.104",
+        "min_kernel": "0.2.107",
         "name": "northeast_airgun_classic",
-        "sha256": "f26da50b65d4a126740cc631623c545f6aba2933ad7e13b827001cecf6edaad0",
+        "sha256": "a7de147374cec9754dc83fd0c57b795e4a5734be7a8042f93d60fc2d77a809ab",
         "title": "NorthEast Airgun Classic"
       },
       {
@@ -219,11 +219,11 @@
             "sha256": "206ac2e3d01fd00237fe4953076cf59e420ef18536b851548a58c3cbd20bfcf5"
           }
         ],
-        "bytes": 13656,
+        "bytes": 14406,
         "kind": "A",
-        "min_kernel": "0.2.104",
+        "min_kernel": "0.2.106",
         "name": "nra_25_50yd_pistol_american_target",
-        "sha256": "7fb14b7dd189edfc9a46394af819e048ae874acda66057dc54ca209ca5da3480",
+        "sha256": "c2f55ab5ed96a5bd4199b16c02ad50d1990a15288a88d9823188453f07b4180c",
         "title": "NRA B-19, 25/50 Yd. Pistol Target, reduced UIT target (American Target Co.)"
       },
       {
@@ -241,11 +241,11 @@
             "sha256": "9ff943b1d97b70d3f6da9f94b7dfe9e43c46766bfafe0a5a28cd2825b6099122"
           }
         ],
-        "bytes": 7765,
+        "bytes": 7812,
         "kind": "A",
         "min_kernel": "0.2.104",
         "name": "nra_25yd_timed_rapid_fire_pistol_american_target",
-        "sha256": "576654c2e1117c20838da4cbeb31cdfc1fad0218b02560029a47e226fc2578d7",
+        "sha256": "649bdd54eb335821726aa5cbcec0591238fb74c99d55e8fd8c585e4f27eb5223",
         "title": "NRA Official 25-Yard Timed and Rapid Fire Pistol Target, B-8(P) (American Target Co.)"
       },
       {
@@ -263,11 +263,11 @@
             "sha256": "c5d72400ed5fe8f2988a6ed24a300aed5b4a2dde33569a51170acdf720278df0"
           }
         ],
-        "bytes": 11396,
+        "bytes": 11445,
         "kind": "A",
         "min_kernel": "0.2.104",
         "name": "nra_50ft_rapid_fire_american_target",
-        "sha256": "7dc35dd55f4a6e178a1c58aa7e428eab7fed6f4ff67494736bea20a51770861b",
+        "sha256": "7904e18772fec55d4276a3cc263390e542966aac89d83e021de9f65d273bbfce",
         "title": "NRA B-39, 50 Feet Rapid Fire Target (American Target Co.)"
       },
       {
@@ -307,11 +307,11 @@
             "sha256": "b7bba6402833961fefeb4adb14f03a1321faa78f7d593a3550c457efc8fee562"
           }
         ],
-        "bytes": 15018,
+        "bytes": 15046,
         "kind": "A",
         "min_kernel": "0.2.104",
         "name": "nra_a17_american_target",
-        "sha256": "4d04c9c3dd0220cde5708d33d4d977d7c30fb68b6e70561528873248a2311cfd",
+        "sha256": "0fe4e545ace7a19a284c9cce9b9303c6022fbdbbba874b01115c93cefefa7a57",
         "title": "NRA 50 Ft. Small Bore Rifle Target A-17, ten bulls and a sighter (American Target Co.)"
       },
       {
@@ -329,11 +329,11 @@
             "sha256": "9fe6ed965187c44bef96b0f562aa3c788ca5501739bbf60856c1523bf023d2c5"
           }
         ],
-        "bytes": 11100,
+        "bytes": 11132,
         "kind": "A",
         "min_kernel": "0.2.104",
         "name": "nra_ar_5_10_air_rifle_10m",
-        "sha256": "4fe442d1d217c2dbf2be2b96e14e621fc362dd91788e08ca03a5eaba530362dc",
+        "sha256": "525291ce086297f11f25e69e60b8f8e6a830cc7b14896eb8017eef2582e65fc7",
         "title": "NRA AR-5/10, 10 Meter Air Rifle (The National Target Co.)"
       },
       {
@@ -351,11 +351,11 @@
             "sha256": "9c48443410980885b512c459a83daf3cd8d9d233902fcbe4c995bb2ea368d608"
           }
         ],
-        "bytes": 12112,
+        "bytes": 12163,
         "kind": "A",
         "min_kernel": "0.2.104",
         "name": "nra_b2_american_target",
-        "sha256": "b2e7702e94f4194a9eeb9feb205c51b6e4fb72dee6f53388dc4eb04abb401cfa",
+        "sha256": "c52183140e3e0d6dfe5a85161aebb0608c520b8e8b5511c90ac8a1f378bbe354",
         "title": "NRA B-2, Official 50 Ft. Slow Fire Pistol Target (American Target Co.)"
       },
       {
@@ -379,12 +379,56 @@
             "sha256": "451943657125e54914bc94b7f1771ea86143d10ca346999be6b134ec5dd1a06c"
           }
         ],
-        "bytes": 13601,
+        "bytes": 13647,
         "kind": "A",
         "min_kernel": "0.2.104",
         "name": "nra_b3_american_target",
-        "sha256": "e601e88dec19b464c7f59baa3ffd7b7f026e12144425251af6c664477b35f9ad",
+        "sha256": "4499504c5f7b4d6a3c1fbbaac4932f8684799cd9073f51e6f6966f70f97d87a2",
         "title": "NRA B-3, 50 Ft. Timed and Rapid Fire Pistol Target (American Target Co.)"
+      },
+      {
+        "beside": [
+          {
+            "bytes": 8200,
+            "name": "nra_high_power_100yd_sr_1.json",
+            "role": "rule",
+            "sha256": "ce56db765288fb4869631c600fbf8425b263957c689cf8f2317552f16648d106"
+          },
+          {
+            "bytes": 3112396,
+            "name": "nra_sr_1_100yd_national_target_clean.jpg",
+            "role": "clean",
+            "sha256": "593a9d2fe149e52ad3f456f0da1fb2399dd4809129b792fde37fb003c7c55662"
+          }
+        ],
+        "bytes": 7991,
+        "kind": "A",
+        "min_kernel": "0.2.106",
+        "name": "nra_sr_1_100yd_national_target",
+        "sha256": "26fbc2b2a4270c6adb1895672b3f783e006a7a106c86ebb2531e4caa30317f90",
+        "title": "NRA SR-1, Official 100 Yard Military Type Target"
+      },
+      {
+        "beside": [
+          {
+            "bytes": 9042,
+            "name": "nra_high_power_200yd_sr_c.json",
+            "role": "rule",
+            "sha256": "9c71969a9574100352bec9d3e015e3232b7032c0187afe939d5bad8d97be43ac"
+          },
+          {
+            "bytes": 4020813,
+            "name": "nra_sr_c_200yd_american_target_clean.jpg",
+            "role": "clean",
+            "sha256": "02591f7dceb8edfbbe7298d562f7a4317209caabb499f42a7c7a4abe8c3ebd75"
+          }
+        ],
+        "bytes": 11378,
+        "kind": "A",
+        "min_kernel": "0.2.106",
+        "name": "nra_sr_c_200yd_american_target",
+        "sha256": "c27d241f635aec79ad967a3f51c244622cf4e40d8be96748a008dec7a989f7f6",
+        "title": "NRA SR-C 200 Yd. Rifle Target (American Target Co.)"
       },
       {
         "beside": [
@@ -401,11 +445,11 @@
             "sha256": "a3537f2041eefda9a5508940895df0a6fc5d69e66b1f2c6cfe3612dc0f2e67b3"
           }
         ],
-        "bytes": 10572,
+        "bytes": 10608,
         "kind": "A",
         "min_kernel": "0.2.104",
         "name": "nra_tq_1_1_national_target",
-        "sha256": "1e16404d252dd040ab63e2798494053954e4e47c3b1687b3544683bff1f91c41",
+        "sha256": "0594140c11a3e22eee61cb37e0edbb6de92d83e3b4da19eff344f06366e45f5e",
         "title": "NRA TQ-1/1, Official 50-Ft. Rifle Target (The National Target Co.)"
       },
       {
@@ -417,11 +461,11 @@
             "sha256": "4d2c2dae4fd0e65438b0e60b9bbfbbd89df381c3b87b3e0ad42eba1f87da9aa6"
           }
         ],
-        "bytes": 5352,
+        "bytes": 5396,
         "kind": "C",
         "min_kernel": "0.2.104",
         "name": "pyramyd_cup_25bull",
-        "sha256": "3f8013e0e6dc4e59b92a47ec4d46cdc7462abd8d32f3069178e20cccd3899c9d",
+        "sha256": "49ad27f1bc61a965ba65556a36843492582c22abf02d4d0ceadfed1f323d97b0",
         "title": "Pyramyd AIR Cup 100-yard 25-bull"
       },
       {
@@ -433,11 +477,11 @@
             "sha256": "b57166ee9011d28de5c0a8f6846e0e9ce30b14f4b866df1011f3e42d8c0c552c"
           }
         ],
-        "bytes": 8639,
+        "bytes": 8708,
         "kind": "C",
         "min_kernel": "0.2.104",
         "name": "rimfire_benchrest_league_red_targets_online",
-        "sha256": "d6a7c56d08fa3d771d52362ccd3c6c9099f3168826bd34d2a5c9c66f1edd204c",
+        "sha256": "d8ddb21218f44bb7529bbe3181e47fb69182da84b52309876a52f8f8b7e73721",
         "title": "Rimfire Benchrest League, red (Targets Online)"
       },
       {
@@ -449,11 +493,11 @@
             "sha256": "4d2c2dae4fd0e65438b0e60b9bbfbbd89df381c3b87b3e0ad42eba1f87da9aa6"
           }
         ],
-        "bytes": 5647,
+        "bytes": 5684,
         "kind": "C",
         "min_kernel": "0.2.104",
         "name": "rmac_25bull",
-        "sha256": "ba65cabdc11da1e964fb964d558ec154c315b43f3d48581f411342c663dcd7ef",
+        "sha256": "c5a760d5345c72bbed1ba4ae0ee0fee664f9182c2a7e5051870502faf1cc64cb",
         "title": "Rocky Mountain Airgun Challenge 25-bull"
       },
       {
@@ -465,11 +509,11 @@
             "sha256": "e46df224e482279a39c4cd53c1f734d77cb4583c494ffaa4739267bb927ade5d"
           }
         ],
-        "bytes": 7290,
+        "bytes": 7822,
         "kind": "D",
-        "min_kernel": "0.2.104",
+        "min_kernel": "0.2.106",
         "name": "splatterburst_12x18_3in",
-        "sha256": "d4e31fcdb3c725174623adb5e9d57a1ec301e009737eb531924a4b23bd2436d8",
+        "sha256": "75cc3b6a9aa922b8e1a49c3644a8ecd09bc3103ef96b999abb4309b666a9cded",
         "title": "Splatterburst 12 x 18 in, 3 in bullseye, 15 bulls"
       },
       {
@@ -481,11 +525,11 @@
             "sha256": "2d4d840a7ffa499359117655cc49fd77a210f0573a227191c2e74dbb02b5eced"
           }
         ],
-        "bytes": 6621,
+        "bytes": 6666,
         "kind": "D",
         "min_kernel": "0.2.104",
         "name": "splatterburst_18x24_4in",
-        "sha256": "f1a86bb0008ada02faae660cb9f6dfc5dfe22dce114ae045e193cef076185548",
+        "sha256": "884ad3d23c18d92d0a04d65fdaadeb90671a3de759e92c54b43b76343481452b",
         "title": "Splatterburst 18 x 24 in, 4 in bullseye, 20 bulls"
       },
       {
@@ -503,11 +547,11 @@
             "sha256": "99e745c49f1b38655be132c728b10d60803c4558bfecf2f1159bc564e54d127d"
           }
         ],
-        "bytes": 9844,
+        "bytes": 10347,
         "kind": "E",
-        "min_kernel": "0.2.104",
+        "min_kernel": "0.2.106",
         "name": "stshot_asa_18x24",
-        "sha256": "ad0ee8f7a57d6dadfa2b3100f3bc15098d6d47a6900d85fd18af977f8c83e467",
+        "sha256": "da67d1830b19fdf52e8fae78edfc4f698e0c403b83b6945550644c61c4253824",
         "title": "ST•SHOT 18 x 24 in, 25 bulls"
       },
       {
@@ -525,11 +569,11 @@
             "sha256": "5a8f221077d815a327d1818bf4e876777a9e7d5b0e1bee26f0461eef9684e2bc"
           }
         ],
-        "bytes": 9738,
+        "bytes": 10255,
         "kind": "E",
-        "min_kernel": "0.2.104",
+        "min_kernel": "0.2.106",
         "name": "stshot_asa_24x24",
-        "sha256": "9bfb528477e3e40ab159cf5435ae7ddf998bb40ace01e6e15011af6ef71e0a00",
+        "sha256": "f11edd5173c787fedc60cee034d540d5a0fb177434f3e4140c16f8d2642b53c4",
         "title": "ST•SHOT 24 x 24 in, 25 bulls"
       },
       {
@@ -541,17 +585,17 @@
             "sha256": "971244e93b3b7100833a9fcf88fc77dbca48a79732390dbb7ef48d92d529f316"
           }
         ],
-        "bytes": 4627,
-        "kind": "C",
+        "bytes": 4655,
+        "kind": "B",
         "min_kernel": "0.2.104",
         "name": "usra_ir5050",
-        "sha256": "46b5cada07b75686293d04b8bb19aeaa709ea0ee110ad1b1e842befccd62dfb5",
+        "sha256": "11562cdfd0855fe9f69fada7830bbcfd34dae517f00e9feabaab1e9e2b8d20c1",
         "title": "USRA IR 50/50"
       }
     ],
     "schema": "stshot_pocket.delivered.v1"
   },
-  "issued": "2026-12-13T20:14:43Z",
+  "issued": "2026-12-16T15:08:01Z",
   "prints": [
     {
       "layout": {

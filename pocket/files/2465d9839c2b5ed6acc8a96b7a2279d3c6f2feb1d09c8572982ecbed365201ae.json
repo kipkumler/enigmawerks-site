@@ -1,0 +1,27 @@
+{
+ "name": "eley_psl",
+ "title": "ELEY / Professional Shooting League",
+ "printed_names": ["Professional Shooting League"],
+ "rule": null,
+ "default_rule": "eley_psl",
+ "scored_by_shape": true,
+ "standing": "tag_measured",
+ "rings_from": "photograph",
+ "layout": {
+  "cols": 7,
+  "rows": 7,
+  "pitch_mm": [44.86, 51.87],
+  "tolerance_mm": 3.0,
+  "cells": ["SSSSSSS", "SRRRRRS", "SRRRRRS", "SRRRRRS", "SRRRRRS", "SRRRRRS", "SSSSSSS"],
+  "col_mm": [0.0, 40.75, 85.63, 130.54, 175.38, 220.41, 261.51],
+  "row_mm": [0.0, 49.04, 101.11, 153.01, 204.84, 256.77, 302.43],
+  "bull_diameter_mm": 14.4,
+  "black_bulls": false,
+  "pale_ink": true,
+  "numbered_rings": false,
+  "title": {"windows_mm": [[1.5, 318.5, 8.0, 2.5], [115.5, 314.0, 8.0, 2.5]], "measured": "FILED AT STAGE 2's BUILD (2026-12-02, kernel 0.2.61; R-way-up-title), BY PHOTOGRAPH, as the League's were (samples/prep_titles_clean_20261201/scripts s1_flat.py and s2_windows.py, run by samples/stage2_build_20261202/scripts/w6_windows.py; results/w6/titles): the ELEY logo and the tenex box at the foot, searched on the flat of the unshot IMG_2367 at 4 px a mm, 8 by 2.5 mm windows: each holds print shifted 1 mm any way (least 0.342 and 0.325) and its place turned half round about the lattice's middle is bare shifted 3 mm any way (most 0.0051 and 0.0097). READ BY sheet._window_ink on IMG_2367: 0.349 and 0.339, turned 0.003 and 0.005; sheet._title_way tells the way as taken and turned half round. The head's only window found lay on the tape at the sheet's corner and was not taken. On kernel 0.2.60 this print's way up is already told by its cells (its spacing is not alike turned half round, upright_by cells); the windows are asked only where that does not tell. Not yet held to a scan with a rule."},
+  "measured": "THE SHAPE DERIVED BY THE AGENT FROM A PHOTOGRAPH (R-spacing-derived, 2026-11-30; ledger row O86), filed at stage 2's build (2026-12-02, kernel 0.2.61): new_targets_20261129/eley_psl_border_bulls_red/IMG_2369.DNG measured by the long side, 431.6 mm by the operator's steel tape (samples/measured_20261130/results/tuning3/psl_2369.measured.json; draft samples/measured_20261130/shape_drafts/eley_psl.draft.json). 48 bodies on the grid, a body from its grid place 0.16 mm median, 0.57 worst; record bull 13 was shot out on that photograph and its place is the grid's. The places are mm from the grid's first column and first row, right and down, the sheet upright. THE BULL'S DIAMETER, 14.4 mm, is the round bodies' median size as kernel 0.2.60's finder takes them at the lighter dark shares at which it finds this pale print (sheet.DISK_DARK_LADDER 0.75 and 0.8: 14.33 and 14.38 mm on the unshot IMG_2367, 14.37 and 14.49 on IMG_2369; samples/stage2_build_20261202/results/w6), not the draft's 16.39 (the fused outer ink at the long side's scale, which no share of the finder reproduces: 12 to 13 % over); the outer edge of the ink as the finder sees it, not a ring measured."
+ },
+ "source": "the sheet in hand, photographed 2026-11-29: ELEY / Professional Shooting League, border bulls, red. Forty-nine bulls of one size on one grid of seven by seven: the 25 inside the red frame are the record bulls, numbered 1 to 25 on the paper; the 24 round the frame are unnumbered and taken as sighters (the one at the head on the left carries the scoring diagram).",
+ "note": "A TARGET KNOWN BY ITS SHAPE, with no rule of its own and no rings on file: scored by its default rule, a table laid on the bull's center, switched on at kernel 0.2.64 and not in the library (operator, 2026-12-03: \"switch on the six stage-2 prints\"; ledger O116). Filed at stage 2's build, step 1 (2026-12-02). Its cells read the same upside down, its spacing does not; the title's windows are filed for where the spacing does not tell."
+}

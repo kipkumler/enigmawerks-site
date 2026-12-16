@@ -1,0 +1,78 @@
+{
+ "name": "splatterburst_12x18_3in",
+ "title": "Splatterburst 12 x 18 in, 3 in bullseye, 15 bulls",
+ "printed_names": ["12 x 18", "3 Bullseye"],
+ "rule": null,
+ "default_rule": "splatterburst_12x18_as_printed",
+ "scored_by_shape": true,
+ "released": true,
+ "standing": "tag_measured",
+ "rings_from": "ruled_scan",
+ "sheet_in": {
+  "width": 12,
+  "height": 18
+ },
+ "layout": {
+  "cols": 3,
+  "rows": 5,
+  "pitch_mm": [
+   95.24,
+   85.76
+  ],
+  "tolerance_mm": 3.0,
+  "cells": [
+   "RRR",
+   "RRR",
+   "RRR",
+   "RRR",
+   "RRR"
+  ],
+  "col_mm": [
+   0.0,
+   95.24,
+   190.48
+  ],
+  "row_mm": [
+   0.0,
+   85.76,
+   171.52,
+   257.28,
+   343.04
+  ],
+  "bull_diameter_mm": 75.86,
+  "black_bulls": true,
+  "white_lines_in_black_band": true,
+  "numbered_rings": true,
+  "reactive_coating": true,
+  "reactive_coating_measured": "A PRINT OF A REACTIVE COATING (kernel 0.2.75, ledger O164; R-clean-diff-reactive, operator 2026-12-05): its holes found as the difference in color from a clean bull made from the sheet, on its shot sheet (IMG_2372, his count of 14) and four unshot photographs (IMG_2211 to IMG_2213, IMG_2370): 5 errors and no false hole, against 26 and 25 by the disc finder (samples/clean_diff_reactive_20261205/README.md)",
+  "title": {
+   "windows_mm": [
+    [
+     62.0,
+     388.5,
+     10.0,
+     2.5
+    ],
+    [
+     75.5,
+     388.5,
+     7.5,
+     2.5
+    ]
+   ],
+   "measured": "ON THE SCAN WITH A RULE OF 2026-12-04 (T16_scan_20261204_bulls_rule_600dpi.tif; samples/batch_o153_20261204/scripts/t16_flat.py, results/t16_flat_foot.txt), the scan laid flat in these millimeters by the affine through its six bulls' centers (worst residual 0.88 px): THE WINDOWS ARE ON \"Patent No. 9,857,150\" AT THE SHEET'S FOOT, the first on \"9,857\", the second on \"150\"; the line's capitals from 387.5 to 391.2 mm below the head row, the rule's edge at 391. Their ink on the scan 0.378 and 0.425. \"MADE IN USA\" is not used: turned half round it lands on the head's title. THE SAME PLACES TURNED HALF ROUND about the lattice's middle are 108.0 to 128.5 across, 45.0 to 47.5 ABOVE the head row: bare paper between the head's logo (ending about 6 across) and its title (beginning about 146), seen on the photograph IMG_2370 laid flat on this lattice (samples/batch_o153_20261204/scripts/b_flat.py); no scan holds the head, so that place is seen bare in the photograph alone. On the photograph the line sits about 1 mm lower than on the scan (each extrapolated 45 mm past the foot row), and the windows' height is set within both. Read by the kernel on IMG_2370, IMG_2372, IMG_2211, IMG_2212 and IMG_2213: `upright_by` title on all five; without the windows all five were refused for their way up."
+  },
+  "measured": "THE SPACING BY ONE FLATBED SCAN WITH A STEEL RULE IN IT, 2026-12-04 (T16_scan_20261204_bulls_rule_600dpi.tif, SHA-256 8d54b15f03a9d72b57fbbc8449b1b74aa575c8bc68a5c1e04ecd3eb4d4c7f59a, his scan of the foot rows of the shot sheet of IMG_2372; his word to use it for the check measurement), read 2026-12-04 (samples/batch_o153_20261204/README.md section 2). The sheet lies a quarter turned in the scan, its foot to the scan's left; the rule runs down the scan and reads 23.6282 px a mm (547 half-millimeter marks; its three thirds 23.6241 to 23.6282), 0.02 % from the scanner's 23.632 of 2026-11-21 and 0.005 % from the 23.6294 its rule read on the Splatterburst 18x24's scan: that is the check measurement. Across the scan the scanner's 23.602 of 2026-11-20, no rule lying across. Six bulls lie whole, rows 4 and 5 of all three columns, read by pocket/scan_print.py read_scan: across the sheet 95.24 mm between neighbors (95.22 and 95.16 by pair, along the rule); down 85.76 (by the scanner's across figure). The other rows at the same spacing, held to the photographs by the finder (IMG_2370 laid flat, worst residual 6.5 px). The bull's diameter is the black's rim, 75.86 mm (75.79 to 75.88 by bull). Before the scan the spacing derived from his long side of 455.5 mm was 95.83 by 85.6 (samples/measured_20261130/shape_drafts/splatterburst_12x18_3in.draft.json)."
+ },
+ "rings": {
+  "edges_mm": [
+   13.0,
+   25.35,
+   51.16,
+   75.86
+  ],
+  "measured": "ON THE SAME SCAN (pocket/scan_print.py read_scan, samples/batch_o153_20261204/results/t16_scan.json), the median of six bulls, each ray by ray: the red disc's edge 13.0 mm, where its redness (red less green) halves (12.97 to 13.00 on the three unshot bulls; samples/batch_o140_20261204/scripts/t15_red.py, results/t16_red.txt), not stated as `layout.center_disc_mm`, its bodies being found by the closed dark mask; the two yellow lines, thin lines and so one figure each at their middle (targets/SCHEMA.md), 25.35 and 51.16 mm (25.29 to 25.39, 51.08 to 51.19 by bull), 0.33 and 0.32 mm wide, so their outer edges, what targets/rules/splatterburst_12x18_as_printed.json scores by, are 25.68 and 51.48; the black's outer edge 75.86 mm. The numerals 9 and 8 are printed in the zones out from the first and second lines; the zone inside the first line, with the red disc, carries none. The thin yellow line about the red disc (13.0 to about 14.5 mm) is not stated as an edge: it touches the disc and no ring is printed there. THE 18x24 IS TOLD FROM IT BY ITS SHAPE: a black of 101.67 mm and a third line, 4 by 5 bulls at 114.04 by 112.0; each print's photographs are found as their own and none as the other (samples/batch_o153_20261204/README.md section 4)."
+ },
+ "source": "the sheets in hand: a shot Splatterburst 12 x 18 in sheet photographed (IMG_2372, 2026-11-29) and its foot rows scanned with a rule (2026-12-04); unshot sheets photographed 2026-11-18 (IMG_2211, IMG_2212, IMG_2213) and 2026-11-29 (IMG_2370). Fifteen record bulls, three across by five down, not numbered on the paper, numbered here left to right and head to foot; the maker's title \"12\\\" x 18\\\" - 3\\\" Bullseye Splatter Target\" and its logo at the head, \"MADE IN USA\", \"Patent No. 9,857,150\", the maker's web address and the part number 12183B at the foot. No rule book for it has been found.",
+ "note": "A TARGET KNOWN BY ITS SHAPE (targets/SCHEMA.md), filed in the batch of ledger row O153 (2026-12-04, standing rule 15). Its blacks are cut by thin yellow lines and found as round bodies by the dark mask closed (kernel 0.2.66, `sheet.DARK_CLOSE_SHARE`); its way up is told by the two windows on \"Patent No. 9,857,150\" at its foot. It has no rule of its own: `default_rule` is its own numbered rings as measured by Enigmawerks (R-default-rule's second choice), the operator's word 2026-12-04 on the recommendation (10 for the unnumbered center, then the printed 9 and 8, no X, 0 outside the black): \"accept your rec for scoring 12x18\". SCORED BY THE KERNEL AND IN THE LIBRARY FROM KERNEL 0.2.107, 2026-12-15 (`scored_by_shape` and `released` true, no `held_back`; R-auto-library, the operator told after): it meets the bar on the full library scoreboards at kernels 0.2.105 and 0.2.106 (found and told upright on 6 of 6, four unshot photographs read no hole, IMG_2372 14 for his 14, IMG_2522 14 for the agent's 13, the one over on a flagged bull; ledger rows T16, O309). It states no `clean_reference`: its holes are read by the color difference from a clean bull made of the sheet's own bulls and by its halos (`layout.reactive_coating`, kernels 0.2.75 and 0.2.103), as the Dirty Bird's are (ledger row O204). THROUGH 0.2.106 it was held back as black_ink: measured in the batch's wrapper at 0.2.69, its holes in the black were not read: IMG_2372 3 holes for the agent's 13, the three the title's letters above bull 3 and none of the 13; 106 against the unshot IMG_2370 as the control; and every unshot photograph but IMG_2212 read the same letters as holes (samples/batch_o153_20261204/README.md section 4). `standing` is the internal working state."
+}

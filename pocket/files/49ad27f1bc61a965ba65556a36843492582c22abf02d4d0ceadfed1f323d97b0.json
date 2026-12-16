@@ -1,0 +1,30 @@
+{
+ "name": "pyramyd_cup_25bull",
+ "title": "Pyramyd AIR Cup 100-yard 25-bull",
+ "printed_names": ["Pyramyd", "Est. 2014"],
+ "rule": "asa_100yd",
+ "standing": "certified_from_photograph",
+ "rings_from": "photograph",
+ "certified_from_photograph": {
+  "words": "certified from a photograph; paper size not measured",
+  "decided": "operator, 2026-12-03: \"run the next batch on extra usage\" (ledger O136, the batch of new targets of 2026-12-03, R-target-batches), the Pyramyd Cup 25-bull certified from the photograph IMG_0278 as the RMAC was (ledger T6; R-photo-cert, a print whose paper is not in hand); his ring calls on that photograph given the same day, and of close calls: \"for close calls, I would favor the reader over my eye\" (R-reader-over-eye)",
+  "paper": "No paper of this print is in hand. There is no scan and no rule: part 1 of the standard of 2026-11-21 is met by the rings' proportions on a photograph, and by nothing that measures size.",
+  "photograph": "samples/pyramyd_cup_25bull/originals/sticker38_IMG_0278.JPG (the sheet marked 38, 2025-09-18, 5712 x 4284; its SHA-256 in samples/pyramyd_cup_certify_20261128/README.md); the second sheet, sticker13_IMG_0285.JPG, read beside it",
+  "rings_against_table": "2026-11-28, kernel 0.2.40: on 24 of IMG_0278's 25 record bulls (bull 1 not read), all six rings, 9 to 4, each fitted as its own circle and held to targets/rules/asa_100yd.json at the bull's own scale, a common offset taken out: the worst ring on any bull 0.232 mm, the median of the bulls' worst 0.164 mm, against the 0.75 mm an out-of-standard print is past. The 9 ring reads about 0.16 mm large in proportion and the 6 about 0.11 mm small on both sheets, within the line; whether that is the print or the reader at the green band's inner edge is not settled. IN PROPORTION ONLY (docs/2026-11-28_pyramyd_cup_from_a_photograph.md section 3)",
+  "holes_against_calls": "2026-12-03, kernel 0.2.64, match mode (samples/new_targets_batch_20261203/README.md): his calls are 26 shots, one on each record bull and two on bull 24 (samples/pyramyd_cup_certify_20261128/his_calls_IMG_0278.json). The card finds 24, none added: bull 1 is not read (2 of its 6 rings match at one scale) and bull 6's one hole, off its rings at the edge of its box toward bull 7, is not found; the card flags both bulls for the shooter, so the shots short (2 of 26, under the 25 % of R-flagged-short) hold nothing back. Of the 24 found, 21 are his ring and three differ by one ring, none a close call: bull 16 a 9 for his 10 (his call marked uncertain; margin 1.46 mm), bull 24 an 8 for his 9 (margin 1.80 mm) and an X for his 10 (the X lies in his 10). Where the two differ the reader's call stands (R-reader-over-eye) and the difference is stated here",
+  "not_established": "the rings' absolute size; the layout's absolute size; the paper's size; the sight-in rows; bull 6's hole and bull 1's rings on this photograph"
+ },
+ "layout": {
+  "cols": 5,
+  "rows": 7,
+  "pitch_mm": [
+   181.7,
+   167.2
+  ],
+  "tolerance_mm": 1.5,
+  "band": "green, 16.5 to 27.4 mm from the bull's center as IMG_0278 reads it: the table's 8 zone (17.1 to 27.7 mm), as on the RMAC and NorthEast Airgun Classic prints; a small green dot fills the 10 ring (docs/2026-11-28_pyramyd_cup_from_a_photograph.md section 4)",
+  "measured": "two photographs, by the kernel 0.2.64's own cards of them (samples/new_targets_batch_20261203/results/run): across 182.5 by 167.8 down on IMG_0278 and 180.9 by 166.5 on IMG_0285, the figure their mean; the document of 2026-11-28 read 182.4 by 166.3 and 180.7 by 167.7 by the rings between neighbors. Rows count the two sight-in rows (the kernel's lattice 7 by 5 on both). In the rings' millimeters, not a rule's: it tells this print from another and is not the print's true scale. Across it is within 0.3 mm of the NorthEast Airgun Classic's 181.5 but down 9.4 mm shorter, and that print's lattice is 6 rows; the RMAC is 189.0 by 172.7. Tolerance 1.5, as the RMAC's"
+ },
+ "source": "two photographs of two shot sheets of the print, sent by the operator 2026-11-07: the Pyramyd AIR Cup 100 Yard Bench Rest ASA target, 25 bulls, the sheets marked 38 and 13. samples/pyramyd_cup_25bull/README.md; the maker's page, https://www.pyramydair.com/s/a/Pyramyd_Air_Cup_100_Yard_Bench_Rest_ASA_Target_25_pack/9163 (read 2026-11-28)",
+ "note": "A print is one maker's paper carrying a rule's bulls. Filed 2026-12-03 at kernel 0.2.65 in the batch of new targets of that day (ledger O136, T6), as the RMAC was: a sheet of this print is found by its colored bands and scored by the ASA table, as any ASA-ringed sheet is; nothing here is scored by, so the file is not hashed into a card, and the cards of banded sheets name it among the prints on file they may be (`banded_prints`). No `sheet_in`: the paper's size is not measured. No provenance record under targets/provenance: that record is of scans and a rule, and this print has neither. IN THE LIBRARY from kernel 0.2.67, 2026-12-03, by the operator's word \"enter the Pyramyd\" (R-when-able), from the library scoreboard at kernel 0.2.66: every gate passed but the unshot check, which its paper, not to be had, cannot give. A banded print carries no `released` line: a sheet found by its colored bands is scored for a shooter by the ASA table, as the RMAC's is. NOT in the published sheet list (scripts/sheet_list.py, PUBLISHED_STANDINGS)."
+}

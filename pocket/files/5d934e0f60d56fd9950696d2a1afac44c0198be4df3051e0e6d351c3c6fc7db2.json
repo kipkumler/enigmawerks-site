@@ -1,0 +1,43 @@
+{
+  "schema": "stshot_pocket.rule_table.v1",
+  "name": "eley_psl",
+  "title": "PSL (Professional Shooting League), the ELEY-sponsored border-bull target",
+  "units": "in",
+  "measured_from_print": "eley_psl",
+  "rings": [
+    {"label": "100", "points": 100, "outer_radius_in": 0.142441, "edge": "the red band's INNER edge (3.618 mm), the outer edge of the white center the 100 is"},
+    {"label": "50",  "points": 50,  "outer_radius_in": 0.284685, "edge": "the red band's OUTER edge (7.231 mm)"}
+  ],
+  "scoring": {
+    "method": "best_edge",
+    "gauge": "caliber_fired",
+    "book_name": "best edge",
+    "words": "The PSL Rules page (2026-11-30): \"Scoring is based on the best edge scoring method. A bullet hole that breaks a line is given the higher value.\" The values: \"100 points, 50 points, 25 points, and 0 points.\" The kernel's best_edge lays a circle of the caliber fired and gives the highest ring its near edge touches, so each radius is a zone's OUTER boundary.",
+    "values_follow_the_paper": "WHICH ZONE BEARS WHICH VALUE IS THE SHEET'S OWN SCORING DIAGRAM, read by the agent on IMG_2367 (samples/stage2_build_20261202/results/w6/pictures/psl_2367_flat4.jpg, the head row's left sighter): a hole breaking into the white center 100; on the red band and not reaching the white 50; outside the red, in the box, 25; and 0 apart from the bull. The bull prints ONE band, red, about a white center and its dot: so the 100 and the 50 are the two rings here, and THE 25 IS THE REST OF THE BULL'S BOX, this table's flat zone.",
+    "not_stated": "The X, \"a shot that completely removes the center red dot and leaves no red showing\", is NOT BUILT: no ring of this table is an X. The dot is 1.16 mm across on IMG_2367 (outer edge 0.581 mm of radius). The rules' plug, \".224 in diameter\", is not this method's circle: best edge lays the caliber fired."
+  },
+  "touch_rule": "a circle of the caliber fired, centered on the hole, breaking into the white center earns 100, touching the red band 50; a shot in the bull's box not touching the red 25",
+  "touch_eps_in": 1e-09,
+  "flat_zone": {"points": 25, "words": "THE PSL's 25 (the sheet's scoring diagram, values_follow_the_paper): a shot in the bull's box that touches no ring. THE BOX IS THE ONE PRINTED ABOUT EACH RECORD BULL, stated as `square_mm` and read by the kernel from 0.2.107 (ledger row O117; R-words-and-tables item 8, operator, 2026-12-03, the flat 25 to be mended): the circle of the caliber fired touching the box's outside edge and clear of the red scores 25, and one clear of the box is no shot of this bull. Through 0.2.106 the kernel took the bull's cell of the lattice by the smallest spacing on file (40.75 by 45.66 mm, the border sighters to the record block), and a shot between 20.4 and 21.9 mm to the side of the bull's center was called 0 where the paper gives 25.", "square_mm": [43.72, 50.77], "square": "THE PRINTED BOX, 43.72 mm wide and 50.77 mm high outside to outside, the medians of all 25 record bulls on the unshot photograph IMG_2367 (samples/kernel_raise_20261215/scripts/psl_box.py and results/psl_box_IMG_2367.json): on the flat the kernel makes of the photograph, about each bull's center as the kernel places it, each of the box's four thin red lines taken where its redness falls half way to the paper on the side away from the bull. The 25 boxes lie between 43.64 and 43.94 mm wide and 50.57 and 51.06 mm high; the bull lies within 0.04 mm of its box's middle; the line is 0.35 mm wide. EACH BULL'S BOX IS ITS OWN: a gutter of 1.5 mm lies between it and the next bull's box and between the outer boxes and the thick red frame. FROM A PHOTOGRAPH, NOT A RULED SCAN: the scale is the bulls' spacing on file (targets/prints/eley_psl.json, derived from a photograph by the sheet's long side), so the figures are good to about 1 %, 0.5 mm. The border bulls, taken as sighters, have no box printed, and none is scored."},
+  "gauge_in": {"default": 0.22, "note": "Best edge lays the caliber fired, and no other gauge is named for it (rings.gauge_for); this default is not used by that method."},
+  "sheet": {"record_cols": 5, "record_rows": 5, "nominal_pitch_mm": 44.86, "note": "25 record bulls inside the red frame, numbered 1 to 25 in printed boxes; 24 border bulls about it taken as sighters. nominal_pitch_mm is the print's spacing (targets/prints/eley_psl.json, 44.86 by 51.87 mm)."},
+  "multiple_shots": {
+    "book": "The PSL Rules page: \"If a competitor shoots two or more shots into the same scoring box, a score of zero will be entered for that target box.\"",
+    "default": "zero",
+    "default_source": "the PSL Rules page",
+    "one_shot_a_bull": true,
+    "pocket": "a named rule, pocket/rings.py DOUBLES_RULES"
+  },
+  "group_figures": {"es_min_n": 2, "mr_min_n": 2, "sd_min_n": 6, "words": "the kernel's one rule for a group's figures, not the PSL's: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"},
+  "provenance": {
+    "status": "MEASURED",
+    "source": "the values and the method from the PSL Rules page (https://new.proshootingleague.com/about/rules, as served 2026-11-30; no edition or date on it), which states no ring size; THE SIZES MEASURED BY ENIGMAWERKS ON A PHOTOGRAPH: the unshot sheet new_targets_20261129/eley_psl_border_bulls_red/IMG_2367.DNG, kernel 0.2.60, read by pocket-raw-decode (coreimage_linear_raw); samples/stage2_build_20261202/results/w6/psl_2367.json (profiles) and results/w8/edges_psl_2367.json",
+    "read": "2026-12-02",
+    "sizes": "Each record bull's radial darkness profile (255 less the least channel, the median over angle, 0.05 mm steps) at the scale of the bulls' spacing on file; the band's edges where the profile crosses half way between the paper and the band's peak; each radius the median over the bulls (samples/stage2_build_20261202/scripts/w8_edges.py). Both edges read on 25 of 25 bulls. Spread, p90 less p10 over the bulls: 0.026 mm (inner), 0.072 mm (outer); IQR 0.015, 0.034. Under R-scale's 0.3 mm.",
+    "edges_mm_as_measured": {"dot_outer": 0.581, "red_band": [3.618, 7.231]},
+    "scale": "The bulls' spacing on file (targets/prints/eley_psl.json), derived from the shot IMG_2369's long side, 431.6 mm by the operator's steel tape. On IMG_2367 the 25 record bulls' centers fit the file's places at a scale of 0.99993 (-0.007 %), rms 0.032 mm (results/w8/edges_psl_2367.json, scale_check); this holds the photograph to the file, not the file to the paper: the operator's one check measurement (ledger O86) is not in hand.",
+    "implementation_of_record": "pocket/rings.py, `call` under the method `best_edge` with the caliber fired; the 25 the table's flat zone",
+    "measured_against_paper": null,
+    "note": "MEASURED: the values and the method are the PSL's; the ring SIZES are this print's own as measured by Enigmawerks on one unshot photograph, not on a flatbed scan with a rule."
+  }
+}

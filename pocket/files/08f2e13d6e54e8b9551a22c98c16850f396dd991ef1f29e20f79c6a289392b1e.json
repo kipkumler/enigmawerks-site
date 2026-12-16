@@ -1,0 +1,27 @@
+{
+ "name": "ara_25_bull",
+ "title": "ARA, 25 bull",
+ "printed_names": ["2012 American"],
+ "rule": null,
+ "default_rule": "ara_25_bull",
+ "scored_by_shape": true,
+ "released": true,
+ "standing": "tag_measured",
+ "rings_from": "photograph",
+ "layout": {
+  "cols": 5,
+  "rows": 6,
+  "pitch_mm": [56.09, 54.91],
+  "tolerance_mm": 3.0,
+  "cells": [".SSS.", "RRRRR", "RRRRR", "RRRRR", "RRRRR", "RRRRR"],
+  "col_mm": [0.0, 56.63, 112.78, 168.76, 224.78],
+  "row_mm": [0.0, 61.4, 116.14, 171.05, 226.04, 280.74],
+  "bull_diameter_mm": 25.4,
+  "black_bulls": false,
+  "pale_ink": true,
+  "numbered_rings": false,
+  "measured": "THE SHAPE DERIVED BY THE AGENT FROM A PHOTOGRAPH (R-spacing-derived, 2026-11-30; ledger row O86), filed at stage 2's build (2026-12-02, kernel 0.2.61): new_targets_20261129/ara_25_bull_3_sighters_blue/IMG_2357.DNG measured by the long side, 432.6 mm by the operator's steel tape (samples/measured_20261130/results/tuning3/ara_2357.measured.json; draft samples/measured_20261130/shape_drafts/ara_25_bull.draft.json). 28 bodies on the grid, a body from its grid place 0.24 mm median, 1.31 worst. The places are mm from the grid's first column and first row, right and down, the sheet upright. THE BULL'S DIAMETER, 25.4 mm, is the round bodies' size as kernel 0.2.60's finder takes them at its first dark share: 2.0 % under the draft's 26.05 on IMG_2357 and 3.3 % under on the unshot IMG_2355 (samples/stage2_build_20261202/results/w6), the draft's figure lying outside the shape test's 2.5 % on the unshot sheet; the outer edge of the ink as the finder sees it, not a ring measured. The way up is told by the cells: the head row is three sighters between two empty cells."
+ },
+ "source": "the sheet in hand, photographed 2026-11-29: ARA 25 bull with three sighters, blue. The record bulls are numbered 1 to 25 on the paper, left to right and head to foot. The head row is the scoring diagram (no bull), three bulls marked SIGHTER and the score box. The two small circles beside the title and the ten at the foot are unmarked and are no record bull.",
+ "note": "A TARGET KNOWN BY ITS SHAPE, with no rule of its own and no rings on file: scored by its default rule, a table laid on the bull's center, switched on at kernel 0.2.64 and not in the library (operator, 2026-12-03: \"switch on the six stage-2 prints\"; ledger O116). IN THE LIBRARY FROM KERNEL 0.2.65: `released` true on the operator's word of 2026-12-03 (\"yes, enter ARA 25 bull into the library\"; R-ara-library, ledger O139), its card on IMG_2357 held in the mode he stated for that sheet (\"All practice\", ledger O132): 12 shots for the agent's 12, 165 points (samples/new_targets_batch_20261203/README.md). Filed at stage 2's build, step 1 (2026-12-02)."
+}
