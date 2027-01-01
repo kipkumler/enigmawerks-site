@@ -1,0 +1,123 @@
+{
+ "name": "rx_asa_100yd_benchrest_single",
+ "title": "RX Target Systems ASA 100 YD Benchrest Single",
+ "printed_names": [
+  "RX Target Systems",
+  "Benchrest Single"
+ ],
+ "rule": "asa_100yd",
+ "scored_by_shape": true,
+ "released": true,
+ "rings_from": "ruled_scan",
+ "sheet_in": {
+  "width": 36,
+  "height": 48
+ },
+ "layout": {
+  "cols": 5,
+  "rows": 6,
+  "pitch_mm": [
+   165.63,
+   167.25
+  ],
+  "tolerance_mm": 3.0,
+  "band_hue": {
+   "center": -22.0,
+   "within": 20.0,
+   "measured": "The bands' hue as the kernel reads it (sheet.band_hue) on this print's four photographs: -6 on IMG_2681, -24 on IMG_2807, -26 on IMG_2808, -36 on IMG_2743, each in another light. The Extreme Benchrest 25-bull's eight read 0, outside it. Where the light gives both, the bands' places tell the two (sheet._held_by_bands)."
+  },
+  "cells": [
+   "RRRRR",
+   "RRRRR",
+   "RRRRR",
+   "RRRRR",
+   "RRRRR",
+   "SSSSS"
+  ],
+  "col_mm": [
+   0.0,
+   166.49,
+   331.66,
+   496.7,
+   662.52
+  ],
+  "row_mm": [
+   0.0,
+   168.5,
+   335.01,
+   501.29,
+   668.99,
+   848.35
+  ],
+  "bull_diameter_mm": 55.611,
+  "black_bulls": false,
+  "title": {
+   "windows_mm": [
+    [
+     204.0,
+     745.0,
+     16.0,
+     12.0
+    ],
+    [
+     535.0,
+     745.0,
+     16.0,
+     12.0
+    ]
+   ],
+   "measured": "BY PHOTOGRAPH, IMG_2743, 2026-12-25, and read again on three laid flat (g3_flat.py), 2026-12-27: THE HEAVY BLACK BAR between the fifth record row and the sighters, its middle 754 mm below the head row's centers, right of the second and the fourth column, with the paper each side of it. Ink upright 0.35 to 0.39 on IMG_2681, IMG_2807 and IMG_2743; turned round, 0.003 to 0.009: each window then falls on the bare paper between the first and second rows, clear of the 4 rings and the column rules."
+  },
+  "measured": "BY THREE PHOTOGRAPHS AND THE RULED SCAN, 2026-12-27 (samples/before_the_raise_20261227/neag_rx, g2_layout.py; results/rx_layout.json): one plane fitted to the middles of the 7, 6, 5 and 4 lines of all 30 bulls, each held to its radius as ruled on the scan, five columns and six rows free, the mean of the three. Columns: IMG_2681 166.50, 331.68, 496.66, 662.45; IMG_2807 166.79, 331.97, 497.01, 662.88; IMG_2743 166.18, 331.33, 496.44, 662.23. Rows: IMG_2681 168.31, 334.69, 501.32, 669.02, 848.12; IMG_2807 168.18, 334.39, 501.31, 668.73, 848.21; IMG_2743 169.01, 335.96, 501.23, 669.21, 848.73. On the scan two bulls of one column lie 167.94 mm apart by the steel rule. The paper on those planes, 916 to 917 by 1220 mm, is a 36 by 48 in sheet (914.4 by 1219.2), 0.3 per cent; IMG_2807's curled foot reads 1235 and is left out. bull_diameter_mm is the band's outer edge, the outside of the 8 line."
+ },
+ "rings": {
+  "edges_mm": [
+   4.23,
+   12.64,
+   33.66,
+   54.81,
+   76.1,
+   97.23,
+   118.44,
+   139.65
+  ],
+  "measured": "ON THE 600 DPI SCAN WITH A STEEL RULE (new_targets_20261224; samples/intake_20261225/scripts/rx_rings.py, results/rx_rings.json): the middle of each line, the mean of two bulls, one whole and one cut by the glass.",
+  "scoring_mm": [
+   {
+    "label": "X",
+    "outside_edge_mm": 4.972
+   },
+   {
+    "label": "10",
+    "outside_edge_mm": 13.274
+   },
+   {
+    "label": "9",
+    "outside_edge_mm": 34.447
+   },
+   {
+    "label": "8",
+    "outside_edge_mm": 55.611
+   },
+   {
+    "label": "7",
+    "outside_edge_mm": 76.947
+   },
+   {
+    "label": "6",
+    "outside_edge_mm": 98.137
+   },
+   {
+    "label": "5",
+    "outside_edge_mm": 119.336
+   },
+   {
+    "label": "4",
+    "outside_edge_mm": 140.56
+   }
+  ],
+  "scoring_measured": "Each line's outside edge on the same scan. Against the ASA table (targets/rules/asa_100yd.json), of radius: X -0.05, 10 +0.03, 9 +0.08, 8 +0.12, 7 +0.25, 6 +0.30, 5 +0.36, 4 +0.43 mm, each inside the 0.75 mm of R-as-printed: in standard."
+ },
+ "source": "RX Target Systems, printed \"ASA 100 YD Benchrest Single\"; unshot IMG_2681 (2026-12-22) and IMG_2807 (2026-12-27), shot IMG_2743 (2026-12-25) and IMG_2808 (2026-12-27); two bulls of an unshot sheet scanned with a steel rule 2026-12-24.",
+ "note": "MADE 2026-12-27 for ledger row O410 from the draft of 2026-12-25, at kernel 0.2.130 with the patches of the raise after it. Its rule is the one its title names, the ASA's 100 yd. 25 record bulls and a row of 5 sighters. KIND C (targets/kinds.json). IN THE LIBRARY FROM KERNEL 0.2.131 (R-auto-library): it meets the bar on the board of 2026-12-28."
+}

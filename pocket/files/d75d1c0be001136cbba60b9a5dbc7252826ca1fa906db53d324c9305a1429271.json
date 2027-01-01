@@ -1,0 +1,111 @@
+{
+ "name": "ibs_hunter_1_100yd",
+ "title": "IBS Hunter #1, Official 100 Yard Hunter Rifle Target",
+ "printed_names": [
+  "Hunter Rifle Target",
+  "IBS HUNTER #1"
+ ],
+ "rule": "ibs_hunter_1_as_printed",
+ "scored_by_shape": true,
+ "released": true,
+ "rings_from": "ruled_scan",
+ "sheet_in": {"width": 12, "height": 19},
+ "sheet_in_measured": "the operator's tape, 2026-12-30, the whole sheet to 1/8 in, the width across the top with the title upright (docs/2026-12-28_sheet_sizes_needed.md, ledger O388 and O52): \"All as I wrote them; the tape is right\"",
+ "layout": {
+  "title": {
+   "why_none": "None is needed: the six bulls fit the shape one way up only. Turned half round its five rows stand 38 mm and more off (gaps of 39, 102, 38 and 141 mm from the head, 141 from the foot), and a sheet with more than a fifth of its places empty is refused before it is asked."
+  },
+  "cols": 2,
+  "rows": 5,
+  "cells": [
+   ".R",
+   "R.",
+   ".R",
+   "R.",
+   "RS"
+  ],
+  "numbers": [
+   "4",
+   "3",
+   "5",
+   "2",
+   "1"
+  ],
+  "numbers_measured": "THE NUMERAL PRINTED IN EACH RECORD BULL'S BOX, in the order of `cells`: 3, 2 and 1 down the left column, 4 and 5 down the right, the sighter under them (IMG_2799).",
+  "pitch_mm": [
+   142.3,
+   140.89
+  ],
+  "tolerance_mm": 3.0,
+  "col_mm": [
+   0.0,
+   142.3
+  ],
+  "row_mm": [
+   0.0,
+   38.94,
+   141.18,
+   179.63,
+   320.18
+  ],
+  "bull_diameter_mm": 105.04,
+  "black_bulls": false,
+  "numbered_rings": true,
+  "measured": "THE SPACING FROM THE UNSHOT PHOTOGRAPH IMG_2799 AND THE SCANNED RING SIZES (samples/before_the_raise_20261227/prints/scripts/p15_hunter_layout.py, results/hunter_layout.json), no scan holding two whole bulls: on the one plane where the six red bands' rims are circles of 105.04 mm and their inner edges of 63.57, 2,160 points to 0.17 mm RMS. Its two halves of the points agree within 0.01 mm; the rims alone move a bull 0.24 mm at most. EACH COLUMN AND ROW is the mean of the bulls in it: the columns hold to 0.16 mm, and bull 1 and the sighter, one row here, stand 0.53 mm apart. `pitch_mm` is between the columns and between two bulls of one column. NOT TAKEN OUT: the lens. NOT CHECKED BY HIS TAPE."
+ },
+ "rings": {
+  "edges_mm": [
+   1.6,
+   11.89,
+   24.63,
+   37.37,
+   50.1,
+   63.57,
+   77.12,
+   91.45,
+   105.04
+  ],
+  "scoring_mm": [
+   {
+    "label": "X",
+    "outside_edge_mm": 1.6
+   },
+   {
+    "label": "10",
+    "outside_edge_mm": 12.76
+   },
+   {
+    "label": "9",
+    "outside_edge_mm": 25.5
+   },
+   {
+    "label": "8",
+    "outside_edge_mm": 38.25
+   },
+   {
+    "label": "7",
+    "outside_edge_mm": 50.95
+   },
+   {
+    "label": "6",
+    "outside_edge_mm": 63.57
+   },
+   {
+    "label": "5",
+    "outside_edge_mm": 77.87
+   },
+   {
+    "label": "4",
+    "outside_edge_mm": 92.19
+   },
+   {
+    "label": "3",
+    "outside_edge_mm": 105.04
+   }
+  ],
+  "scoring_measured": "The same scans: each line's outside edge, the center dot's edge, the red band's inner edge and its rim.",
+  "measured": "BY TWO 600 DPI FLATBED SCANS OF A SHOT SHEET WITH A STEEL RULE, 2026-12-27 (new_targets_20261227/ibs_hunter_1_100yd/Picts 9.tif, bull 3, and Picts 11.tif, bull 4; samples/before_the_raise_20261227/prints/scripts/p14_hunter_rings.py, results/hunter_rings.json), the two within 0.04 mm of each other. The four red lines at their MIDDLES, 0.86 mm wide; the red band's inner edge and rim as edges; the two white lines in it at their middles, 0.74 mm wide. The unshot photograph's six bulls read the first six edges 0.01 to 0.05 mm off them at one scale. IN STANDARD OR NOT IS NOT KNOWN: no rule for this target is on record."
+ },
+ "source": "the operator's sheets of 2026-12-26: IBS, Official 100 yard Hunter Rifle Target, www.internationalbenchrest.com, IBS HUNTER #1; printed by the National Target Co. (NTC), V 2025 1.2. Unshot IMG_2799, shot IMG_2802; the shot sheet's scans of 2026-12-27.",
+ "note": "MADE 2026-12-27 for ledger row O502. KIND C, colored ink on white. SCORED AS PRINTED: no book giving its ring sizes is on record. THE SHEET'S SIZE IS NOT STATED: his tape is owed. ONE SHOT SHEET IS IN HAND, kept for testing, and the scanned bulls are of the sheet he shot. NOT IN THE LIBRARY (`released` false). IN THE LIBRARY FROM KERNEL 0.2.133 (R-auto-library; ledger row O502): on the scoreboard at 0.2.132 its two photographs meet the bar, the ten shots of IMG_2802 read as ten. No second shot sheet is owed: he has none. What this note says above of its not being in the library was true until then."
+}

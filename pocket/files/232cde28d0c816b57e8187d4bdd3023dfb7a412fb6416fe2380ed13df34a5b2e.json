@@ -1,0 +1,68 @@
+{
+ "schema": "stshot_pocket.rule_table.v1",
+ "name": "nra_b40_as_printed",
+ "title": "NRA B-40, 10 meter air pistol, as printed",
+ "units": "in",
+ "measured_from_print": "nra_b40_10m_air_pistol_american_target",
+ "rings": [
+  {"label": "X", "points": 10, "outer_radius_in": 0.097854, "edge": "outer edge of the innermost white line (4.971 mm across)"},
+  {"label": "10", "points": 10, "outer_radius_in": 0.23, "edge": "outer edge of the second white line (11.684 mm)"},
+  {"label": "9", "points": 9, "outer_radius_in": 0.54561, "edge": "outer edge of the third white line (27.717 mm)"},
+  {"label": "8", "points": 8, "outer_radius_in": 0.863169, "edge": "outer edge of the fourth white line (43.849 mm)"},
+  {"label": "7", "points": 7, "outer_radius_in": 1.185059, "edge": "the black's rim (60.201 mm)"},
+  {"label": "6", "points": 6, "outer_radius_in": 1.490433, "edge": "outer edge of the first line on the paper (75.714 mm)"},
+  {"label": "5", "points": 5, "outer_radius_in": 1.809724, "edge": "outer edge of the second line on the paper (91.934 mm)"},
+  {"label": "4", "points": 4, "outer_radius_in": 2.126319, "edge": "outer edge of the third line on the paper (108.017 mm)"},
+  {"label": "3", "points": 3, "outer_radius_in": 2.441083, "edge": "outer edge of the fourth line on the paper (124.007 mm)"},
+  {"label": "2", "points": 2, "outer_radius_in": 2.756555, "edge": "outer edge of the fifth line on the paper (140.033 mm)"},
+  {"label": "1", "points": 1, "outer_radius_in": 3.072736, "edge": "outer edge of the outermost line (156.095 mm)"}
+ ],
+ "scoring": {
+  "method": "best_edge",
+  "gauge": "caliber_fired",
+  "book_name": "As printed",
+  "words": "NO RULE BOOK FOR THIS TARGET IS ON RECORD HERE: the NRA's sizes for the B-40 have not been read, and none is stated. The values are the sheet's own print: the numerals 1 to 8, each in its zone, four times over. The kernel's best_edge lays a circle of the caliber fired and gives the highest ring its near edge touches, so each radius is a ring's OUTER boundary: a line's outer edge, and the black's rim for the 7.",
+  "values_follow_the_paper": "Read by the agent on the unshot sheet's ruled scan of 2026-12-27: the 1 to 6 between the lines on the paper, the 7 and the 8 in the black. The two zones inside the 8 carry no numeral and are taken as the 9 and the 10, each one more than the zone outside it, and the small circle inside the 10 as the X.",
+  "not_stated": "Everything but what the sheet prints. That the innermost circle is an X, a 10 counted apart, is Enigmawerks' reading. What a shot outside the 1 scores: 0. Which edge of a printed line a touch is to: the outer, as the kernel takes every rule. WHETHER THE NRA'S AIR PISTOL BOOK SAYS OTHERWISE is open, and its table takes this one's place when it is read."
+ },
+ "touch_rule": "a circle of the caliber fired, centered on the hole, touching the outer edge of a ring's line earns that ring; a touch of the innermost circle is 10 and X; past the outermost line 0",
+ "touch_eps_in": 1e-09,
+ "flat_zone": {
+  "points": 0,
+  "words": "Not printed: a shot outside the 1 ring scores 0, Enigmawerks' reading of a sheet whose lowest printed numeral is 1.",
+  "square": "none: past the 1 ring is a miss"
+ },
+ "gauge_in": {
+  "default": 0.224,
+  "note": "Best edge lays the caliber fired, and no other gauge is named for it (rings.gauge_for); this default is not used by that method. The target is an air pistol's, .177; the two shot sheets in hand are .224."
+ },
+ "sheet": {
+  "record_cols": 1,
+  "record_rows": 1,
+  "nominal_pitch_mm": 60.2,
+  "note": "ONE BULL, so there is no pitch: nominal_pitch_mm carries the black's own width, as the other tables of one bull do."
+ },
+ "multiple_shots": {
+  "enigmawerks": "No rule book is on record. One bull, shot many times: a sheet of it is a practice sheet in the app's sense, every hole a shot with its own call (R-one-bull).",
+  "default": "lowest",
+  "default_source": "Enigmawerks, no rule being on record",
+  "one_shot_a_bull": false,
+  "pocket": "a named rule, pocket/rings.py DOUBLES_RULES"
+ },
+ "group_figures": {
+  "es_min_n": 2,
+  "mr_min_n": 2,
+  "sd_min_n": 6,
+  "words": "the kernel's one rule for a group's figures: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"
+ },
+ "provenance": {
+  "status": "MEASURED",
+  "source": "no rule book on record; the values are the sheet's own print; THE SIZES MEASURED BY ENIGMAWERKS ON A FLATBED SCAN WITH A STEEL RULE BESIDE IT: new_targets_20261227/nra_b40_10m_air_pistol_american_target/Picts 5.tif in the corpus (SHA-256 b4df60cdada23730cd979779c3b4d442c5877c46bee61f957b4a29457541dc29), an unshot sheet",
+  "read": "2026-12-27",
+  "sizes": "Each line's middle ray by ray over 720 rays in 0.01 mm steps, and its width at half its height, each figure a line's middle and that width (samples/before_the_raise_20261227/prints/scripts/p2_b40_rings.py, results/b40_rings.json). The six lines on the paper read on 719 rays or more; the four white lines in the black, fainter and about 0.04 mm wide by the light they hold, on 417, 107, 259 and 508, each a circle to 0.024 mm. The width at half height, 0.16 mm, holds the scan's own blur, so a white line's outer edge may stand 0.06 mm of radius less than stated.",
+  "scale": "The steel rule that lay down the scan, cut by the scanner's software to a piece of its own (Picts 6.tif, SHA-256 a5131cea86620cbe307c3cd5e619c0896df4c2c55126eb67ed7cd72e00af456b): 23.6315 px a mm over 291 mm. No rule lay across: the scanner's 23.6002 of 2026-11-25. The black reads 1.0009 down over across where the two scales say 1.0013.",
+  "implementation_of_record": "pocket/rings.py, `call` under the method `best_edge` with the caliber fired",
+  "measured_against_paper": "the scan of 2026-12-27 with a steel rule; no ring plugged on paper",
+  "note": "MEASURED, AS PRINTED (R-default-rule's second choice): the values are the numerals the sheet prints; the ring SIZES are this print's own as measured by Enigmawerks on a ruled flatbed scan."
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "name": "nra_b6_50yd_repair_center",
+ "title": "NRA B-6(CP), 50 Yd. Repair Center (American Target Co.)",
+ "printed_names": [
+  "B-6(CP)",
+  "Repair Center"
+ ],
+ "rule": "nra_pistol_50yd_b6",
+ "scored_by_shape": true,
+ "released": true,
+ "rings_from": "ruled_scan",
+ "sheet_in": {
+  "width": 10.5,
+  "height": 10.5
+ },
+ "layout": {
+  "title": {
+   "why_none": "None is asked of a sheet of one bull: its turn is not known to the half degree a window a few millimeters high wants. It is brought upright against its clean picture and by its printed words."
+  },
+  "cols": 1,
+  "rows": 1,
+  "cells": [
+   "R"
+  ],
+  "col_mm": [
+   0.0
+  ],
+  "row_mm": [
+   0.0
+  ],
+  "bull_diameter_mm": 203.37,
+  "black_bulls": true,
+  "white_lines_in_black_band": true,
+  "numbered_rings": true,
+  "measured": "BY FLATBED SCAN WITH A STEEL RULE IN IT, 2026-12-27: the operator's 600 dpi scan of a SHOT sheet (the corpus, new_targets_20261227/nra_b6_50yd_repair_center/Picts 2.tif, 5092 by 7008 px), the sheet turned a quarter on the glass and its right side past it (samples/before_the_raise_20261227/prints/scripts/p16_b6_rings.py, results/b6_rings.json). THE SCALE DOWN is the rule's along the scan's left edge, 23.632 px a mm over 270 mm in 20 bands that agree within 0.007 %; NO RULE LIES ACROSS, and the scale across is the scanner's 23.6002 (docs/2026-11-25_a17_layout_measured.md). THE THREE RINGS WHOLE ON THE GLASS HOLD THE TWO TO EACH OTHER: across less down reads 0.05 mm at the X, 0.07 at the 10 and 0.08 at the 9, 0.06 to 0.12 %. bull_diameter_mm is the black at its rim, the 8 ring, on the 536 of 720 rays the glass held. ONE BULL: no spacing is stated. THE PAPER is 266.2 by 266.4 and 267.0 by 266.9 mm on the planes of the unshot photographs IMG_2709 and IMG_2707, a 10 1/2 in square (266.7 mm). `black_bulls`: a black disc to the 8 ring, three light lines in it, one dark line on buff paper outside it, the 7, which the paper's four edges cut."
+ },
+ "rings": {
+  "edges_mm": [
+   42.59,
+   85.06,
+   140.3,
+   203.37,
+   279.01
+  ],
+  "misfit_max_mm": 0.3,
+  "misfit_max_measured": "THE MOST A SHEET'S RINGS MAY MISFIT THESE EDGES AND BE SCORED AS THIS PRINT: the RMS of the bull's ring edges about the stated ones at one scale. MEASURED 2026-12-27 on the five teaching photographs: 0.059 and 0.083 mm unshot (IMG_2709, 2707), 0.030, 0.040 and 0.062 shot (IMG_2706, 2708, 2710), the X, 10, 9 and 8 read on all five and the 7 on three. 0.3 is 3.6 times its own worst, and a third of the nearest other print told by its rings: the B-3, 0.95 mm on the four edges that must read (samples/before_the_raise_20261227/prints/scripts/p6_apart.py). IT DOES NOT PART THIS PRINT FROM THE B-8(P), WHICH IS THE SAME DRAWING AT THE SAME SIZE (0.16 mm on those four; NRA Rule 4.7: \"Exactly the same target as the 50 yard slow fire except that only the 9 and 10 rings are black\"): THE BLACK DOES, 203.4 mm across here and 141.0 there, a ring read at the size the black gives. SHOWN on both prints' photographs (samples/before_the_raise_20261227/prints/result.md).",
+  "measured": "ON THE SAME SCAN, each a circle about the three whole rings' one center (they agree within 0.05 mm), on the rays that meet it inside the scan and off the holes: the X, 10 and 9 light lines in the black at their MIDDLES, 720 rays each; the black's rim, 536; the 7's dark line at its middle, 250 of the 329 rays that reach it. The light lines are 0.54 to 0.55 mm wide, the 7's 0.71. HELD TO NRA Precision Pistol Rule 4.8 (targets/rules/nra_pistol_50yd_b6.json: 43.05, 85.34, 140.72, 203.20, 279.40 mm), of RADIUS at the lines' outside edges: the X 0.04 mm outside, the 10 0.13, the 9 0.07, the 8 0.08, the 7 0.16; at their middles no more than 0.23 inside. Every ring within the 0.75 mm of R-as-printed: IN STANDARD, and no `out_of_standard` is written. SCORED BY THE RULE'S RINGS, as the B-8(P) is, and `scoring_mm` is not stated: it asks every ring of the table, and this paper ends inside the 7 and prints no 6 or 5. UNCERTAINTY: 0.05 mm of reading, and 0.13 % (0.36 mm at the 7) should the scanner's scale across be its scale down. ONE SHEET WAS SCANNED, that of the photographs IMG_2711 and IMG_2712, kept for testing: its holes were left out of the fits and used for nothing, and its photographs are no check of these rings. The four other papers photographed are, at 0.03 to 0.08 mm (misfit_max_measured). NOT STATED: the numerals and the X in the rings, and the four short lines at the paper's edges on the bull's two axes."
+ },
+ "clean_reference": {
+  "file": "nra_b6_50yd_repair_center_clean.jpg",
+  "sha256": "61b4fec34d5a91b2b6fb53a75e4fd57c5c8546d1d9bf00128cd16721c041f85e",
+  "px_per_mm": 10.0,
+  "first_cell_px": [
+   1295.0,
+   1280.0
+  ],
+  "left_out": [
+   {
+    "x_mm": -129.5,
+    "y_mm": -128.0,
+    "radius_mm": 16.5,
+    "what": "the tape that held the sheet's upper left corner"
+   },
+   {
+    "x_mm": 132.5,
+    "y_mm": -128.0,
+    "radius_mm": 11.5,
+    "what": "the tape at the upper right corner"
+   },
+   {
+    "x_mm": -129.5,
+    "y_mm": 133.0,
+    "radius_mm": 10.0,
+    "what": "the tape at the lower left corner"
+   },
+   {
+    "x_mm": 132.5,
+    "y_mm": 133.0,
+    "radius_mm": 8.0,
+    "what": "the tape at the lower right corner"
+   }
+  ],
+  "what": "FILED WITH THE PRINT (R-clean-all; R-enroll-protocol step 1): A PHOTOGRAPH of an UNSHOT sheet of this print, NOT A SCAN, his scan being of a shot sheet: IMG_2709, decoded as the kernel decodes a photograph, laid on the print's millimeters through the bull's own plane as the kernel's finder fits it, turned 0.57 degree to stand UPRIGHT by the four short lines on the bull's axes, brought to 10 px a mm by cubic interpolation (its own scale is 19.3) and NOT SOFTENED; 2620 by 2610 px, 1 mm and more inside the paper's edges. The tape shows at the four corners, 166 mm and more from the bull's center, past the 7 ring, and is stated in `left_out`: A SHOT IN THOSE CORNERS IS NOT SEEN, and the card says a place was left out. SAID: the unshot check on IMG_2709 is answered on the photograph the picture is made from; IMG_2707 and IMG_2711 are other sheets.",
+  "source": "new_targets_20261223/nra_b6_50yd_repair_center/IMG_2709.DNG in the corpus, SHA-256 4b8e3d7e7e60ac00dfaa00a639fbd555f244f65f04ff824f82d6e67c53c72d34",
+  "made": {
+   "by": "samples/before_the_raise_20261227/prints/scripts/p17_b6_clean.py",
+   "date": "2026-12-27"
+  }
+ },
+ "source": "the shot sheet scanned 2026-12-27 (the corpus, new_targets_20261227/nra_b6_50yd_repair_center/Picts 2.tif) and the unshot photographs of 2026-12-23: 50 YD REPAIR CENTER, American Target Co., Denver, License No. 5, NRA Official Competition, B-6(CP), 1985. One bull, the 8, 9 and 10 rings black, an X in the middle, the numerals 10, 9, 8 and 7 on both sides of it; the maker's name at the foot left and the NRA's seal and part number at the foot right. It is pasted over the middle of the full 50 yard target, whose 6 and 5 rings it does not print.",
+ "note": "MADE 2026-12-27 for ledger row O413. ONE BULL: `cells` [\"R\"], `col_mm` and `row_mm` [0], as the B-8(P)'s. `rule` is Rule 4.8's own table, the print's own rule book and so its default rule (R-default-rule). KIND A. A sheet of the full B-6 (its 6 and 5 rings printed) has the same bull and has not been seen. NOT IN THE LIBRARY (`released` false): the scoreboard at the raise that files it says whether it meets the bar (R-auto-library). IN THE LIBRARY FROM KERNEL 0.2.134 (R-auto-library; ledger row O413): on the scoreboard at 0.2.133 it meets the bar, 44 of 56 shots on four sheets shot with overlapping pairs and no false hole. What this note says above of its not being in the library was true until then."
+}

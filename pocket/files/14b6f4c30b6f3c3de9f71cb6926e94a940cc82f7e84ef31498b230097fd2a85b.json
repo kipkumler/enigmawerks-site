@@ -1,0 +1,129 @@
+{
+ "name": "newenglandairgun_6bull",
+ "title": "NewEnglandAirgun.com, six bulls",
+ "printed_names": [
+  "NewEnglandAirgun.com"
+ ],
+ "rule": "asa_100yd",
+ "scored_by_shape": true,
+ "released": true,
+ "rings_from": "ruled_scan",
+ "sheet_in": {
+  "width": 12,
+  "height": 18
+ },
+ "out_of_standard": {
+  "words": "Out of standard: this sheet's rings are printed up to 1.9 mm larger than the ASA target's. Scored on its printed rings.",
+  "measured": "ON ONE RULED SCAN, 2026-12-25 (rings.scoring_measured), against targets/rules/asa_100yd.json, of radius, every ring OUTSIDE its rule's edge: X 0.16 mm, 10 0.32, 9 0.49, within the 0.75 mm of R-as-printed; 8 0.78, 7 1.10, 6 1.23, 5 1.57 and 4 1.94 mm, over it. THE LINES' MIDDLES ARE THE RULE'S (X 2.47 mm of radius against 2.54, 10 6.70 against 6.60, 9 17.09 against 17.15, 8 27.66 against 27.69, 7 38.25 against 38.23, 6 48.65 against 48.77, 5 59.23 against 59.31, 4 69.84 against 69.85): the sheet was drawn with its lines centered on the rule's edges, and the lines grow from 0.45 mm wide at the X to 3.9 mm at the 4.",
+  "decided": "R-as-printed (operator, 2026-11-22): scored by the rings printed on it, the difference said. The words, drafted by the agent on the approved words' pattern (ledger row O208), were approved by the operator 2026-12-25 (\"Aproved\")."
+ },
+ "layout": {
+  "cols": 2,
+  "rows": 3,
+  "pitch_mm": [
+   154.41,
+   144.48
+  ],
+  "tolerance_mm": 3.0,
+  "cells": [
+   "RR",
+   "RR",
+   "RR"
+  ],
+  "col_mm": [
+   0.0,
+   154.41
+  ],
+  "row_mm": [
+   0.0,
+   144.48,
+   288.96
+  ],
+  "bull_diameter_mm": 74.4,
+  "band_hue": {
+   "center": 26.5,
+   "within": 10.0,
+   "measured": "KERNEL 0.2.130 (ledger row O208; samples/unbuilt_rows_second_20261225/o208): the bands' hue as the kernel reads it (sheet.band_hue) on the two photographs of this print in hand, IMG_2533 and IMG_2535, 26.5 to 27.0; `within` as the NorthEast Airgun Classic's, whose yellow is the same."
+  },
+  "black_bulls": false,
+  "measured": "BY THE RULED SCAN AND TWO PHOTOGRAPHS, 2026-12-25 (samples/unbuilt_rows_second_20261225/o208/scripts/n1_rings.py and n2_layout.py; results/rings.json, layout.json and layout_2535.json). THE SHEET IS LARGER THAN THE SCANNER'S GLASS: the scan (corpus new_targets_20261209/newenglandairgun_6bull/neag6_unshot_yellow_scan_20261210_rule_600dpi.tif, SHA-256 5dd0d2d5642458e166eb56932d32c3d504513107f6647ac4de5d674ecbfe9cd3) holds the sheet turned a quarter, two bulls of one row whole and the two of the next row cut. THE SCALE is the scan's own steel rule, down the picture, 23.628 px a mm on 524 half-millimeter marks (misfit 0.66 px); no rule lies across, and the same figure is taken across. THE COLUMNS 154.41 mm apart, down the scan along its rule; THE ROWS 144.50 and 144.46, across it, a whole bull with a cut one beside it. THE THIRD ROW is on no scan: on the plane of each photograph, its scale the scan's rings, the head row to the foot row reads 288.79 and 289.22 (IMG_2533) and 288.87 and 289.57 mm (IMG_2535), mean 289.11, and row_mm states twice the scan's 144.48; the columns there read 154.29 to 154.87. THE PAPER on the same planes: 304.5 by 456.6 and 304.8 by 456.5 mm, a 12 by 18 in sheet (304.8 by 457.2); by its long side the spacing is 154.7 by 144.7 mm, 0.2 per cent over the rule's (R-spacing-derived's check). bull_diameter_mm is the yellow band's outer edge, the inside of the 7 ring's line (74.33 and 74.39 mm on the two whole bulls), the body the kernel takes a bull by; as it reads it on the photographs, 73.2 to 77.5, median 75.0. THE SHAPE READS THE SAME UPSIDE DOWN: its way up is told by its title windows (`title`). THE BANDS ARE TOO PALE FOR THE DARK MASK, and the sheet is found by their color (sheet._band_lattice, kernel 0.2.130).",
+  "title": {
+   "windows_mm": [
+    [
+     41.3,
+     -4.5,
+     4.4,
+     7.0
+    ],
+    [
+     206.4,
+     140.0,
+     4.0,
+     7.0
+    ],
+    [
+     41.3,
+     284.5,
+     4.4,
+     7.0
+    ]
+   ],
+   "measured": "FILED AT KERNEL 0.2.130 (ledger row O208), BY PHOTOGRAPH, IMG_2533 (unshot): THE RING NUMERALS, printed to the right of a bull's center alone, and not the title, whose letters stand so near the head that their places turned round fall past the foot of the paper: the 6 of the head row's left bull, the 5 of the middle row's right bull, the 6 of the foot row's left bull; turned, each falls on bare paper between two ring lines at the left of the bull across. The ink read is in samples/unbuilt_rows_second_20261225/o208/results/find.txt."
+  }
+ },
+ "rings": {
+  "edges_mm": [
+   4.94,
+   13.39,
+   34.18,
+   53.71,
+   56.94,
+   74.36,
+   78.65,
+   94.59,
+   100.0,
+   115.14,
+   121.76,
+   135.77,
+   143.59
+  ],
+  "measured": "ON THE SAME SCAN (results/rings.json), each the mean of the two whole bulls, every line read all the way round and fitted as a circle. THE THREE THIN LINES ARE THEIR MIDDLES: X 4.94, 10 13.39, 9 34.18. THE FIVE HEAVY ONES, over the 1.2 mm the kernel takes for one line (ring_edges.PAIR_MM), STATE BOTH SIDES, inside then outside: 8 53.71 and 56.94, 7 74.36 and 78.65, 6 94.59 and 100.00, 5 115.14 and 121.76, 4 135.77 and 143.59. The two bulls agree within 0.07 mm of diameter on every edge. THE LINES GROW OUTWARD, full width at half depth: X 0.45, 10 0.90, 9 1.08, 8 1.61, 7 2.14, 6 2.70, 5 3.31, 4 3.90 mm. THE COLORS: yellow inside the X line and between the 8 line and the 7; white paper elsewhere. ALSO PRINTED: the numerals 9 to 4 to the right of each bull's center on its horizontal line.",
+  "scoring_mm": [
+   {
+    "label": "X",
+    "outside_edge_mm": 5.4
+   },
+   {
+    "label": "10",
+    "outside_edge_mm": 13.85
+   },
+   {
+    "label": "9",
+    "outside_edge_mm": 35.26
+   },
+   {
+    "label": "8",
+    "outside_edge_mm": 56.94
+   },
+   {
+    "label": "7",
+    "outside_edge_mm": 78.65
+   },
+   {
+    "label": "6",
+    "outside_edge_mm": 100.0
+   },
+   {
+    "label": "5",
+    "outside_edge_mm": 121.76
+   },
+   {
+    "label": "4",
+    "outside_edge_mm": 143.59
+   }
+  ],
+  "scoring_measured": "ON THE SAME SCAN AND ITS TWO WHOLE BULLS (results/rings.json, `outside_mm`): each ring's OUTSIDE edge, half way from the ink to the paper beyond it, fitted as a circle; the two bulls within 0.066 mm of diameter. Read along the rule and across it, a ring's diameter agrees within 0.1 mm (0.05 of radius). The arcs of the two cut bulls read the same to 0.1 mm on the head one and up to 0.35 mm small on the outer rings of the foot one, which are not counted. Against the rule: `out_of_standard`."
+ },
+ "source": "the sheet in hand, unshot, photographed 2026-12-09 and scanned with a steel rule 2026-12-10: NewEnglandAirgun.com printed across its head, six bulls of one kind in two columns and three rows, none numbered, no other word printed on it.",
+ "note": "MADE 2026-12-25 for ledger row O208, at kernel 0.2.129, for the raise of 0.2.130. `cells` is the lattice from the head of the upright sheet, six record bulls labeled 1 to 6 left to right and head to foot; the paper numbers none of them and marks none a sighter. `rule` names the ASA's 100 yd table, whose rings its lines are centered on and whose numbers 9 to 4 it prints, the sheet being in the operator's words supposedly an ASA target; the maker's own rule book is not in hand, and the sheet names no rule. KIND C (targets/kinds.json). IN THE LIBRARY FROM KERNEL 0.2.131 (R-auto-library): it meets the bar on the board of 2026-12-28."
+}

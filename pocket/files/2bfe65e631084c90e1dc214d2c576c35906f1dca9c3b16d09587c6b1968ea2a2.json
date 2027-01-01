@@ -1,0 +1,74 @@
+{
+ "schema": "stshot_pocket.rule_table.v1",
+ "name": "nra_high_power_200yd_mr_52",
+ "title": "NRA High Power Rifle, 200 yards: the MR-52 target's rings (Rule 4.3(c))",
+ "units": "in",
+ "rings": [
+  {"label": "X", "points": 10, "outer_radius_in": 0.895},
+  {"label": "10", "points": 10, "outer_radius_in": 1.895},
+  {"label": "9", "points": 9, "outer_radius_in": 2.895},
+  {"label": "8", "points": 8, "outer_radius_in": 3.895},
+  {"label": "7", "points": 7, "outer_radius_in": 5.895},
+  {"label": "6", "points": 6, "outer_radius_in": 7.895},
+  {"label": "5", "points": 5, "outer_radius_in": 9.895}
+ ],
+ "scoring": {
+  "method": "plug_touch",
+  "gauge": "rule_plug",
+  "words": "Rule 14.3 (printed page 48), in sum: a hit is scored by the diameter of the bullet fired; a shot hole whose leading edge touches the outside of the X ring or another scoring ring is given the higher value, keyholes included; X's must be scored; the higher value is allowed where the flange of a scoring gauge touches the ring; the gauges' flanges are 0.224 in for 5.56 mm, 0.243 for 6 mm, 0.264 for 6.5 mm, 0.284 for 7 mm and 0.308 for 7.62 mm, each within 0.001 in. So a plug of the caliber's flange, centered on the hole, touching the outside of a ring earns that ring, as the SR-1's table on file carries it (targets/rules/nra_high_power_100yd_sr_1.json).",
+  "not_carried": "Rule 14.8, a ricochet's hole is a miss: the kernel does not tell a ricochet (R-reverse-hole: the shooter says a hole is not a shot). Rule 14.9, a group of three or more so close that a shot may have passed unseen through the enlarged hole, given the higher of two possible rings: a scorer's judgment and not the kernel's pile test (R-piles-n). Rules 14.5 to 14.7, early or late shots and hits on the wrong target: not on the paper.",
+  "not_stated": "WHICH EDGE THE DIMENSIONS ARE TO: the book does not say. Taken as the OUTSIDE edge, as targets/SCHEMA.md takes every table, and as diameters, as on the SR-1's and the SR-C's tables. THE PAPER AGREES with the reading as diameters: the black, by the book the 7 ring's 11.79 in (299.47 mm), is 300 mm across by the operator's own measurement of 2026-12-20 (provenance.paper_beside_the_rule). THAT AN X SCORES 10 POINTS is Rule 15.2's reading (an X is a hit of highest value) beside Rule 14.3 (X's must be scored); written so, its count kept for ties."
+ },
+ "touch_rule": "a plug of the caliber's flange (0.224 in for 5.56 mm, the .223 of the sheets in hand), centered on the hole, touching the outside edge of a ring earns that ring (Rule 14.3); outside the 5 ring is a miss (Rule 14.4)",
+ "touch_eps_in": 1e-09,
+ "flat_zone": {
+  "points": 0,
+  "words": "Rule 14.4 (printed page 50): hits outside the scoring rings are scored as misses",
+  "square": "none: past the 5 ring is a miss"
+ },
+ "gauge_in": {
+  "default": 0.224,
+  "note": "The book's flange for 5.56 mm, 0.224 in within 0.001 (Rule 14.3); the two shot sheets in hand are nominally .223 (the operator, 2026-12-14: \"MR-52,SR-c, sr-1 are all nominally 0.223\"), whose flange is this 0.224. A larger caliber is called with its own flange."
+ },
+ "sheet": {
+  "record_cols": 1,
+  "record_rows": 1,
+  "nominal_pitch_mm": 299.47,
+  "note": "ONE BULL, AND NO SPACING. As the NRA one-bull tables on file: the key wants a figure over zero; 299.47 is the aiming black's diameter by the rule (the 7 ring, 11.79 in), stated so that the file loads, and is no spacing of bulls."
+ },
+ "multiple_shots": {
+  "nra": "Rule 4.3(c): the MR-52 simulates the 600-yard stage of the National Match Course at 200 yards; the book's course list (printed page 65): 10 or 20 shots slow fire, prone. Rule 14.10 (printed page 51), excessive hits: a competitor is not credited with more shots than fired; where excess hits cannot be told apart, in slow fire scored off the pit the competitor may take the score of the hits of lowest value or refire (14.10(b)(2)), and extra shots fired by mistake in slow fire are disregarded (14.10(b)(4)). Every hit on its one bull is a shot of the score.",
+  "default": "lowest",
+  "default_source": "Rule 14.10(b)(2), the hits of lowest value, the nearest of pocket/rings.py DOUBLES_RULES, as the SR-1's table takes it; but those rules count ONE shot a bull, and the MR-52 is ONE BULL SHOT TEN OR MORE TIMES. A sheet of it is a practice sheet in the app's sense (AGENTS.md, 2026-11-25): every hole a shot with its own call.",
+  "pocket": "a named rule, pocket/rings.py DOUBLES_RULES",
+  "one_shot_a_bull": false
+ },
+ "ties": "Rule 15.4 (printed page 55), in sum: by the greatest number of X's over the course; then by the score and the X's at the longest range; then, at each range, by the fewest misses, the fewest hits of lowest value and of the next lowest, and in slow fire by the hits in inverse order from the last shot. Rule 15.2: an X is a hit of highest value. The order of shots is not on the paper and is not carried.",
+ "group_figures": {
+  "es_min_n": 2,
+  "mr_min_n": 2,
+  "sd_min_n": 6,
+  "words": "the kernel's one rule for a group's figures, not the NRA book's: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"
+ },
+ "provenance": {
+  "status": "TRANSCRIBED",
+  "source": "https://competitions.nra.org/media/10581/2026_high_power_rifle_rules.pdf",
+  "source_page": "https://competitions.nra.org/competition-resources/rule-books/, listed there as \"NRA High Power Rifle Rule Book\", revised January 2026 (read 2026-12-14 for the SR batch)",
+  "source_title": "High Power Rifle Rules, National Rifle Association of America, REVISED JANUARY 2026 (its cover's words); the PDF's own title 2026_high_power_rifle_rules_V2_04_23_26, made 2026-04-24",
+  "source_sha256": "cfecc8cef578bff66e2817ade5f5328e1ec4925f75996aea4423fcbafd0f7bce",
+  "source_bytes": 4848612,
+  "read": "2026-12-24",
+  "read_how": "the PDF as served that day (100 pages, the same file by its SHA-256 as was read 2026-12-14), its text extracted with PyMuPDF and read by the agent: Rule 4.3(c) (printed page 15), Rule 4.6(a) (printed page 16) and the course list (printed page 65). Rules 14.3, 14.4, 14.8 to 14.10, 15.2 and 15.4 are carried from the SR-1's table, read in the same file 2026-12-14.",
+  "diameters_in_as_published": {"X": 1.79, "10": 3.79, "9": 5.79, "8": 7.79, "7": 11.79, "6": 15.79, "5": 19.79},
+  "as_published_note": "Rule 4.3(c): NRA No. MR-52, the reduction of the MR-1 target to simulate the 600-yard stage of the National Match Course at 200 yards; under \"Aiming Black (inches)\" the X 1.79, 10 3.79, 9 5.79, 8 7.79 and 7 11.79, under \"Rings in White (inches)\" the 6 15.79 and 5 19.79. Taken as diameters. `outer_radius_in` is each figure halved. They are the MR-1's rings (Rule 4.6(a): 6, 12, 18, 24, 36, 48 and 60) divided by three less 0.21 in. The book gives no line width and no tolerance.",
+  "implementation_of_record": "pocket/rings.py, `call` under the method `plug_touch`",
+  "measured_against_paper": null,
+  "paper_beside_the_rule": {
+   "paper": "the American Target Co. MR-52 in hand, by two photographs (IMG_2612, unshot, and IMG_2627, shot) scaled by its black at the operator's 300 mm (2026-12-20), read 2026-12-24: samples/unbuilt_rows_20261224/o306/result.md, results/rings_IMG_2612.json and rings_IMG_2627.json. No flatbed scan is in hand.",
+   "rule_mm": {"X": 45.466, "10": 96.266, "9": 147.066, "8": 197.866, "7": 299.466, "6": 401.066, "5": 502.666},
+   "paper_outside_edge_mm": {"X": 45.544, "10": 96.312, "9": 147.296, "8": 198.083, "7": 300.0, "6": 401.886, "5": 504.116},
+   "edge_less_rule_radius_mm": {"X": 0.039, "10": 0.023, "9": 0.115, "8": 0.108, "7": 0.267, "6": 0.41, "5": 0.725},
+   "read": "IN STANDARD BY THE PRODUCT RULE OF 2026-11-22 (R-as-printed), the 5 ring barely: 0.72 mm of radius outside the book's, against 0.75. With the black at the book's 299.47 mm in place of 300 every ring to the 6 lies within 0.07 mm of the book's and the 5 is 0.28 mm outside it."
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "name": "nra_b40_10m_air_pistol_american_target",
+ "title": "NRA B-40, 10 Meter Air Pistol Target (American Target Co.)",
+ "printed_names": ["B-40", "Air Pistol Target"],
+ "rule": "nra_b40_as_printed",
+ "scored_by_shape": true,
+ "released": true,
+ "rings_from": "ruled_scan",
+ "sheet_in": {"width": 7, "height": 8},
+ "layout": {
+  "title": {"why_none": "None is asked of a sheet of one bull: its turn is not known to the half degree a window a few millimeters high wants. It is brought upright against its clean picture and by its printed words."},
+  "cols": 1,
+  "rows": 1,
+  "cells": ["R"],
+  "col_mm": [0.0],
+  "row_mm": [0.0],
+  "bull_diameter_mm": 60.2,
+  "black_bulls": true,
+  "white_lines_in_black_band": true,
+  "numbered_rings": true,
+  "measured": "BY FLATBED SCAN WITH A STEEL RULE IN IT, 2026-12-27: the operator's 600 dpi scan of an unshot sheet, which the scanner's software cut in two pieces, the sheet (Picts 5.tif) and the rule that lay beside it (Picts 6.tif, SHA-256 a5131cea86620cbe307c3cd5e619c0896df4c2c55126eb67ed7cd72e00af456b). THE SCALE DOWN is that rule's, 23.6315 px a mm over 291 mm in 21 bands that agree within 0.007 %; NO RULE LIES ACROSS, and the scale across is the scanner's 23.6002 (docs/2026-11-25_a17_layout_measured.md). THE BLACK HOLDS THE TWO TO EACH OTHER: down over across it reads 1.0009, where the two scales say 1.0013. bull_diameter_mm is the black at its rim, 60.20 mm. ONE BULL: no spacing is stated. THE PAPER is 179.2 by 203.3 mm on the scan, 7.05 by 8.00 in. `black_bulls`: a black disc to the 7 ring, four faint white lines in it, and six dark lines on buff paper outside it."
+ },
+ "rings": {
+  "edges_mm": [60.2, 75.43, 91.65, 107.74, 123.75, 139.75, 155.82],
+  "misfit_max_mm": 0.3,
+  "misfit_max_measured": "SET FROM WHAT ANOTHER PRINT WOULD READ, 2026-12-27 (samples/before_the_raise_20261227/prints/result.md). This print's own four photographs come to 0.040 and 0.049 mm unshot and 0.017 and 0.108 mm shot, all seven edges read on each. The nearest other print of one bull is the B-19, whose edges laid on these at the scale that suits them best come to 0.37 mm on the five the reader asks, by arithmetic; on its own photographs it leaves four of the seven unread, which alone refuses it. The next nearest is 2.16. 0.3 is under the nearest and 2.8 times this print's own worst. FOUR PHOTOGRAPHS OF TWO SHEETS.",
+  "measured": "ON THE SAME SCAN (samples/before_the_raise_20261227/prints/scripts/p2_b40_rings.py, results/b40_rings.json): four white lines in the black at their middles, 4.811, 11.529, 27.557 and 43.689 mm across, faint (0.08 to 0.16 of the span from black to paper where the A-17's read near all of it) and about 0.04 mm wide by the light they hold; the black's rim, 60.201; and six dark lines on the paper at their middles, 75.434, 91.654, 107.737, 123.747, 139.753 and 155.815, each about 0.24 mm wide. `edges_mm` LEAVES THE FOUR IN THE BLACK OUT: every stated edge but the outermost must read on a photograph, and the hairlines at 11.53 and 27.56 did not on either unshot one; a sheet is scored by them all the same (`scoring_mm`). Every line is a circle to 0.04 mm and stands within 0.06 mm of the rim's center. The numerals 1 to 8 lie on both axes, four times each, between their lines. They are a line's MIDDLE, not its outer edge. UNCERTAINTY: 0.04 mm of reading, and 0.13 % should the scanner's scale across be its scale down (0.2 mm at the outermost line).",
+  "scoring_mm": [
+   {"label": "X", "outside_edge_mm": 4.971},
+   {"label": "10", "outside_edge_mm": 11.684},
+   {"label": "9", "outside_edge_mm": 27.717},
+   {"label": "8", "outside_edge_mm": 43.849},
+   {"label": "7", "outside_edge_mm": 60.201},
+   {"label": "6", "outside_edge_mm": 75.714},
+   {"label": "5", "outside_edge_mm": 91.934},
+   {"label": "4", "outside_edge_mm": 108.017},
+   {"label": "3", "outside_edge_mm": 124.007},
+   {"label": "2", "outside_edge_mm": 140.033},
+   {"label": "1", "outside_edge_mm": 156.095}
+  ],
+  "scoring_measured": "THE RINGS A SHEET OF THIS PRINT IS SCORED BY (R-as-printed): each the DIAMETER of a ring's OUTSIDE EDGE by the same scan, a line's middle and its width at half its height, and the black's own rim for the 7. ITS RULE TABLE IS MADE OF THE SAME FIGURES (targets/rules/nra_b40_as_printed.json), no rule book for the B-40 being on record, so nothing is held here against a rule: whether the print is to the NRA's sizes is not known and not said."
+ },
+ "clean_reference": {
+  "file": "nra_b40_10m_air_pistol_american_target_clean.jpg",
+  "sha256": "4008a9b4631978ea3267f6a4fc50b1d1529c6189428a605e15eab82b599892e9",
+  "px_per_mm": 10.0,
+  "first_cell_px": [903.7, 994.8],
+  "what": "FILED WITH THE PRINT (R-clean-all; R-enroll-protocol step 1): the flatbed scan of an UNSHOT sheet of this print, brought to 10 px a mm at the scan's own two scales, its bull's center placed, UPRIGHT by the numerals on its two axes (0.06 degree on the glass taken out), cut 0.25 mm inside the paper's edges (1784 by 2025 px), so that the whole face and nearly the whole paper are in it. NOT SOFTENED. No left_out place is stated: none was found.",
+  "source": "new_targets_20261227/nra_b40_10m_air_pistol_american_target/Picts 5.tif in the corpus, scanned by the operator 2026-12-27 at 600 dpi with a steel rule beside it, SHA-256 b4df60cdada23730cd979779c3b4d442c5877c46bee61f957b4a29457541dc29",
+  "made": {"by": "samples/before_the_raise_20261227/prints/scripts/p3_clean.py b40", "date": "2026-12-27"}
+ },
+ "source": "the unshot sheet scanned 2026-12-27 (the corpus, new_targets_20261227/nra_b40_10m_air_pistol_american_target/Picts 5.tif): National Rifle Association, 10 METER AIR PISTOL TARGET, American Target Co., Denver, License No. 5, B-40, 1989. One bull, black to the 7 ring, its rings numbered 1 to 8 on both axes, the 9, the 10 and the small circle inside it without a numeral; the title at the head, the NRA's official competition seal, the maker's name and the part number at the foot.",
+ "note": "MADE 2026-12-27 for ledger row O502. ONE BULL: `cells` [\"R\"], `col_mm` and `row_mm` [0], as the B-2's and the B-3's. `rule` names the table filed with it, the print's own numbered rings as measured (R-default-rule's second choice), as the TQ-1/1's does; it gives way to the NRA's own when that book is read. KIND A. IN THE LIBRARY FROM KERNEL 0.2.131 (R-auto-library): it meets the bar on the board of 2026-12-28."
+}

@@ -1,0 +1,111 @@
+{
+ "schema": "stshot_pocket.rule_table.v1",
+ "name": "ibs_hunter_1_as_printed",
+ "title": "IBS Hunter #1, 100 yards, as printed",
+ "units": "in",
+ "measured_from_print": "ibs_hunter_1_100yd",
+ "rings": [
+  {
+   "label": "X",
+   "points": 10,
+   "outer_radius_in": 0.031496,
+   "edge": "the red dot at the center (1.60 mm)"
+  },
+  {
+   "label": "10",
+   "points": 10,
+   "outer_radius_in": 0.251181,
+   "edge": "outer edge of the innermost line (12.76 mm)"
+  },
+  {
+   "label": "9",
+   "points": 9,
+   "outer_radius_in": 0.501969,
+   "edge": "outer edge of the second line (25.50 mm)"
+  },
+  {
+   "label": "8",
+   "points": 8,
+   "outer_radius_in": 0.752953,
+   "edge": "outer edge of the third line (38.25 mm)"
+  },
+  {
+   "label": "7",
+   "points": 7,
+   "outer_radius_in": 1.002953,
+   "edge": "outer edge of the fourth line (50.95 mm)"
+  },
+  {
+   "label": "6",
+   "points": 6,
+   "outer_radius_in": 1.251378,
+   "edge": "the red band's inner edge (63.57 mm)"
+  },
+  {
+   "label": "5",
+   "points": 5,
+   "outer_radius_in": 1.532874,
+   "edge": "outer edge of the inner white line in the band (77.87 mm)"
+  },
+  {
+   "label": "4",
+   "points": 4,
+   "outer_radius_in": 1.814764,
+   "edge": "outer edge of the outer white line in the band (92.19 mm)"
+  },
+  {
+   "label": "3",
+   "points": 3,
+   "outer_radius_in": 2.067717,
+   "edge": "the red band's rim (105.04 mm)"
+  }
+ ],
+ "scoring": {
+  "method": "best_edge",
+  "gauge": "caliber_fired",
+  "book_name": "As printed",
+  "words": "NO RING SIZES FOR THIS TARGET ARE ON RECORD HERE: the IBS book on file gives its rimfire targets' and not the Hunter's. The values are the sheet's own print: the numerals 3 to 9 and 10X, across the sighter bull. The kernel's best_edge lays a circle of the caliber fired and gives the highest ring its near edge touches, so each radius is a ring's OUTER boundary: a line's outer edge, the band's inner edge for the 6 and its rim for the 3.",
+  "values_follow_the_paper": "Read by the agent on the unshot photograph IMG_2799: 3, 4 and 5 in the red band, 6, 7, 8 and 9 on the white, 10X at the dot. The five record bulls print no numeral and are the sighter's drawing.",
+  "not_stated": "Everything but what the sheet prints. That the dot is an X, a 10 counted apart, is read of the sheet's \"10X\". Which edge of a printed line a touch is to: the outer, as the kernel takes every rule. WHETHER THE IBS'S HUNTER RULES SAY OTHERWISE is open, and their table takes this one's place when they are read."
+ },
+ "touch_rule": "a circle of the caliber fired, centered on the hole, touching the outer edge of a ring's line earns that ring; a touch of the center dot is 10 and X; past the 3 ring 0",
+ "touch_eps_in": 1e-09,
+ "flat_zone": {
+  "points": 0,
+  "words": "Not printed: a shot in a record bull's box and outside its 3 ring scores 0 and is that bull's shot, Enigmawerks' reading, as on the IBS rimfire tables.",
+  "square": "the bull's printed box"
+ },
+ "gauge_in": {
+  "default": 0.224,
+  "note": "Best edge lays the caliber fired, and no other gauge is named for it (rings.gauge_for); this default is not used by that method."
+ },
+ "sheet": {
+  "record_cols": 1,
+  "record_rows": 5,
+  "nominal_pitch_mm": 142.3,
+  "note": "Five record bulls and one sighter in two staggered columns; the print file has where each lies. nominal_pitch_mm is the two columns' distance."
+ },
+ "multiple_shots": {
+  "enigmawerks": "No rule is on record for more than one shot on a bull. In match mode the lowest is scored, as the IBS's rimfire book has it; in practice every hole is a shot with its own call.",
+  "default": "lowest",
+  "default_source": "Enigmawerks, after the IBS rimfire book (targets/rules/ibs_rimfire_100yd.json)",
+  "pocket": "a named rule, pocket/rings.py DOUBLES_RULES"
+ },
+ "group_figures": {
+  "es_min_n": 2,
+  "mr_min_n": 2,
+  "sd_min_n": 6,
+  "words": "the kernel's one rule for a group's figures: the extreme spread and the mean radius from two shots, the standard deviations from six; a figure under its floor is absent"
+ },
+ "provenance": {
+  "status": "MEASURED",
+  "source": "no ring sizes on record; the values are the sheet's own print; THE SIZES MEASURED BY ENIGMAWERKS ON TWO FLATBED SCANS OF A SHOT SHEET WITH A STEEL RULE: new_targets_20261227/ibs_hunter_1_100yd/Picts 9.tif and Picts 11.tif in the corpus, bulls 3 and 4",
+  "read": "2026-12-27",
+  "sizes": "Every edge ray by ray over 720 rays, off the holes (samples/before_the_raise_20261227/prints/scripts/p14_hunter_rings.py, results/hunter_rings.json); the two bulls agree within 0.04 mm.",
+  "scale": "23.6313 px a mm down by the rule, 23.6002 across by the scanner.",
+  "implementation_of_record": "pocket/rings.py, `call` under the method `best_edge` with the caliber fired",
+  "measured_against_paper": "the two scans of 2026-12-27; no ring plugged on paper",
+  "beside_the_ibs_100_yard_rimfire": "Its 10, 9, 8, 7 and 6 (0.5, 1.0, 1.5, 2.0 and 2.5 in) are this print's within 0.08 mm of radius; its 5 (3.0 in) is not, by 0.84. NOTED AND NOT USED: it is another target's table.",
+  "note": "MEASURED, AS PRINTED (R-default-rule's second choice). THE TITLE IS PROVISIONAL."
+ }
+}

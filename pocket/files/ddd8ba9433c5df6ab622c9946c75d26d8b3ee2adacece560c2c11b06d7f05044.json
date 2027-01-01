@@ -1,0 +1,61 @@
+{
+ "name": "nra_mr_52_200yd_american_target",
+ "title": "NRA MR-52, 200 Yd. High Power Rifle Target",
+ "printed_names": ["MR-52"],
+ "rule": "nra_high_power_200yd_mr_52",
+ "scored_by_shape": true,
+ "released": true,
+ "rings_from": "photograph",
+ "photograph_record": {
+  "decided": "operator, 2026-12-27: asked \"Do you accept your 300 and 504 mm measurements in place of a scan for the MR-52?\", his answer: \"Yes\"",
+  "paper": "IN HAND, and wider than a flatbed takes in one piece. This print is not one whose paper cannot be had: what stands in for its scan is two diameters he measured on the paper with a tape, the black 300 mm (2026-12-20) and the 5 ring 504 mm (2026-12-27).",
+  "photograph": "the unshot sheet IMG_2612 (SHA-256 79bfa0ed2d2dc5a05feba70e75f0ff71e83f73812f178d50011c856152b298ea) and the shot sheet IMG_2627 (SHA-256 3839570efd2bb6a22a01985b520e13aca85e5593718772e1434e2257b5116ca6), in the corpus",
+  "rings_against_table": "2026-12-24, both photographs scaled by the black's 300 mm: every ring lies outside its rule's (targets/rules/nra_high_power_200yd_mr_52.json) by 0.02 to 0.72 mm of radius, the 5 ring the most, under the 0.75 mm an out-of-standard print is past. THE SCALE IS CHECKED BY A SECOND LENGTH: the 5 ring, 504.12 mm by the photographs, is 504 by his tape, which the file was not set from; by that 504 the ring is 0.67 mm out",
+  "holes_against_calls": "2026-12-27, the scoreboard's count gate on IMG_2627 (27 shots by his calls of 2026-12-20) and IMG_2576 (20, the agent's reading), kernel 0.2.130 with the set waiting for the next raise: 22 and 19 found, each short on a flagged bull and within the 25 % of R-flagged-short",
+  "not_established": "the 5 ring to better than the tape's millimeter, which cannot part 0.67 mm of radius from the 0.75 of the limit; a second unshot sheet of the print"
+ },
+ "sheet_in": {"width": 21.125, "height": 24},
+ "sheet_in_measured": "the operator's tape, 2026-12-30, the whole sheet to 1/8 in, the width across the top with the title upright (docs/2026-12-28_sheet_sizes_needed.md, ledger O388 and O52): \"All as I wrote them; the tape is right\"",
+ "layout": {
+  "title": {"why_none": "None is asked of a sheet of one bull: its turn is not known to the half degree a window a few millimeters high wants. It is brought upright against its clean picture and by its printed words."},
+  "cols": 1,
+  "rows": 1,
+  "cells": ["R"],
+  "col_mm": [0.0],
+  "row_mm": [0.0],
+  "bull_diameter_mm": 300.0,
+  "black_bulls": true,
+  "white_lines_in_black_band": true,
+  "measured": "THE BLACK IS 300 MM ACROSS BY THE OPERATOR'S OWN MEASUREMENT (2026-12-20; ledger row O306, samples/intake_20261219/README.md), and every other figure of this file is that times a ratio read on the print's photographs, no flatbed scan being in hand. It agrees with the rule: the black is the 7 ring, 11.79 in or 299.47 mm (Rule 4.3(c)). NO SPACING IS STATED: a sheet of one bull has none. `black_bulls`: a black disc to the 7 ring, the X, 10, 9 and 8 rings white lines in it, the 6 and 5 dark lines on buff paper, the numerals 10 to 5 to the right of the center."
+ },
+ "rings": {
+  "edges_mm": [44.69, 95.46, 146.43, 197.22, 300.0, 400.98, 503.25],
+  "misfit_max_mm": 0.3,
+  "misfit_max_measured": "THE MOST A SHEET'S RINGS MAY MISFIT THESE EDGES AND BE SCORED AS THIS PRINT: the RMS of the bull's ring edges about the stated ones at one scale, as the ring reader gives it (the B-2's and the B-39's measure). MEASURED 2026-12-24 at kernel 0.2.129 on the two photographs the edges were read on, 0.009 mm (IMG_2612, unshot) and 0.031 mm (IMG_2627, shot), all 7 edges on both. NOT 2.5 TIMES THE WORST OF ITS OWN, the B-39's rule: that is 0.08 mm, on photographs that set the edges themselves, and finer than one sheet's curl. 0.30 mm is a third of the nearest any other one-bull print on file comes at its best scale, the B-19 at 0.91 mm on six edges, worked from the files (samples/unbuilt_rows_20261224/o306/results/apart.txt); the next, the SR-1, comes to 3.27 mm. THIN, AND SAID: one unshot sheet and one shot, two photographs.",
+  "measured": "THE EDGES THE RING READER LOOKS FOR, diameters in mm, each the mean of the two photographs, laid flat by the bull's own plane and scaled by the black at 300 mm (samples/unbuilt_rows_20261224/o306/scripts/mr_rings.py, results/rings_IMG_2612.json and rings_IMG_2627.json): the X, 10, 9 and 8 rings' white lines in the black at their middles, the black's rim, and the 6 and 5 rings' dark lines on the paper at their middles, each line about 0.9 mm wide. The two photographs agree within 0.19 mm of radius on every one of them. The 5's line is the outermost stated, and the reader asks every stated edge but it.",
+  "scoring_mm": [
+   {"label": "X", "outside_edge_mm": 45.544},
+   {"label": "10", "outside_edge_mm": 96.312},
+   {"label": "9", "outside_edge_mm": 147.296},
+   {"label": "8", "outside_edge_mm": 198.083},
+   {"label": "7", "outside_edge_mm": 300.0},
+   {"label": "6", "outside_edge_mm": 401.886},
+   {"label": "5", "outside_edge_mm": 504.116}
+  ],
+  "scoring_measured": "THE RINGS A SHEET OF THIS PRINT IS SCORED BY (R-as-printed): each the DIAMETER of a ring's OUTSIDE EDGE, the edge targets/SCHEMA.md takes every rule to, the mean of the same two photographs at the black's 300 mm. THE PAPER IS IN STANDARD, THE 5 RING BARELY: against the rule's sizes for the MR-52 (Rule 4.3(c), targets/rules/nra_high_power_200yd_mr_52.json) every ring lies outside the rule's, by 0.02 to 0.12 mm of radius from the X to the 8, 0.27 at the 7, 0.41 at the 6 and 0.72 at the 5, under the 0.75 mm of R-as-printed (the shot sheet's photograph alone says 0.81, the unshot sheet's 0.64). THE DIFFERENCE GROWS WITH THE RING, as a scale a little large makes it: with the black at the rule's own 299.47 mm in place of the operator's 300, every ring from the X to the 6 lies within 0.07 mm of the rule's and the 5 is 0.28 mm outside it. A measurement of the 5 ring's outside edge would say which (504.1 mm by this file, 503.2 with the black at the rule's)."
+ },
+ "clean_reference": {
+  "file": "nra_mr_52_200yd_american_target_clean.jpg",
+  "sha256": "02569c88c3940ba192a981468d0edaf8f6d90e8afa8056cafec00a369e169143",
+  "px_per_mm": 10.0,
+  "first_cell_px": [2620.0, 2640.0],
+  "what": "FILED WITH THE PRINT (R-clean-all; R-enroll-protocol step 1): the one unshot photograph of this print in hand, IMG_2612, decoded by the Mac's raw decoder as the kernel decodes a photograph, laid on the print's millimeters through the bull's own plane as the kernel's finder fitted it, turned -0.60 degrees about the bull's center (UPRIGHT by the four short lines printed on its axes), brought to 10 px a mm by cubic interpolation and NOT SOFTENED; the box kept runs -262 to 262 mm across and -264 to 298 mm down from the bull's center: the 5 ring, the maker's name and the MR-52 at the foot, without the title at the head, where the tape that held the sheet begins. Its native scale is 10.01 px a mm. SAID: the unshot check of this print is answered on the same photograph its clean picture is made from, no other unshot sheet being in hand.",
+  "source": "new_targets_20261218/nra_mr_52_200yd/IMG_2612.DNG in the corpus, SHA-256 79bfa0ed2d2dc5a05feba70e75f0ff71e83f73812f178d50011c856152b298ea",
+  "made": {
+   "by": "samples/unbuilt_rows_20261224/o306/scripts/mr_clean.py <kernel> <flats> results/rings_IMG_2612.json <out> <preview> -262,-264,262,298 -0.6",
+   "date": "2026-12-24"
+  }
+ },
+ "source": "photographs, no flatbed scan being in hand: the unshot sheet IMG_2612 (the corpus, new_targets_20261218/nra_mr_52_200yd/) and the shot sheet IMG_2627 (new_targets_20261219/nra_mr_52_200yd/), with the black's 300 mm as the operator measured it, 2026-12-20",
+ "note": "MADE 2026-12-24 for ledger row O306, at kernel 0.2.129. ONE BULL: `cells` [\"R\"], `col_mm` and `row_mm` [0], as the SR-1's and the SR-C's. `rule` names the table filed with it (TRANSCRIBED from Rule 4.3(c) of the NRA High Power Rifle Rules of January 2026), the print's own rule book and so its default rule (R-default-rule). KIND A, an NRA black bullseye (targets/kinds.json). NO TITLE WINDOWS: a sheet of one bull is brought upright against its clean picture. IN THE LIBRARY FROM KERNEL 0.2.131 (R-auto-library): it meets the bar on the board of 2026-12-28."
+}
